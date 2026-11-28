@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ พ.ศ. 2540</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif+Thai:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ec; --paper:#fffdf8; --ink:#1d2330; --ink2:#4a5161; --muted:#7a8091; --line:#e3ddcf; --line2:#d6cfbd;
+  --navy:#1f3a5f; --navy2:#2c5282; --gold:#a8822f; --gold2:#f3e7c7;
+  --s:#1f3a5f; --y:#2f7d6d; --p:#b0632a; --hl:#ffe58a;
+  --r:10px; --shadow:0 1px 2px rgba(30,30,40,.06),0 4px 14px rgba(30,30,40,.05);
+  --fs:17px;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:Sarabun,"Noto Sans Thai",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6}
+a{color:var(--navy2);text-decoration:none} a:hover{text-decoration:underline}
+button{font-family:inherit;font-size:inherit;cursor:pointer}
+input,select{font-family:inherit;font-size:inherit}
+h1,h2,h3{font-family:"Noto Serif Thai",Sarabun,serif;line-height:1.35;margin:0 0 .4em}
+.serif{font-family:"Noto Serif Thai",serif}
+
+/* header */
+header.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.top-in{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:10px 20px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;min-width:0}
+.brand>span:last-child{min-width:0}
+.brand:hover{text-decoration:none}
+.seal{width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e8cf8e,#a8822f 70%);display:grid;place-items:center;flex:none;color:#2a1f05;font-family:"Noto Serif Thai";font-weight:700;font-size:14px;border:2px solid rgba(255,255,255,.35)}
+.brand b{display:block;font-family:"Noto Serif Thai";font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand small{display:block;opacity:.75;font-size:12.5px;white-space:nowrap}
+.gsearch{flex:1;max-width:460px;margin-left:auto;position:relative}
+.gsearch input{width:100%;border:0;border-radius:999px;padding:9px 16px 9px 40px;background:rgba(255,255,255,.14);color:#fff;outline:none}
+.gsearch input::placeholder{color:rgba(255,255,255,.7)}
+.gsearch input:focus{background:#fff;color:var(--ink)}
+.gsearch input:focus::placeholder{color:var(--muted)}
+.gsearch svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.8}
+nav.tabs{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:60px;z-index:15}
+.tabs-in{max-width:1280px;margin:0 auto;display:flex;gap:4px;padding:0 14px;overflow-x:auto;scrollbar-width:none}
+.tabs-in a{padding:12px 14px;color:var(--ink2);font-weight:500;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs-in a:hover{text-decoration:none;color:var(--ink)}
+.tabs-in a.on{color:var(--navy);border-bottom-color:var(--gold)}
+main{max-width:1280px;margin:0 auto;padding:24px 20px 60px;min-height:70vh}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;text-align:center;padding:22px 20px 36px}
+
+/* generic */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.pad{padding:18px 20px}
+.muted{color:var(--muted)} .small{font-size:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);background:var(--paper);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink2)}
+button.chip:hover{border-color:var(--navy2)}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
+.b-s{--c:var(--s)} .b-y{--c:var(--y)} .b-p{--c:var(--p)}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:6px;background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c);border:1px solid color-mix(in srgb,var(--c) 28%,#fff)}
+.btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2);background:var(--paper);color:var(--ink);padding:7px 14px;border-radius:8px;font-size:14.5px}
+.btn:hover{border-color:var(--navy2);text-decoration:none}
+.btn.pri{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.input{border:1px solid var(--line2);border-radius:8px;padding:8px 12px;background:#fff;outline:none;min-width:0}
+.input:focus{border-color:var(--navy2);box-shadow:0 0 0 3px rgba(44,82,130,.12)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.grid{display:grid;gap:16px}
+mark{background:var(--hl);color:inherit;border-radius:2px;padding:0 1px}
+mark.cur{background:#ffb84d;outline:2px solid #e08a00}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+.loading{display:flex;align-items:center;gap:10px;color:var(--muted);padding:30px}
+.spin{width:18px;height:18px;border:2px solid var(--line2);border-top-color:var(--navy);border-radius:50%;animation:sp 0.8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.crumb{font-size:14px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--muted)}
+
+/* home */
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;align-items:stretch}
+.hero .lead{padding:30px 32px;background:linear-gradient(135deg,#1f3a5f,#2c4f7c);color:#fff;border-radius:14px;position:relative;overflow:hidden}
+.hero .lead:after{content:"๒๕๔๐";position:absolute;right:-10px;bottom:-40px;font-family:"Noto Serif Thai";font-size:150px;opacity:.07;font-weight:700}
+.hero h1{font-size:30px;margin-bottom:10px}
+.hero p{opacity:.9;margin:0 0 18px;max-width:58ch}
+.hero .bigsearch{display:flex;gap:8px;max-width:520px}
+.hero .bigsearch input{flex:1;border:0;border-radius:10px;padding:12px 16px;font-size:16px;outline:none}
+.hero .bigsearch button{border:0;border-radius:10px;padding:0 18px;background:var(--gold);color:#fff;font-weight:600}
+.sugg{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.sugg button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:3px 11px;font-size:13.5px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{padding:16px 18px}
+.stat b{display:block;font-family:"Noto Serif Thai";font-size:30px;color:var(--navy);line-height:1.2}
+.stat span{color:var(--ink2);font-size:14.5px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;margin:30px 0 12px;gap:10px}
+.sec-h h2{font-size:21px;margin:0}
+.timeline{padding:16px 18px 10px;overflow-x:auto}
+.timeline svg{display:block;min-width:760px;width:100%}
+.timeline .m{cursor:pointer}
+.timeline .m:hover circle{stroke:#000;stroke-width:1.5}
+.quick{grid-template-columns:repeat(4,1fr)}
+.qcard{padding:18px;display:block;color:var(--ink);transition:transform .15s}
+.qcard:hover{text-decoration:none;transform:translateY(-2px);border-color:var(--gold)}
+.qcard h3{font-size:17px;margin:8px 0 4px}
+.qcard p{margin:0;color:var(--ink2);font-size:14.5px}
+.qicon{width:38px;height:38px;border-radius:9px;background:var(--gold2);display:grid;place-items:center;color:var(--gold)}
+
+/* meetings list */
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.mlist{display:grid;gap:10px}
+.month-h{font-family:"Noto Serif Thai";font-weight:600;color:var(--ink2);margin:18px 0 4px;font-size:16px;display:flex;align-items:center;gap:10px}
+.month-h:after{content:"";flex:1;height:1px;background:var(--line)}
+.mrow{display:grid;grid-template-columns:86px 1fr auto;gap:16px;padding:14px 18px;align-items:center;color:var(--ink);border-left:4px solid var(--c)}
+.mrow:hover{text-decoration:none;border-color:var(--line2);border-left-color:var(--c);background:#fff}
+.dbox{text-align:center;line-height:1.15}
+.dbox b{display:block;font-family:"Noto Serif Thai";font-size:26px;color:var(--c)}
+.dbox span{font-size:13px;color:var(--ink2)}
+.mrow h3{font-size:16.5px;margin:2px 0 4px;font-family:Sarabun;font-weight:600}
+.mrow .toc1{color:var(--ink2);font-size:14.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mrow .meta{text-align:right;font-size:13.5px;color:var(--muted);white-space:nowrap}
+
+/* reader */
+.reader{display:grid;grid-template-columns:300px minmax(0,1fr);gap:22px;align-items:start}
+.side{position:sticky;top:120px;max-height:calc(100vh - 140px);overflow:auto;padding:14px 6px 14px 14px}
+.side h4{margin:4px 8px 8px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
+.toc a{display:flex;gap:8px;justify-content:space-between;padding:6px 8px;border-radius:6px;color:var(--ink);font-size:14.5px;line-height:1.45}
+.toc a:hover{background:var(--bg);text-decoration:none}
+.toc a .pg{color:var(--muted);font-size:12.5px;white-space:nowrap;padding-top:2px}
+.toc .th{padding:8px 8px 2px;font-weight:600;font-size:14px;color:var(--ink2)}
+.rhead{padding:20px 24px;margin-bottom:14px}
+.rhead h1{font-size:23px;margin:6px 0 6px}
+.rtools{position:sticky;top:105px;z-index:5;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 14px;margin-bottom:14px;background:rgba(255,253,248,.96);backdrop-filter:blur(6px)}
+.rtools .find{display:flex;align-items:center;gap:6px;flex:1;min-width:220px}
+.rtools .find input{flex:1}
+.doc{padding:28px 40px 40px;font-size:var(--fs);line-height:1.85}
+.doc p{margin:0 0 .75em;text-align:justify;text-justify:inter-character;overflow-wrap:anywhere}
+.doc p.c{text-align:center}
+.doc p.h{font-weight:600}
+.doc .spk{font-weight:700;color:var(--navy)}
+.doc .pmark{display:flex;align-items:center;gap:10px;margin:22px 0 14px;color:var(--muted);font-size:13px;scroll-margin-top:170px}
+.doc .pmark:before,.doc .pmark:after{content:"";flex:1;height:1px;background:var(--line)}
+.doc p.flash{animation:fl 2.2s ease}
+@keyframes fl{0%,40%{background:var(--gold2)}100%{background:transparent}}
+.doc p{scroll-margin-top:170px}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
+.pager a{max-width:48%}
+.sidebtn{display:none}
+
+/* constitution */
+.law{display:grid;grid-template-columns:320px minmax(0,1fr);gap:22px;align-items:start}
+.chap a{display:block;padding:7px 10px;border-radius:6px;color:var(--ink);font-size:14.5px}
+.chap a:hover{background:var(--bg);text-decoration:none}
+.chap a.on{background:var(--navy);color:#fff}
+.chap .part{padding-left:22px;font-size:13.5px;color:var(--ink2)}
+.sect{padding:18px 22px;margin-bottom:12px;scroll-margin-top:130px}
+.sect h3{font-size:18px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.sect h3 small{font-family:Sarabun;font-weight:500;color:var(--gold);font-size:14.5px}
+.sect p{margin:0 0 .5em;line-height:1.85;font-size:16.5px}
+.sect p+p{text-indent:2em}
+.refs{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line2);display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}
+.preamble{padding:24px 28px;line-height:1.9;text-align:justify}
+.parth{font-family:"Noto Serif Thai";font-size:17px;color:var(--ink2);margin:20px 0 10px}
+
+/* members */
+.mgrid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.mcard{padding:14px;display:flex;gap:12px;align-items:center;color:var(--ink)}
+.mcard:hover{text-decoration:none;border-color:var(--gold)}
+.mcard img,.ph{width:58px;height:62px;object-fit:cover;border-radius:7px;background:var(--bg);flex:none}
+.mcard b{display:block;font-size:15px;line-height:1.35}
+.mcard span{font-size:12.5px;color:var(--muted);line-height:1.35;display:block}
+.profile{display:grid;grid-template-columns:220px 1fr;gap:26px;padding:26px}
+.profile img{width:100%;border-radius:10px;border:1px solid var(--line)}
+.profile dl{margin:0} .profile dt{font-weight:600;color:var(--navy);margin-top:14px}
+.profile dd{margin:4px 0 0} .profile dd div{padding:2px 0}
+
+/* search */
+.sbar{display:flex;gap:10px;margin-bottom:14px}
+.sbar input{flex:1;font-size:17px;padding:11px 16px}
+.res-m{margin-bottom:14px;overflow:hidden}
+.res-m .rh{display:flex;justify-content:space-between;gap:12px;padding:12px 18px;border-bottom:1px solid var(--line);background:#fcfaf4;align-items:center}
+.res-m .rh a{font-weight:600;color:var(--ink)}
+.snip{display:block;padding:10px 18px;color:var(--ink);border-bottom:1px solid #f0ebde;font-size:15px;line-height:1.7}
+.snip:hover{background:#fff;text-decoration:none}
+.snip .pg{color:var(--muted);font-size:12.5px;margin-right:8px}
+.more{padding:8px 18px;font-size:14px}
+.sumbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.progress{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin:10px 0}
+.progress div{height:100%;background:var(--gold);transition:width .2s}
+.stabs{display:flex;gap:6px;margin:4px 0 14px;flex-wrap:wrap}
+
+/* about */
+.about{display:grid;grid-template-columns:240px minmax(0,1fr);gap:22px;align-items:start}
+.about .doc{padding:28px 36px}
+.about .side a{display:block;padding:8px 10px;border-radius:6px;color:var(--ink)}
+.about .side a.on{background:var(--navy);color:#fff}
+
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:9px 18px;border-radius:9px;font-size:14px;z-index:99;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr} .quick{grid-template-columns:1fr 1fr}
+  .reader,.law,.about{grid-template-columns:minmax(0,1fr)}
+  .doc p{text-align:left}
+  .rtools .find{min-width:0;flex-basis:100%;order:2}
+  .brand{max-width:100%}
+  .side{position:fixed;inset:0 25% 0 0;max-height:none;top:0;z-index:40;transform:translateX(-102%);transition:transform .2s;border-radius:0;padding-top:20px;background:var(--paper)}
+  .side.open{transform:none;box-shadow:0 0 0 100vmax rgba(0,0,0,.35)}
+  .sidebtn{display:inline-flex}
+  .about .side{position:static;transform:none;inset:auto}
+  .doc{padding:20px 18px}
+  .profile{grid-template-columns:1fr} .profile img{max-width:180px}
+  .brand small{display:none}
+}
+@media (max-width:600px){
+  .top-in{flex-wrap:wrap;gap:8px} .gsearch{max-width:none;flex-basis:100%}
+  nav.tabs{top:104px} .rtools{top:150px}
+  .mrow{grid-template-columns:62px 1fr} .mrow .meta{grid-column:2;text-align:left}
+  .quick{grid-template-columns:1fr} .stats{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:24px}
+}
+@media print{header.top,nav.tabs,.rtools,.side,footer,.pager{display:none!important} .reader{display:block} .doc{border:0;box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="#home"><span class="seal">สสร</span><span><b>ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ</b><small>รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2540</small></span></a>
+  <form class="gsearch" id="gform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="gq" placeholder="ค้นหาข้อความในรายงานการประชุม มาตรา หรือชื่อสมาชิก" autocomplete="off"></form>
+</div></header>
+<nav class="tabs"><div class="tabs-in" id="tabs">
+  <a href="#home" data-t="home">หน้าแรก</a>
+  <a href="#meetings" data-t="meetings">รายงานการประชุม</a>
+  <a href="#law" data-t="law">รัฐธรรมนูญ 2540</a>
+  <a href="#members" data-t="members">สมาชิก สสร.</a>
+  <a href="#search" data-t="search">ค้นหาขั้นสูง</a>
+  <a href="#about" data-t="about">เกี่ยวกับฐานข้อมูล</a>
+</div></nav>
+<main id="app"><div class="loading"><div class="spin"></div>กำลังโหลดฐานข้อมูล…</div></main>
+<footer>ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ (สสร.) พ.ศ. 2540 · แปลงจากซีดีรอมต้นฉบับเป็นระบบออนไลน์ · <span id="fver"></span></footer>
+<div class="toast" id="toast"></div>
+<script>
+const SCAN_BASE = /*SCAN*/"scans/"/*SCAN*/;   // e.g. "scans/" in the full static-site package
+const $ = (s, el=document) => el.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const TH_DIG = '๐๑๒๓๔๕๖๗๘๙';
+const toTh = n => String(n).replace(/\d/g, d => TH_DIG[d]);
+const norm = s => s.replace(/[๐-๙]/g, c => String(TH_DIG.indexOf(c))).toLowerCase();
+const MONTHS = ['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
+const MSHORT = ['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
+let DB = null, BYID = {}, LAW = {}, MEM = {};
+const TCACHE = {};
+const state = { body: new Set(['s','y','p']), q: '', lastSearch: null, hlTerms: [], fs: 17, lawFilter: '', memFilter: '', memKind: '' };
+try { const f = +localStorage.getItem('fs'); if (f) state.fs = f; } catch(e) {}
+
+function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('show'),1800); }
+function bodyName(b){ return DB.bodies[b]; }
+function bodyShort(b){ return {s:'สสร.', y:'กมธ.ยกร่าง', p:'กมธ.พิจารณาร่าง'}[b]; }
+function mTitle(m){ return `${bodyName(m.body)} ครั้งที่ ${m.no || m.seq}`; }
+function mDate(m){ return m.thaiDate; }
+
+async function loadCore(){
+  const r = await fetch('data/core.json'); DB = await r.json();
+  DB.meetings.forEach(m => BYID[m.id] = m);
+  DB.constitution.sections.forEach(s => LAW[s.n] = s);
+  DB.members.forEach(m => MEM[m.id] = m);
+  // reverse index: meeting -> sections discussed
+  DB.constitution.sections.forEach(s => (s.refs||[]).forEach(r => { const m = BYID[r.m]; if (m) (m.law ||= new Set()).add(s.n); }));
+}
+async function gunzipB64(b64){
+  const bin = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+  const ds = new DecompressionStream('gzip');
+  const txt = await new Response(new Blob([bin]).stream().pipeThrough(ds)).text();
+  return JSON.parse(txt);
+}
+async function loadT(id){
+  if (TCACHE[id]) return TCACHE[id];
+  const p = (async () => { const r = await fetch(`data/t/${id}.json`); const j = await r.json(); const paras = await gunzipB64(j.gz); return paras; })();
+  TCACHE[id] = p; return p;
+}
+
+/* ------------------------------------------------------------- router */
+window.addEventListener('hashchange', route);
+function setTab(t){ document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === t)); }
+async function route(){
+  const h = location.hash.slice(1) || 'home';
+  const app = $('#app');
+  let m;
+  if (h === 'home') { setTab('home'); viewHome(app); }
+  else if (h === 'meetings' || /^meetings-[syp]$/.test(h)) { setTab('meetings'); if (h.length>8) { state.body = new Set([h.slice(-1)]); } viewMeetings(app); }
+  else if ((m = h.match(/^m-([syp]t\d{6})(?:-(p|i)(\d+))?$/))) { setTab('meetings'); await viewReader(app, m[1], m[2], m[3] ? +m[3] : null); return; }
+  else if (h === 'law' || (m = h.match(/^law-(\d+)$/)) || (m = h.match(/^ch-(\d+)$/))) { setTab('law'); viewLaw(app, h); }
+  else if (h === 'members') { setTab('members'); viewMembers(app); }
+  else if ((m = h.match(/^member-(\d+)$/))) { setTab('members'); viewMember(app, +m[1]); }
+  else if (h === 'search') { setTab('search'); viewSearch(app); }
+  else if (h === 'about' || (m = h.match(/^about-([a-z0-9]+)$/))) { setTab('about'); viewAbout(app, m ? m[1] : 'about'); }
+  else { setTab('home'); viewHome(app); }
+  if (!/^law-|^ch-/.test(h)) window.scrollTo(0, 0);
+}
+
+/* ------------------------------------------------------------- home */
+function viewHome(app){
+  const ms = DB.meetings;
+  const pages = ms.reduce((a,m)=>a+(m.pages||0),0);
+  const scans = ms.reduce((a,m)=>a+(m.scanPages||0),0);
+  const cnt = b => ms.filter(m=>m.body===b).length;
+  app.innerHTML = `
+  <section class="hero">
+    <div class="lead">
+      <h1>ค้นคืนเจตนารมณ์ของรัฐธรรมนูญ ฉบับประชาชน</h1>
+      <p>รายงานการประชุมฉบับเต็มของสภาร่างรัฐธรรมนูญ (สสร.) คณะกรรมาธิการยกร่าง และคณะกรรมาธิการพิจารณาร่างรัฐธรรมนูญ ตั้งแต่มกราคมถึงตุลาคม 2540 พร้อมตัวบทรัฐธรรมนูญ 336 มาตราและประวัติสมาชิก สสร. ทั้ง 99 คน</p>
+      <form class="bigsearch" id="hform"><input id="hq" placeholder="เช่น ศาลรัฐธรรมนูญ, บัญชีรายชื่อ, สิทธิชุมชน"><button>ค้นหา</button></form>
+      <div class="sugg">${['ศาลรัฐธรรมนูญ','ผู้ตรวจการแผ่นดิน','บัญชีรายชื่อ','สิทธิชุมชน','การกระจายอำนาจ','ป.ป.ช.','วุฒิสภา'].map(s=>`<button data-q="${s}">${s}</button>`).join('')}</div>
+    </div>
+    <div class="stats">
+      <div class="card stat"><b>${ms.length}</b><span>ครั้งของการประชุม<br><span class="small muted">สสร. ${cnt('s')} · ยกร่าง ${cnt('y')} · พิจารณาร่าง ${cnt('p')}</span></span></div>
+      <div class="card stat"><b>${pages.toLocaleString()}</b><span>หน้าของรายงานการประชุม<br><span class="small muted">ค้นหาได้ทุกคำ</span></span></div>
+      <div class="card stat"><b>336</b><span>มาตรา<br><span class="small muted">เชื่อมโยงกับการประชุมที่อภิปราย</span></span></div>
+      <div class="card stat"><b>99</b><span>สมาชิก สสร.<br><span class="small muted">ประวัติและคุณวุฒิ</span></span></div>
+    </div>
+  </section>
+  <div class="sec-h"><h2>ลำดับเวลาการประชุม พ.ศ. 2540</h2><span class="small muted">คลิกจุดเพื่อเปิดรายงานการประชุม · ขนาดจุดตามจำนวนหน้า</span></div>
+  <div class="card timeline">${timelineSVG()}</div>
+  <div class="sec-h"><h2>เริ่มต้นใช้งาน</h2></div>
+  <div class="grid quick">
+    ${qcard('#meetings','<path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/>','รายงานการประชุม','เปิดอ่านรายงานการประชุมฉบับเต็มตามวันที่ พร้อมสารบัญและเลขหน้า')}
+    ${qcard('#law','<path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/>','รัฐธรรมนูญ 2540','อ่านตัวบทรายมาตรา และไปยังการประชุมที่พิจารณามาตรานั้น')}
+    ${qcard('#members','<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>','สมาชิก สสร.','ประวัติ คุณวุฒิ และค้นหาการอภิปรายของสมาชิกแต่ละท่าน')}
+    ${qcard('#search','<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>','ค้นหาขั้นสูง','ค้นหาคำหรือวลีพร้อมกันทุกการประชุม กรองตามคณะและช่วงเวลา')}
+  </div>`;
+  $('#hform').onsubmit = e => { e.preventDefault(); goSearch($('#hq').value); };
+  app.querySelectorAll('.sugg button').forEach(b => b.onclick = () => goSearch(b.dataset.q));
+  app.querySelectorAll('.timeline .m').forEach(g => g.onclick = () => location.hash = 'm-' + g.dataset.id);
+}
+function qcard(href, path, h, p){ return `<a class="card qcard" href="${href}"><div class="qicon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${path}</svg></div><h3>${h}</h3><p>${p}</p></a>`; }
+function timelineSVG(){
+  const W = 1000, L = 150, R = 20, top = 30, rowH = 46;
+  const t0 = Date.UTC(1997,0,1), t1 = Date.UTC(1997,9,31);
+  const x = d => L + (W-L-R) * (Date.parse(d+'T00:00:00Z') - t0) / (t1 - t0);
+  const rows = [['y','คณะกรรมาธิการยกร่าง'],['p','คณะกรรมาธิการพิจารณาร่าง'],['s','สภาร่างรัฐธรรมนูญ']];
+  let s = `<svg viewBox="0 0 ${W} ${top + rows.length*rowH + 44}" role="img" aria-label="ลำดับเวลาการประชุม">`;
+  for (let mo = 0; mo <= 9; mo++){ const xx = L + (W-L-R) * (Date.UTC(1997,mo,1)-t0)/(t1-t0); s += `<line x1="${xx}" x2="${xx}" y1="${top-8}" y2="${top+rows.length*rowH}" stroke="#e3ddcf"/><text x="${xx+4}" y="${top-12}" font-size="12" fill="#7a8091">${MSHORT[mo]}</text>`; }
+  rows.forEach(([b,label],i) => {
+    const y = top + i*rowH + rowH/2;
+    s += `<text x="0" y="${y+4}" font-size="13" fill="#4a5161">${label}</text><line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#ece6d8"/>`;
+    DB.meetings.filter(m=>m.body===b).forEach(m => {
+      const r = 3 + Math.sqrt(m.pages||1)/1.6;
+      s += `<g class="m" data-id="${m.id}"><title>${esc(mTitle(m))} — ${m.thaiDate} (${m.pages} หน้า)</title><circle cx="${x(m.iso)}" cy="${y}" r="${Math.min(r,13)}" fill="var(--${b})" fill-opacity=".78" stroke="#fff"/></g>`;
+    });
+  });
+  const ev = [['1997-01-07','ประชุม สสร. ครั้งแรก',0],['1997-08-15','สสร. ลงมติเห็นชอบร่าง',0],['1997-10-11','ประกาศใช้ 11 ต.ค. 2540',14]];
+  ev.forEach(([d,t,dy]) => { const xx = x(d); const yy = top + rows.length*rowH + 16 + dy; s += `<path d="M${xx} ${yy-12} v6" stroke="#a8822f" stroke-width="2"/><text x="${xx}" y="${yy+4}" font-size="11.5" fill="#a8822f" text-anchor="${d>'1997-09'?'end':'start'}">${t}</text>`; });
+  return s + '</svg>';
+}
+
+/* ------------------------------------------------------------- meetings */
+function viewMeetings(app){
+  app.innerHTML = `<h2>รายงานการประชุม</h2><p class="muted" style="margin-top:-4px">รายงานการประชุมทั้งหมด ${DB.meetings.length} ครั้ง เรียงตามวันที่ — เลือกคณะเพื่อกรอง</p>
+  <div class="toolbar" id="bf"></div><div class="mlist" id="ml"></div>`;
+  const bf = $('#bf');
+  const draw = () => {
+    bf.innerHTML = ['y','p','s'].map(b => `<button class="chip ${state.body.has(b)?'on':''} b-${b}" data-b="${b}"><span class="dot" style="background:var(--${b})"></span>${bodyName(b)} (${DB.meetings.filter(m=>m.body===b).length})</button>`).join('') +
+      `<input class="input" id="mfilter" placeholder="กรองจากสารบัญ เช่น วุฒิสภา" style="margin-left:auto;width:260px" value="${esc(state.mf||'')}">`;
+    bf.querySelectorAll('button').forEach(x => x.onclick = () => { const b = x.dataset.b; if (state.body.has(b) && state.body.size>1) state.body.delete(b); else state.body.add(b); draw(); });
+    const fi = $('#mfilter'); fi.oninput = () => { state.mf = fi.value; list(); };
+    list();
+  };
+  const list = () => {
+    const f = norm(state.mf || '');
+    const ms = DB.meetings.filter(m => state.body.has(m.body) && (!f || m.toc.some(t => norm(t.t).includes(f))));
+    let html = '', cur = '';
+    ms.forEach(m => {
+      const mo = m.iso.slice(0,7);
+      if (mo !== cur){ cur = mo; html += `<div class="month-h">${MONTHS[+mo.slice(5)-1]} 2540</div>`; }
+      const items = m.toc.filter(t => t.p.length).slice(0,3).map(t => t.t).join(' · ');
+      const d = +m.iso.slice(8);
+      html += `<a class="card mrow b-${m.body}" href="#m-${m.id}"><div class="dbox"><b>${d}</b><span>${MSHORT[+m.iso.slice(5,7)-1]} 40</span></div>
+        <div><span class="tag">${bodyShort(m.body)}</span> <h3 style="display:inline">${esc(mTitle(m))}</h3><div class="toc1">${esc(items || 'รายงานการประชุม')}</div></div>
+        <div class="meta">${m.pages ? m.pages + ' หน้า' : ''}${m.law ? `<br>${m.law.size} มาตรา` : ''}</div></a>`;
+    });
+    $('#ml').innerHTML = html || '<div class="empty">ไม่พบรายการ</div>';
+  };
+  draw();
+}
+
+/* ------------------------------------------------------------- reader */
+function pgRange(a){ a=[...new Set(a)].sort((x,y)=>x-y); return a.length>3 ? `${a[0]}–${a[a.length-1]}` : a.join(', '); }
+function speakerize(t){
+  const m = t.match(/^(.{2,90}?)\s:\s/);
+  if (m && !/[.]{3}/.test(m[1])) return `<span class="spk">${esc(m[1])}</span> : ${esc(t.slice(m[0].length))}`;
+  return esc(t);
+}
+function hl(html, terms){
+  if (!terms || !terms.length) return html;
+  // highlight on text nodes only (no tags inside our generated html except span.spk)
+  const re = new RegExp(terms.map(t => t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/\d/g, d => `[${d}${TH_DIG[d]}]`)).join('|'), 'gi');
+  return html.replace(/(^|>)([^<]+)/g, (all, a, txt) => a + txt.replace(re, s => `<mark>${s}</mark>`));
+}
+async function viewReader(app, id, mode, num){
+  const m = BYID[id];
+  if (!m){ app.innerHTML = '<div class="empty">ไม่พบการประชุมนี้</div>'; return; }
+  const same = app.dataset.doc === id;
+  if (!same){
+    app.innerHTML = `<div class="loading"><div class="spin"></div>กำลังเปิดรายงานการประชุม…</div>`;
+    let paras;
+    try { paras = await loadT(id); } catch(e) { app.innerHTML = `<div class="empty">โหลดไม่สำเร็จ (${esc(e.message)})</div>`; return; }
+    const idx = DB.meetings.indexOf(m);
+    const prev = DB.meetings.slice(0, idx).reverse().find(x => x.body === m.body), next = DB.meetings.slice(idx+1).find(x => x.body === m.body);
+    const tocHtml = m.toc.length ? m.toc.map(t => t.p.length ? `<a href="#m-${id}-p${t.p[0]}"><span>${esc(t.t)}</span><span class="pg">น. ${pgRange(t.p)}</span></a>` : `<div class="th">${esc(t.t)}</div>`).join('') : '<div class="muted small" style="padding:8px">ไม่มีสารบัญ</div>';
+    const lawList = m.law ? [...m.law].sort((a,b)=>a-b) : [];
+    let body = '', pi = 0;
+    paras.forEach((p, i) => {
+      if (p[0] === 'pg') body += `<div class="pmark" id="pg-${p[1]}">หน้า ${p[1]}</div>`;
+      else body += `<p id="i-${i}" class="${p[0]}">${speakerize(p[1])}</p>`;
+    });
+    const scanBtn = SCAN_BASE ? `<a class="btn" href="${SCAN_BASE}${m.scan}.pdf" target="_blank" rel="noopener">${icon('file')} ภาพสแกนต้นฉบับ (PDF ${m.scanPages} หน้า)</a>` : `<button class="btn" disabled title="ภาพสแกนต้นฉบับอยู่ในชุดเว็บไซต์ฉบับเต็ม (โฟลเดอร์ scans)">${icon('file')} ภาพสแกนต้นฉบับ (${m.scanPages} หน้า)</button>`;
+    app.innerHTML = `
+    <div class="crumb"><a href="#meetings">รายงานการประชุม</a> › ${bodyName(m.body)}</div>
+    <div class="reader">
+      <aside class="card side" id="side"><h4>สารบัญ</h4><div class="toc">${tocHtml}</div>
+        ${lawList.length ? `<h4 style="margin-top:16px">มาตราที่เกี่ยวข้อง</h4><div class="row" style="padding:0 8px 8px;gap:5px">${lawList.map(n=>`<a class="chip" href="#law-${n}">ม. ${n}</a>`).join('')}</div>` : ''}
+      </aside>
+      <div>
+        <div class="card rhead b-${m.body}"><span class="tag">${bodyName(m.body)}</span>
+          <h1>${esc(mTitle(m))}</h1>
+          <div class="muted">${mDate(m)} · ${m.pages || '–'} หน้า · ${m.chars.toLocaleString()} ตัวอักษร</div>
+          <div class="row" style="margin-top:12px">${scanBtn}<button class="btn" id="cite">${icon('quote')} คัดลอกการอ้างอิง</button><button class="btn" id="plink">${icon('link')} คัดลอกลิงก์</button></div>
+        </div>
+        <div class="card rtools">
+          <button class="btn sidebtn" id="sbtn">☰ สารบัญ</button>
+          <div class="find"><input class="input" id="fq" placeholder="ค้นหาในรายงานนี้"><span class="small muted" id="fc"></span><button class="btn" id="fp" title="ก่อนหน้า">↑</button><button class="btn" id="fn" title="ถัดไป">↓</button></div>
+          <button class="btn" id="fsm" title="ลดขนาดตัวอักษร">ก-</button><button class="btn" id="fsp" title="เพิ่มขนาดตัวอักษร">ก+</button>
+        </div>
+        <article class="card doc" id="doc">${body}</article>
+        <div class="pager">${prev ? `<a class="btn" href="#m-${prev.id}">← ${prev.thaiDate}</a>` : '<span></span>'}${next ? `<a class="btn" href="#m-${next.id}">${next.thaiDate} →</a>` : ''}</div>
+      </div>
+    </div>`;
+    app.dataset.doc = id;
+    document.documentElement.style.setProperty('--fs', state.fs + 'px');
+    setupReader(m);
+  }
+  // highlight from global search
+  const doc = $('#doc');
+  if (state.hlTerms.length && !doc.dataset.hl){ doc.dataset.hl = '1'; $('#fq').value = state.hlTerms.join(' '); runFind(true); }
+  let target = null;
+  if (mode === 'p') target = $('#pg-' + num);
+  if (mode === 'i') { target = $('#i-' + num); if (target){ target.classList.remove('flash'); void target.offsetWidth; target.classList.add('flash'); } }
+  if (target) target.scrollIntoView({block: mode === 'i' ? 'center' : 'start'}); else if (!same) window.scrollTo(0,0);
+  $('#side').classList.remove('open');
+}
+window.addEventListener('hashchange', () => { if (!/^#m-/.test(location.hash)) { const a = $('#app'); if (a) delete a.dataset.doc; } });
+let FIND = {marks: [], i: -1};
+function runFind(keep){
+  const doc = $('#doc'); if (!doc) return;
+  const q = $('#fq').value.trim();
+  // reset
+  doc.querySelectorAll('p').forEach(p => { if (p.dataset.o !== undefined) { p.innerHTML = p.dataset.o; delete p.dataset.o; } });
+  FIND = {marks: [], i: -1};
+  if (!q){ $('#fc').textContent = ''; return; }
+  const terms = parseQuery(q).terms;
+  const nterms = terms.map(norm);
+  doc.querySelectorAll('p').forEach(p => {
+    const t = norm(p.textContent);
+    if (nterms.some(x => t.includes(x))) { p.dataset.o = p.innerHTML; p.innerHTML = hl(p.innerHTML, terms); }
+  });
+  FIND.marks = [...doc.querySelectorAll('mark')];
+  $('#fc').textContent = FIND.marks.length ? `${FIND.marks.length} แห่ง` : 'ไม่พบ';
+  if (!keep && FIND.marks.length) stepFind(1);
+}
+function stepFind(d){
+  if (!FIND.marks.length) return;
+  if (FIND.i >= 0) FIND.marks[FIND.i].classList.remove('cur');
+  FIND.i = (FIND.i + d + FIND.marks.length) % FIND.marks.length;
+  const mk = FIND.marks[FIND.i]; mk.classList.add('cur'); mk.scrollIntoView({block:'center'});
+  $('#fc').textContent = `${FIND.i+1}/${FIND.marks.length}`;
+}
+function setupReader(m){
+  let t; $('#fq').oninput = () => { clearTimeout(t); t = setTimeout(() => runFind(false), 300); };
+  $('#fq').onkeydown = e => { if (e.key === 'Enter'){ e.preventDefault(); stepFind(e.shiftKey ? -1 : 1); } };
+  $('#fn').onclick = () => stepFind(1); $('#fp').onclick = () => stepFind(-1);
+  const setFs = v => { state.fs = Math.max(14, Math.min(24, v)); document.documentElement.style.setProperty('--fs', state.fs + 'px'); try{localStorage.setItem('fs', state.fs)}catch(e){} };
+  $('#fsm').onclick = () => setFs(state.fs - 1); $('#fsp').onclick = () => setFs(state.fs + 1);
+  $('#sbtn').onclick = () => $('#side').classList.toggle('open');
+  $('#side').addEventListener('click', e => { if (e.target.closest('a')) $('#side').classList.remove('open'); });
+  const curPage = () => { let pg = null; document.querySelectorAll('#doc .pmark').forEach(el => { if (el.getBoundingClientRect().top < 200) pg = el.id.slice(3); }); return pg; };
+  $('#cite').onclick = () => { const pg = curPage(); copy(`รายงานการประชุม${bodyName(m.body)} ครั้งที่ ${m.no || m.seq} วันที่ ${m.thaiDate}${pg ? ` หน้า ${pg}` : ''}. ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ พ.ศ. 2540.`, 'คัดลอกการอ้างอิงแล้ว'); };
+  $('#plink').onclick = () => { const pg = curPage(); const u = location.href.split('#')[0] + `#m-${m.id}${pg ? '-p' + pg : ''}`; copy(u, 'คัดลอกลิงก์แล้ว'); };
+}
+async function copy(s, msg){ try { await navigator.clipboard.writeText(s); toast(msg); } catch(e) { prompt2(s); } }
+function prompt2(s){ toast('คัดลอกไม่ได้ — เลือกข้อความด้านล่างเพื่อคัดลอก'); const d = document.createElement('textarea'); d.value = s; d.style.cssText='position:fixed;bottom:60px;left:20px;right:20px;height:80px;z-index:100'; document.body.appendChild(d); d.select(); setTimeout(()=>d.remove(), 8000); }
+function icon(n){
+  const p = {file:'<path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/>', quote:'<path d="M7 7h4v4c0 3-2 5-4 5M14 7h4v4c0 3-2 5-4 5"/>', link:'<path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1"/><path d="M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/>'}[n];
+  return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+}
+
+/* ------------------------------------------------------------- constitution */
+function viewLaw(app, h){
+  const C = DB.constitution;
+  let ci = 0, target = null;
+  let m;
+  if ((m = h.match(/^law-(\d+)$/))) { target = +m[1]; ci = C.chapters.findIndex(c => c.parts.some(p => p.sections.includes(target))); if (ci < 0) ci = 0; }
+  if ((m = h.match(/^ch-(\d+)$/))) ci = +m[1];
+  const exists = app.dataset.view === 'law' && +app.dataset.ci === ci && !state.lawFilter;
+  if (!exists){
+    const nav = `<a href="#ch-0" data-ci="-1" class="${ci===-1?'on':''}" id="pre">คำปรารภ</a>` + C.chapters.map((c,i) => `<a href="#ch-${i}" class="${i===ci?'on':''}">${esc(c.title)} <span class="muted small">(${c.parts.reduce((a,p)=>a+p.sections.length,0)})</span></a>`).join('');
+    app.innerHTML = `<div class="crumb">รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2540</div>
+    <div class="law"><aside class="card side chap" id="side">
+      <div style="padding:0 8px 10px"><input class="input" id="lf" placeholder="ค้นหาในตัวบท / เลขมาตรา" style="width:100%" value="${esc(state.lawFilter)}"></div>${nav}</aside>
+    <div><div class="row" style="justify-content:space-between;margin-bottom:10px"><h2 style="margin:0" id="lh"></h2><button class="btn sidebtn" id="sbtn">☰ หมวด</button></div><div id="lawc"></div></div></div>`;
+    app.dataset.view = 'law'; app.dataset.ci = ci;
+    $('#sbtn').onclick = () => $('#side').classList.toggle('open');
+    $('#pre').onclick = e => { e.preventDefault(); drawPre(); };
+    const lf = $('#lf'); let t;
+    lf.oninput = () => { clearTimeout(t); t = setTimeout(() => { state.lawFilter = lf.value.trim(); if (state.lawFilter) drawFilter(); else drawChap(ci); }, 250); };
+    if (state.lawFilter) drawFilter(); else drawChap(ci);
+  }
+  if (target){ const el = $('#s-' + target); if (el){ el.scrollIntoView({block:'start'}); el.classList.add('flash'); } }
+  else window.scrollTo(0,0);
+  const sd = $('#side'); if (sd) sd.classList.remove('open');
+}
+function sectHTML(s, terms){
+  const refs = (s.refs||[]).map(r => { const m = BYID[r.m]; if (!m) return ''; return `<a class="chip b-${m.body}" href="#m-${m.id}${r.p ? '-p'+r.p : ''}"><span class="dot" style="background:var(--${m.body})"></span>${bodyShort(m.body)} ${m.thaiDate}</a>`; }).join('');
+  const txt = s.text.map((t,i) => { let h = esc(i===0 ? t.replace(/^มาตรา\s*[๐-๙\d]+\s*/, '') : t); return `<p>${hl(h, terms)}</p>`; }).join('');
+  return `<div class="card sect" id="s-${s.n}"><h3>มาตรา ${toTh(s.n)} ${s.topic ? `<small>${esc(s.topic)}</small>` : ''}</h3>${txt}
+    ${refs ? `<div class="refs"><span class="muted">การพิจารณาในที่ประชุม:</span>${refs}</div>` : ''}</div>`;
+}
+function drawChap(ci){
+  const c = DB.constitution.chapters[ci];
+  $('#lh').textContent = c.title;
+  document.querySelectorAll('.chap a').forEach((a,i) => a.classList.toggle('on', i === ci + 1));
+  $('#lawc').innerHTML = c.parts.map(p => (p.title ? `<div class="parth">${esc(p.title)}</div>` : '') + p.sections.map(n => LAW[n] ? sectHTML(LAW[n]) : '').join('')).join('');
+}
+function drawPre(){
+  $('#lh').textContent = 'คำปรารภ';
+  document.querySelectorAll('.chap a').forEach((a,i) => a.classList.toggle('on', i === 0));
+  $('#lawc').innerHTML = `<div class="card preamble serif">${DB.constitution.preamble.map(p => `<p>${esc(p)}</p>`).join('')}</div>`;
+}
+function drawFilter(){
+  const q = state.lawFilter;
+  const n = q.replace(/^ม(าตรา)?\.?\s*/, '');
+  const num = /^\d+$/.test(norm(n)) ? +norm(n) : null;
+  const terms = parseQuery(q).terms, nt = terms.map(norm);
+  let res = num ? [LAW[num]].filter(Boolean) : DB.constitution.sections.filter(s => { const t = norm(s.text.join(' ') + ' ' + s.topic); return nt.every(x => t.includes(x)); });
+  $('#lh').textContent = `ผลการค้นหา “${q}” — ${res.length} มาตรา`;
+  $('#lawc').innerHTML = res.slice(0, 120).map(s => sectHTML(s, num ? [] : terms)).join('') || '<div class="empty">ไม่พบมาตราที่ตรงกับคำค้น</div>';
+}
+
+/* ------------------------------------------------------------- members */
+function viewMembers(app){
+  app.innerHTML = `<h2>สมาชิกสภาร่างรัฐธรรมนูญ (สสร.)</h2><p class="muted" style="margin-top:-4px">สมาชิกทั้ง 99 คน ประกอบด้วยผู้แทนจังหวัด 76 คน และผู้เชี่ยวชาญ/ผู้มีประสบการณ์ 23 คน</p>
+  <div class="toolbar"><input class="input" id="mf" placeholder="ค้นหาชื่อ จังหวัด หรือสาขา" style="width:300px" value="${esc(state.memFilter)}">
+   ${['','จังหวัด','ผู้เชี่ยวชาญ/ผู้มีประสบการณ์'].map(k => `<button class="chip ${state.memKind===k?'on':''}" data-k="${k}">${k || 'ทั้งหมด'}</button>`).join('')}</div>
+  <div class="grid mgrid" id="mg"></div>`;
+  const draw = () => {
+    const f = norm(state.memFilter);
+    const ms = DB.members.filter(m => (!state.memKind || m.kind === state.memKind) && (!f || norm(m.name + ' ' + m.label + ' ' + m.role).includes(f)));
+    $('#mg').innerHTML = ms.map(m => `<a class="card mcard" href="#member-${m.id}">${m.img ? `<img src="${m.img}" alt="" loading="lazy">` : '<div class="ph"></div>'}<div><b>${esc(m.name)}</b><span>${esc(m.role.replace(/^ส\.ส\.ร\.\s*/, ''))}</span></div></a>`).join('') || '<div class="empty">ไม่พบรายชื่อ</div>';
+  };
+  $('#mf').oninput = e => { state.memFilter = e.target.value; draw(); };
+  app.querySelectorAll('.toolbar .chip').forEach(b => b.onclick = () => { state.memKind = b.dataset.k; app.querySelectorAll('.toolbar .chip').forEach(x => x.classList.toggle('on', x === b)); draw(); });
+  draw();
+}
+function viewMember(app, id){
+  const m = MEM[id]; if (!m){ app.innerHTML = '<div class="empty">ไม่พบข้อมูล</div>'; return; }
+  const plain = m.label.split(',')[0].trim();
+  app.innerHTML = `<div class="crumb"><a href="#members">สมาชิก สสร.</a> › ${esc(m.name)}</div>
+  <div class="card profile"><div>${m.img ? `<img src="${m.img}" alt="${esc(m.name)}">` : ''}</div>
+  <div><h1 style="font-size:26px">${esc(m.name)}</h1><div class="muted">${esc(m.role)}</div>
+   <div class="row" style="margin:14px 0 4px"><button class="btn pri" id="sp">ค้นหาการอภิปรายของ ${esc(plain)}</button></div>
+   <dl>${m.sections.map(s => `<dt>${esc(s.h)}</dt><dd>${s.items.map(i => `<div>${esc(i)}</div>`).join('')}</dd>`).join('')}</dl>
+   <p class="small muted" style="margin-top:22px">ข้อมูลตามซีดีรอมต้นฉบับ (พ.ศ. 2544) · ตัดข้อมูลที่อยู่และหมายเลขโทรศัพท์ส่วนบุคคลออกเพื่อความเป็นส่วนตัว</p></div></div>`;
+  $('#sp').onclick = () => goSearch(`"${plain}"`);
+}
+
+/* ------------------------------------------------------------- search */
+function parseQuery(q){
+  const terms = []; q = q.trim();
+  q.replace(/"([^"]+)"|(\S+)/g, (a, ph, w) => { const t = (ph || w).trim(); if (t) terms.push(t); });
+  return {terms};
+}
+function goSearch(q){ q = (q||'').trim(); if (!q) return; state.q = q; state.lastSearch = null; $('#gq').value = q; if (location.hash === '#search') viewSearch($('#app')); else location.hash = 'search'; }
+$('#gform').onsubmit = e => { e.preventDefault(); goSearch($('#gq').value); $('#gq').blur(); };
+
+let NORMCACHE = {};
+async function viewSearch(app){
+  app.innerHTML = `<h2>ค้นหา</h2>
+  <form class="sbar" id="sf"><input class="input" id="sq" placeholder='พิมพ์คำค้น (หลายคำ = ต้องพบทุกคำในย่อหน้าเดียวกัน, ใส่ "..." เพื่อค้นวลี)' value="${esc(state.q)}"><button class="btn pri">ค้นหา</button></form>
+  <div class="toolbar">${['y','p','s'].map(b => `<button class="chip ${state.body.has(b)?'on':''}" data-b="${b}"><span class="dot" style="background:var(--${b})"></span>${bodyName(b)}</button>`).join('')}
+    <select class="input" id="mfrom">${optMonths(state.mfrom ?? 0)}</select><span class="muted">ถึง</span><select class="input" id="mto">${optMonths(state.mto ?? 9)}</select></div>
+  <div id="sres">${state.q ? '' : `<div class="card pad muted">ค้นหาได้พร้อมกันทั้งรายงานการประชุมฉบับเต็มทุกครั้ง ตัวบทรัฐธรรมนูญ และประวัติสมาชิก — ตัวเลขไทยและอารบิกค้นหาแทนกันได้</div>`}</div>`;
+  $('#sf').onsubmit = e => { e.preventDefault(); state.q = $('#sq').value.trim(); state.lastSearch = null; $('#gq').value = state.q; doSearch(); };
+  app.querySelectorAll('.toolbar .chip').forEach(x => x.onclick = () => { const b = x.dataset.b; if (state.body.has(b) && state.body.size > 1) state.body.delete(b); else state.body.add(b); x.classList.toggle('on', state.body.has(b)); app.querySelectorAll('.toolbar .chip').forEach(y => y.classList.toggle('on', state.body.has(y.dataset.b))); if (state.q) renderResults(); });
+  $('#mfrom').onchange = e => { state.mfrom = +e.target.value; if (state.q) renderResults(); };
+  $('#mto').onchange = e => { state.mto = +e.target.value; if (state.q) renderResults(); };
+  if (state.q) doSearch();
+}
+function optMonths(sel){ return MONTHS.slice(0,10).map((m,i) => `<option value="${i}" ${i===sel?'selected':''}>${m} 2540</option>`).join(''); }
+async function doSearch(){
+  const q = state.q; const box = $('#sres'); if (!q || !box) return;
+  const {terms} = parseQuery(q); const nt = terms.map(norm);
+  state.hlTerms = terms;
+  if (state.lastSearch && state.lastSearch.q === q) { renderResults(); return; }
+  const need = DB.meetings.filter(m => !NORMCACHE[m.id]);
+  if (need.length){
+    box.innerHTML = `<div class="card pad"><div class="row"><div class="spin"></div>กำลังโหลดเนื้อหารายงานการประชุมเพื่อค้นหา (ครั้งแรกเท่านั้น)… <span id="pc"></span></div><div class="progress"><div id="pb" style="width:0"></div></div></div>`;
+    let done = DB.meetings.length - need.length;
+    const queue = need.slice();
+    const worker = async () => { while (queue.length){ const m = queue.shift(); const paras = await loadT(m.id); NORMCACHE[m.id] = paras.map(p => p[0] === 'pg' ? null : norm(p[1])); done++; const pb = $('#pb'); if (pb){ pb.style.width = (100*done/DB.meetings.length) + '%'; $('#pc').textContent = `${done}/${DB.meetings.length}`; } } };
+    try { await Promise.all(Array.from({length: 6}, worker)); } catch(e) { box.innerHTML = `<div class="empty">โหลดข้อมูลไม่สำเร็จ: ${esc(e.message)}</div>`; return; }
+    if (state.q !== q) return;
+  }
+  const t0 = performance.now();
+  const hits = {};
+  let total = 0;
+  for (const m of DB.meetings){
+    const N = NORMCACHE[m.id]; const arr = [];
+    let page = 0;
+    const paras = await TCACHE[m.id];
+    for (let i = 0; i < N.length; i++){
+      if (N[i] === null){ page = paras[i][1]; continue; }
+      const s = N[i];
+      if (nt.every(t => s.includes(t))) arr.push([i, page]);
+    }
+    if (arr.length){ hits[m.id] = arr; total += arr.length; }
+  }
+  const lawHits = DB.constitution.sections.filter(s => { const t = norm(s.text.join(' ') + ' ' + s.topic); return nt.every(x => t.includes(x)); });
+  const memHits = DB.members.filter(m => { const t = norm(m.name + ' ' + m.role + ' ' + m.sections.map(s => s.items.join(' ')).join(' ')); return nt.every(x => t.includes(x)); });
+  state.lastSearch = {q, terms, hits, total, lawHits, memHits, ms: Math.round(performance.now() - t0), tab: 'm'};
+  renderResults();
+}
+function snippet(text, terms, len=110){
+  const n = norm(text); let pos = -1;
+  for (const t of terms.map(norm)) { const p = n.indexOf(t); if (p >= 0 && (pos < 0 || p < pos)) pos = p; }
+  let a = Math.max(0, pos - len), b = Math.min(text.length, pos + len * 1.6);
+  let s = (a > 0 ? '… ' : '') + text.slice(a, b) + (b < text.length ? ' …' : '');
+  return hl(esc(s), terms);
+}
+function renderResults(){
+  const L = state.lastSearch; const box = $('#sres'); if (!L || !box) return;
+  const mf = state.mfrom ?? 0, mt = state.mto ?? 9;
+  const ms = DB.meetings.filter(m => L.hits[m.id] && state.body.has(m.body) && (+m.iso.slice(5,7)-1) >= mf && (+m.iso.slice(5,7)-1) <= mt);
+  const nPara = ms.reduce((a,m) => a + L.hits[m.id].length, 0);
+  const byBody = b => ms.filter(m => m.body === b).reduce((a,m)=>a+L.hits[m.id].length,0);
+  const tab = L.tab;
+  let html = `<div class="stabs">
+    <button class="chip ${tab==='m'?'on':''}" data-tab="m">รายงานการประชุม ${nPara.toLocaleString()} ย่อหน้า · ${ms.length} ครั้ง</button>
+    <button class="chip ${tab==='l'?'on':''}" data-tab="l">รัฐธรรมนูญ ${L.lawHits.length} มาตรา</button>
+    <button class="chip ${tab==='p'?'on':''}" data-tab="p">สมาชิก ${L.memHits.length} คน</button></div>`;
+  if (tab === 'm'){
+    html += `<div class="sumbar small muted">${['y','p','s'].map(b => `<span class="row" style="gap:5px"><span class="dot" style="background:var(--${b})"></span>${bodyShort(b)} ${byBody(b).toLocaleString()}</span>`).join('')}<span>· ใช้เวลา ${L.ms} ms</span></div>`;
+    html += ms.map(m => resBlock(m, L, 4)).join('') || '<div class="empty">ไม่พบข้อความที่ตรงกับคำค้นในช่วงที่เลือก</div>';
+  } else if (tab === 'l'){
+    html += L.lawHits.map(s => sectHTML(s, L.terms)).join('') || '<div class="empty">ไม่พบ</div>';
+  } else {
+    html += `<div class="grid mgrid">${L.memHits.map(m => `<a class="card mcard" href="#member-${m.id}">${m.img ? `<img src="${m.img}" alt="">` : '<div class="ph"></div>'}<div><b>${esc(m.name)}</b><span>${esc(m.role)}</span></div></a>`).join('')}</div>` + (L.memHits.length ? '' : '<div class="empty">ไม่พบ</div>');
+  }
+  box.innerHTML = html;
+  box.querySelectorAll('.stabs .chip').forEach(b => b.onclick = () => { L.tab = b.dataset.tab; renderResults(); });
+  box.querySelectorAll('.more button').forEach(b => b.onclick = async () => { const m = BYID[b.dataset.id]; const el = b.closest('.res-m'); el.outerHTML = resBlock(m, L, 1e9); });
+}
+function resBlock(m, L, lim){
+  const hits = L.hits[m.id];
+  const paras = TCACHE_SYNC[m.id];
+  const shown = hits.slice(0, lim);
+  return `<div class="card res-m b-${m.body}"><div class="rh"><a href="#m-${m.id}">${esc(mTitle(m))} <span class="muted small" style="font-weight:400">· ${m.thaiDate}</span></a><span class="tag">${hits.length} ย่อหน้า</span></div>
+  ${shown.map(([i, pg]) => `<a class="snip" href="#m-${m.id}-i${i}"><span class="pg">${pg ? 'หน้า ' + pg : ''}</span>${snippet(paras[i][1], L.terms)}</a>`).join('')}
+  ${hits.length > lim ? `<div class="more"><button class="btn" data-id="${m.id}">แสดงอีก ${hits.length - lim} ย่อหน้า</button></div>` : ''}</div>`;
+}
+const TCACHE_SYNC = new Proxy({}, { get: (o, id) => o[id] });
+// keep a sync copy of loaded transcripts for snippet rendering
+const _loadT = loadT;
+loadT = async function(id){ const p = await _loadT(id); TCACHE_SYNC[id] = p; return p; };
+
+/* ------------------------------------------------------------- about */
+const ABOUT = [['about','คำนำ'],['history','ความเป็นมาของรัฐธรรมนูญ 2540'],['process','กระบวนการจัดทำรัฐธรรมนูญ'],['yteam','รายนามคณะกรรมาธิการยกร่าง'],['pteam','รายนามคณะกรรมาธิการพิจารณาร่าง'],['steam','รายนามสมาชิกสภาร่างรัฐธรรมนูญ'],['appendix','บรรณานุกรม'],['team','คณะผู้จัดทำซีดีรอมต้นฉบับ'],['drafts','ร่างบทเฉพาะกาลที่ไม่ปรากฏในฉบับประกาศใช้'],['web','เกี่ยวกับฉบับออนไลน์นี้']];
+function viewAbout(app, key){
+  const P = DB.pages;
+  let content = '';
+  if (key === 'web'){
+    const ms = DB.meetings;
+    content = `<h2>เกี่ยวกับฉบับออนไลน์นี้</h2>
+    <p>ฐานข้อมูลนี้แปลงมาจากซีดีรอม “ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ (สสร.) รัฐธรรมนูญแห่งราชอาณาจักรไทย พ.ศ. 2540” ซึ่งเดิมต้องติดตั้งโปรแกรมและเปิดด้วย Internet Explorer บน Windows รุ่นเก่า ปัจจุบันไม่สามารถใช้งานได้แล้ว</p>
+    <p>ในการแปลง ข้อความทั้งหมดถูกแปลงรหัสอักษรจาก TIS-620/Windows-874 เป็น Unicode (UTF-8) จัดโครงสร้างใหม่เป็นย่อหน้า รักษาเลขหน้าของต้นฉบับไว้ และสร้างระบบค้นหาข้อความเต็มที่ทำงานในเว็บเบราว์เซอร์โดยไม่ต้องติดตั้งโปรแกรม</p>
+    <ul><li>รายงานการประชุม ${ms.length} ครั้ง (สสร. ${ms.filter(m=>m.body==='s').length}, กมธ.ยกร่าง ${ms.filter(m=>m.body==='y').length}, กมธ.พิจารณาร่าง ${ms.filter(m=>m.body==='p').length}) พร้อมสารบัญรายครั้ง</li>
+    <li>ภาพสแกนต้นฉบับ ${ms.reduce((a,m)=>a+m.scanPages,0).toLocaleString()} หน้า แปลงจาก TIFF เป็น PDF ${SCAN_BASE ? '(เปิดได้จากปุ่ม “ภาพสแกนต้นฉบับ” ในหน้ารายงาน)' : '(อยู่ในชุดเว็บไซต์ฉบับเต็ม โฟลเดอร์ scans)'}</li>
+    <li>ตัวบทรัฐธรรมนูญ 336 มาตรา เชื่อมโยงกับการประชุมที่พิจารณาแต่ละมาตราตามดัชนีของต้นฉบับ</li>
+    <li>ประวัติสมาชิก สสร. 99 คน (ตัดที่อยู่และหมายเลขโทรศัพท์ส่วนบุคคลออก)</li></ul>
+    <p class="muted small">ข้อความบางส่วนอาจมีการตัดคำหรือเว้นวรรคต่างจากต้นฉบับเล็กน้อยจากการแปลงรูปแบบ หากต้องการอ้างอิงอย่างเป็นทางการ โปรดตรวจสอบกับภาพสแกนต้นฉบับ</p>`;
+  } else if (key === 'drafts'){
+    content = `<h2>ร่างบทเฉพาะกาลที่ไม่ปรากฏในฉบับประกาศใช้</h2><p class="muted">ร่างมาตราที่ปรากฏในดัชนีการพิจารณาของซีดีรอมต้นฉบับ</p>` + ['m323autta','m323benja','m323cho','m323toch','m335','m338','m338twi','m339'].map(k => (P[k]||[]).map(p => `<p class="${p[0]}">${esc(p[1])}</p>`).join('') + '<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">').join('');
+  } else {
+    const t = ABOUT.find(a => a[0] === key) || ABOUT[0];
+    content = `<h2>${t[1]}</h2>` + (P[t[0]]||[]).map(p => `<p class="${p[0]}">${esc(p[1])}</p>`).join('');
+  }
+  app.innerHTML = `<div class="about"><aside class="card side" style="position:sticky;top:120px">${ABOUT.map(a => `<a href="#about-${a[0]}" class="${a[0]===key?'on':''}">${a[1]}</a>`).join('')}</aside><article class="card doc">${content}</article></div>`;
+}
+
+/* ------------------------------------------------------------- boot */
+(async () => {
+  try { await loadCore(); } catch(e) { $('#app').innerHTML = `<div class="empty">ไม่สามารถโหลดฐานข้อมูลได้ (${esc(e.message)}).<br>หากเปิดไฟล์จากเครื่องโดยตรง โปรดเปิดผ่านเว็บเซิร์ฟเวอร์</div>`; return; }
+  if (typeof DecompressionStream === 'undefined') toast('เบราว์เซอร์นี้เก่าเกินไป โปรดใช้ Chrome, Edge, Firefox หรือ Safari รุ่นปัจจุบัน');
+  $('#fver').textContent = 'ต้นฉบับจัดทำโดยสถาบันพระปกเกล้า ร่วมกับมูลนิธิเอเชีย';
+  route();
+})();
+</script>
+</body>
+</html>
