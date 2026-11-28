@@ -281,6 +281,7 @@ async function route(){
   const h = location.hash.slice(1) || 'home';
   const app = $('#app');
   let m;
+  if (!/^(law|law-\d+|ch-\d+)$/.test(h)) delete app.dataset.view;
   if (h === 'home') { setTab('home'); viewHome(app); }
   else if (h === 'meetings' || /^meetings-[syp]$/.test(h)) { setTab('meetings'); if (h.length>8) { state.body = new Set([h.slice(-1)]); } viewMeetings(app); }
   else if ((m = h.match(/^m-([syp]t\d{6})(?:-(p|i)(\d+))?$/))) { setTab('meetings'); await viewReader(app, m[1], m[2], m[3] ? +m[3] : null); return; }
