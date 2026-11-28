@@ -3,195 +3,229 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/webp;base64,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">
 <title>ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ พ.ศ. 2540</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif+Thai:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f6f3ec; --paper:#fffdf8; --ink:#1d2330; --ink2:#4a5161; --muted:#7a8091; --line:#e3ddcf; --line2:#d6cfbd;
-  --navy:#1f3a5f; --navy2:#2c5282; --gold:#a8822f; --gold2:#f3e7c7;
-  --s:#1f3a5f; --y:#2f7d6d; --p:#b0632a; --hl:#ffe58a;
-  --r:10px; --shadow:0 1px 2px rgba(30,30,40,.06),0 4px 14px rgba(30,30,40,.05);
-  --fs:17px;
+  /* KPI Design System tokens */
+  --kpi-green:#005f25; --kpi-green-deep:#003b17; --kpi-green-footer:#1a543b;
+  --kpi-teal:#00695c; --kpi-teal-deep:#034138; --kpi-mint:#e8f3ee;
+  --surface:#ffffff; --surface-muted:#e4e4e4; --ink:#2f2f2f; --ink-muted:#444444;
+  --on-green:#ffffff; --on-green-muted:rgba(255,255,255,.8);
+  --space-xs:4px; --space-sm:8px; --space-md:10px; --space-lg:20px; --space-xl:40px;
+  --radius-none:0; --radius-sm:4px; --radius-md:8px;
+  --font-sans:Roboto,"Noto Sans Thai",sans-serif;
+  /* app aliases */
+  --bg:#ffffff; --paper:#ffffff; --ink2:var(--ink-muted); --muted:#5f5f5f; --line:#dcdcdc; --line2:#c8c8c8;
+  --navy:var(--kpi-green); --navy2:var(--kpi-teal); --gold:var(--kpi-green); --gold2:var(--kpi-mint);
+  --s:#005f25; --y:#00695c; --p:#8a6a1c; --hl:#ffe58a;
+  --r:var(--radius-sm); --shadow:none; --fs:17px;
 }
 *{box-sizing:border-box}
 html,body{margin:0}
-body{font-family:Sarabun,"Noto Sans Thai",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6}
-a{color:var(--navy2);text-decoration:none} a:hover{text-decoration:underline}
+body{font-family:var(--font-sans);background:var(--surface);color:var(--ink);font-size:16px;line-height:1.625}
+a{color:var(--kpi-teal);text-decoration:none} a:hover{color:var(--kpi-teal-deep);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--kpi-teal);outline-offset:2px}
 button{font-family:inherit;font-size:inherit;cursor:pointer}
 input,select{font-family:inherit;font-size:inherit}
-h1,h2,h3{font-family:"Noto Serif Thai",Sarabun,serif;line-height:1.35;margin:0 0 .4em}
-.serif{font-family:"Noto Serif Thai",serif}
+h1,h2,h3{font-family:var(--font-sans);font-weight:700;line-height:1.3;margin:0 0 .4em}
+.serif{font-family:var(--font-sans)}
 
-/* header */
-header.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 8px rgba(0,0,0,.15)}
-.top-in{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:10px 20px}
-.brand{display:flex;align-items:center;gap:12px;color:#fff;min-width:0}
+/* utility bar + header */
+.util{background:var(--kpi-mint);font-size:12px;color:var(--ink)}
+.util-in{max-width:1280px;margin:0 auto;padding:4px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.kpi-textsize{display:inline-flex;align-items:baseline;gap:6px}
+.kpi-textsize span{margin-right:4px}
+.kpi-textsize button{border:0;background:none;padding:0 2px;color:var(--kpi-teal);font-weight:700;line-height:1}
+.kpi-textsize button.is-active{border-bottom:2px solid var(--kpi-teal)}
+.kpi-textsize .s{font-size:14px}.kpi-textsize .m{font-size:17px}.kpi-textsize .l{font-size:20px}
+header.top{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:12px 20px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);min-width:0}
+.brand:hover{text-decoration:none;color:var(--ink)}
 .brand>span:last-child{min-width:0}
-.brand:hover{text-decoration:none}
-.seal{width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e8cf8e,#a8822f 70%);display:grid;place-items:center;flex:none;color:#2a1f05;font-family:"Noto Serif Thai";font-weight:700;font-size:14px;border:2px solid rgba(255,255,255,.35)}
-.brand b{display:block;font-family:"Noto Serif Thai";font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.brand small{display:block;opacity:.75;font-size:12.5px;white-space:nowrap}
-.gsearch{flex:1;max-width:460px;margin-left:auto;position:relative}
-.gsearch input{width:100%;border:0;border-radius:999px;padding:9px 16px 9px 40px;background:rgba(255,255,255,.14);color:#fff;outline:none}
-.gsearch input::placeholder{color:rgba(255,255,255,.7)}
-.gsearch input:focus{background:#fff;color:var(--ink)}
-.gsearch input:focus::placeholder{color:var(--muted)}
-.gsearch svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.8}
-nav.tabs{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:60px;z-index:15}
-.tabs-in{max-width:1280px;margin:0 auto;display:flex;gap:4px;padding:0 14px;overflow-x:auto;scrollbar-width:none}
-.tabs-in a{padding:12px 14px;color:var(--ink2);font-weight:500;border-bottom:3px solid transparent;white-space:nowrap}
-.tabs-in a:hover{text-decoration:none;color:var(--ink)}
-.tabs-in a.on{color:var(--navy);border-bottom-color:var(--gold)}
-main{max-width:1280px;margin:0 auto;padding:24px 20px 60px;min-height:70vh}
-footer{border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;text-align:center;padding:22px 20px 36px}
+.emblem{height:52px;width:auto;flex:none}
+.wordmark{flex:none;display:flex;flex-direction:column;justify-content:center;padding-right:14px;margin-right:2px;border-right:1px solid var(--line);line-height:1.25}
+.wordmark b{font-size:15px;color:var(--kpi-green)} .wordmark small{font-size:11px;color:var(--ink-muted)}
+.brand .t b{display:block;font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.brand .t small{display:block;color:var(--ink-muted);font-size:13px;white-space:nowrap}
+.gsearch{flex:1;max-width:420px;margin-left:auto;position:relative}
+.gsearch input{width:100%;border:1px solid var(--line2);border-radius:var(--radius-none);padding:9px 14px 9px 38px;background:var(--surface);color:var(--ink);outline:none}
+.gsearch input:focus{border-color:var(--kpi-green)}
+.gsearch svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--kpi-green)}
+nav.tabs{background:var(--kpi-green);position:sticky;top:77px;z-index:15}
+.tabs-in{max-width:1280px;margin:0 auto;display:flex;gap:0;padding:0 20px;overflow-x:auto;scrollbar-width:none}
+.tabs-in a{padding:12px 18px;color:var(--on-green);font-weight:700;white-space:nowrap;border-radius:var(--radius-none)}
+.tabs-in a:hover{text-decoration:none;background:var(--kpi-green-deep);color:var(--on-green)}
+.tabs-in a.on{background:var(--kpi-green-deep);color:var(--on-green);box-shadow:inset 0 -3px 0 var(--on-green)}
+main{max-width:1280px;margin:0 auto;padding:28px 20px 60px;min-height:70vh}
+main > h2{display:inline-block;background:var(--kpi-green);color:var(--on-green);font-size:28px;padding:var(--space-md) var(--space-lg);margin:0 0 14px}
+
+/* footer (KPI Footer component) */
+.kpi-footer{color:var(--on-green-muted);font-size:14px;line-height:1.6;margin-top:20px}
+.kpi-footer-main{background:var(--kpi-green)}
+.kpi-footer-main .in{max-width:1280px;margin:0 auto;padding:28px 20px;display:grid;grid-template-columns:2fr 1fr;gap:24px}
+.kpi-footer h4{margin:0 0 6px;color:var(--on-green);font-size:16px;font-weight:700}
+.kpi-footer a{color:var(--on-green-muted);display:block} .kpi-footer a:hover{color:var(--on-green)}
+.kpi-footer-bar{background:var(--kpi-green-footer)} .kpi-footer-bar .in{max-width:1280px;margin:0 auto;padding:10px 20px}
 
 /* generic */
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm)}
 .pad{padding:18px 20px}
 .muted{color:var(--muted)} .small{font-size:14px}
-.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);background:var(--paper);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink2)}
-button.chip:hover{border-color:var(--navy2)}
-.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid transparent;background:var(--surface-muted);border-radius:var(--radius-sm);padding:2px 10px;font-size:14px;line-height:26px;color:var(--ink)}
+button.chip:hover,a.chip:hover{background:var(--kpi-mint);color:var(--kpi-green);text-decoration:none}
+.chip.on{background:var(--kpi-green-deep);color:var(--on-green)}
 .dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
 .b-s{--c:var(--s)} .b-y{--c:var(--y)} .b-p{--c:var(--p)}
-.tag{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:6px;background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c);border:1px solid color-mix(in srgb,var(--c) 28%,#fff)}
-.btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2);background:var(--paper);color:var(--ink);padding:7px 14px;border-radius:8px;font-size:14.5px}
-.btn:hover{border-color:var(--navy2);text-decoration:none}
-.btn.pri{background:var(--navy);border-color:var(--navy);color:#fff}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:var(--radius-sm);background:color-mix(in srgb,var(--c) 10%,#fff);color:var(--c)}
+.btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--kpi-green);background:var(--surface);color:var(--kpi-green);padding:8px 16px;border-radius:var(--radius-none);font-size:14.5px;font-weight:700}
+.btn:hover{background:var(--kpi-mint);text-decoration:none;color:var(--kpi-green)}
+.btn.pri{background:var(--kpi-green);border-color:var(--kpi-green);color:var(--on-green)}
+.btn.pri:hover{background:var(--kpi-green-deep)}
 .btn[disabled]{opacity:.45;cursor:not-allowed}
-.input{border:1px solid var(--line2);border-radius:8px;padding:8px 12px;background:#fff;outline:none;min-width:0}
-.input:focus{border-color:var(--navy2);box-shadow:0 0 0 3px rgba(44,82,130,.12)}
+.input{border:1px solid var(--line2);border-radius:var(--radius-none);padding:8px 12px;background:#fff;outline:none;min-width:0;color:var(--ink)}
+.input:focus{border-color:var(--kpi-green)}
 .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .grid{display:grid;gap:16px}
 mark{background:var(--hl);color:inherit;border-radius:2px;padding:0 1px}
 mark.cur{background:#ffb84d;outline:2px solid #e08a00}
 .empty{padding:40px;text-align:center;color:var(--muted)}
 .loading{display:flex;align-items:center;gap:10px;color:var(--muted);padding:30px}
-.spin{width:18px;height:18px;border:2px solid var(--line2);border-top-color:var(--navy);border-radius:50%;animation:sp 0.8s linear infinite}
+.spin{width:18px;height:18px;border:2px solid var(--line2);border-top-color:var(--kpi-green);border-radius:50%;animation:sp .8s linear infinite}
 @keyframes sp{to{transform:rotate(360deg)}}
 .crumb{font-size:14px;color:var(--muted);margin-bottom:10px}
-.crumb a{color:var(--muted)}
+.crumb a{color:var(--kpi-teal)}
 
 /* home */
-.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;align-items:stretch}
-.hero .lead{padding:30px 32px;background:linear-gradient(135deg,#1f3a5f,#2c4f7c);color:#fff;border-radius:14px;position:relative;overflow:hidden}
-.hero .lead:after{content:"๒๕๔๐";position:absolute;right:-10px;bottom:-40px;font-family:"Noto Serif Thai";font-size:150px;opacity:.07;font-weight:700}
-.hero h1{font-size:30px;margin-bottom:10px}
-.hero p{opacity:.9;margin:0 0 18px;max-width:58ch}
-.hero .bigsearch{display:flex;gap:8px;max-width:520px}
-.hero .bigsearch input{flex:1;border:0;border-radius:10px;padding:12px 16px;font-size:16px;outline:none}
-.hero .bigsearch button{border:0;border-radius:10px;padding:0 18px;background:var(--gold);color:#fff;font-weight:600}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:stretch}
+.hero .lead{padding:30px 32px;background:var(--kpi-green);color:var(--on-green)}
+.hero h1{font-size:32px;margin-bottom:10px}
+.hero p{color:var(--on-green-muted);margin:0 0 18px;max-width:58ch}
+.hero .bigsearch{display:flex;gap:0;max-width:540px}
+.hero .bigsearch input{flex:1;border:0;border-radius:var(--radius-none);padding:12px 16px;font-size:16px;outline:none;color:var(--ink)}
+.hero .bigsearch button{border:0;border-radius:var(--radius-none);padding:0 22px;background:var(--kpi-green-deep);color:var(--on-green);font-weight:700}
+.hero .bigsearch button:hover{background:var(--kpi-teal-deep)}
 .sugg{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
-.sugg button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:3px 11px;font-size:13.5px}
+.sugg button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:var(--on-green);border-radius:var(--radius-sm);padding:2px 10px;font-size:14px}
+.sugg button:hover{background:rgba(255,255,255,.22)}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.stat{padding:16px 18px}
-.stat b{display:block;font-family:"Noto Serif Thai";font-size:30px;color:var(--navy);line-height:1.2}
-.stat span{color:var(--ink2);font-size:14.5px}
-.sec-h{display:flex;align-items:baseline;justify-content:space-between;margin:30px 0 12px;gap:10px}
-.sec-h h2{font-size:21px;margin:0}
+.stat{padding:16px 18px;background:var(--kpi-mint);border-color:var(--kpi-mint)}
+.stat b{display:block;font-size:32px;color:var(--kpi-green);line-height:1.2}
+.stat span{color:var(--ink);font-size:14.5px}
+.sec-h{display:flex;align-items:center;justify-content:space-between;margin:36px 0 14px;gap:10px;border-bottom:3px solid var(--kpi-green)}
+.sec-h h2{font-size:22px;margin:0;background:var(--kpi-green);color:var(--on-green);padding:var(--space-md) var(--space-lg)}
 .timeline{padding:16px 18px 10px;overflow-x:auto}
 .timeline svg{display:block;min-width:760px;width:100%}
 .timeline .m{cursor:pointer}
 .timeline .m:hover circle{stroke:#000;stroke-width:1.5}
 .quick{grid-template-columns:repeat(4,1fr)}
-.qcard{padding:18px;display:block;color:var(--ink);transition:transform .15s}
-.qcard:hover{text-decoration:none;transform:translateY(-2px);border-color:var(--gold)}
-.qcard h3{font-size:17px;margin:8px 0 4px}
-.qcard p{margin:0;color:var(--ink2);font-size:14.5px}
-.qicon{width:38px;height:38px;border-radius:9px;background:var(--gold2);display:grid;place-items:center;color:var(--gold)}
+.qcard{padding:20px;display:block;color:var(--ink);border-radius:var(--radius-md)}
+.qcard:hover{text-decoration:none;border-color:var(--kpi-green);background:var(--kpi-mint);color:var(--ink)}
+.qcard h3{font-size:20px;margin:10px 0 4px}
+.qcard p{margin:0;color:var(--ink-muted);font-size:15px}
+.qicon{width:40px;height:40px;border-radius:var(--radius-none);background:var(--kpi-green);display:grid;place-items:center;color:var(--on-green)}
 
 /* meetings list */
-.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
-.mlist{display:grid;gap:10px}
-.month-h{font-family:"Noto Serif Thai";font-weight:600;color:var(--ink2);margin:18px 0 4px;font-size:16px;display:flex;align-items:center;gap:10px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.mlist{display:grid;gap:8px}
+.month-h{font-weight:700;color:var(--kpi-green);margin:20px 0 4px;font-size:17px;display:flex;align-items:center;gap:10px}
 .month-h:after{content:"";flex:1;height:1px;background:var(--line)}
-.mrow{display:grid;grid-template-columns:86px 1fr auto;gap:16px;padding:14px 18px;align-items:center;color:var(--ink);border-left:4px solid var(--c)}
-.mrow:hover{text-decoration:none;border-color:var(--line2);border-left-color:var(--c);background:#fff}
+.mrow{display:grid;grid-template-columns:86px 1fr auto;gap:16px;padding:12px 18px;align-items:center;color:var(--ink);border-left:4px solid var(--c)}
+.mrow:hover{text-decoration:none;background:var(--kpi-mint);color:var(--ink)}
 .dbox{text-align:center;line-height:1.15}
-.dbox b{display:block;font-family:"Noto Serif Thai";font-size:26px;color:var(--c)}
-.dbox span{font-size:13px;color:var(--ink2)}
-.mrow h3{font-size:16.5px;margin:2px 0 4px;font-family:Sarabun;font-weight:600}
-.mrow .toc1{color:var(--ink2);font-size:14.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dbox b{display:block;font-size:26px;color:var(--c)}
+.dbox span{font-size:13px;color:var(--ink-muted)}
+.mrow h3{font-size:17px;margin:2px 0 4px;font-weight:700}
+.mrow .toc1{color:var(--ink-muted);font-size:14.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .mrow .meta{text-align:right;font-size:13.5px;color:var(--muted);white-space:nowrap}
 
 /* reader */
 .reader{display:grid;grid-template-columns:300px minmax(0,1fr);gap:22px;align-items:start}
-.side{position:sticky;top:120px;max-height:calc(100vh - 140px);overflow:auto;padding:14px 6px 14px 14px}
-.side h4{margin:4px 8px 8px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
-.toc a{display:flex;gap:8px;justify-content:space-between;padding:6px 8px;border-radius:6px;color:var(--ink);font-size:14.5px;line-height:1.45}
-.toc a:hover{background:var(--bg);text-decoration:none}
+.side{position:sticky;top:140px;max-height:calc(100vh - 160px);overflow:auto;padding:0 0 12px;background:var(--surface)}
+.side h4{margin:0 0 6px;font-size:15px;color:var(--on-green);background:var(--kpi-green);padding:8px 14px;font-weight:700}
+.side h4 + *{margin-top:0}
+.toc{padding:4px 6px}
+.toc a{display:flex;gap:8px;justify-content:space-between;padding:6px 8px;color:var(--ink);font-size:14.5px;line-height:1.45;border-radius:var(--radius-none)}
+.toc a:hover{background:var(--kpi-mint);text-decoration:none;color:var(--kpi-green)}
 .toc a .pg{color:var(--muted);font-size:12.5px;white-space:nowrap;padding-top:2px}
-.toc .th{padding:8px 8px 2px;font-weight:600;font-size:14px;color:var(--ink2)}
-.rhead{padding:20px 24px;margin-bottom:14px}
-.rhead h1{font-size:23px;margin:6px 0 6px}
-.rtools{position:sticky;top:105px;z-index:5;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 14px;margin-bottom:14px;background:rgba(255,253,248,.96);backdrop-filter:blur(6px)}
+.toc .th{padding:8px 8px 2px;font-weight:700;font-size:14px;color:var(--kpi-green)}
+.rhead{padding:20px 24px;margin-bottom:12px;border-top:4px solid var(--c)}
+.rhead h1{font-size:26px;margin:6px 0 6px}
+.rtools{position:sticky;top:125px;z-index:5;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 14px;margin-bottom:12px;background:var(--kpi-mint);border-color:var(--kpi-mint)}
 .rtools .find{display:flex;align-items:center;gap:6px;flex:1;min-width:220px}
 .rtools .find input{flex:1}
 .doc{padding:28px 40px 40px;font-size:var(--fs);line-height:1.85}
 .doc p{margin:0 0 .75em;text-align:justify;text-justify:inter-character;overflow-wrap:anywhere}
 .doc p.c{text-align:center}
-.doc p.h{font-weight:600}
-.doc .spk{font-weight:700;color:var(--navy)}
-.doc .pmark{display:flex;align-items:center;gap:10px;margin:22px 0 14px;color:var(--muted);font-size:13px;scroll-margin-top:170px}
+.doc p.h{font-weight:700}
+.doc .spk{font-weight:700;color:var(--kpi-green)}
+.doc .pmark{display:flex;align-items:center;gap:10px;margin:22px 0 14px;color:var(--muted);font-size:13px;scroll-margin-top:190px}
 .doc .pmark:before,.doc .pmark:after{content:"";flex:1;height:1px;background:var(--line)}
-.doc p.flash{animation:fl 2.2s ease}
-@keyframes fl{0%,40%{background:var(--gold2)}100%{background:transparent}}
-.doc p{scroll-margin-top:170px}
+.doc p.flash,.sect.flash{animation:fl 2.2s ease}
+@keyframes fl{0%,40%{background:var(--kpi-mint)}100%{background:transparent}}
+.doc p{scroll-margin-top:190px}
+.doc h2{color:var(--kpi-green)}
 .pager{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
 .pager a{max-width:48%}
 .sidebtn{display:none}
 
 /* constitution */
 .law{display:grid;grid-template-columns:320px minmax(0,1fr);gap:22px;align-items:start}
-.chap a{display:block;padding:7px 10px;border-radius:6px;color:var(--ink);font-size:14.5px}
-.chap a:hover{background:var(--bg);text-decoration:none}
-.chap a.on{background:var(--navy);color:#fff}
-.chap .part{padding-left:22px;font-size:13.5px;color:var(--ink2)}
-.sect{padding:18px 22px;margin-bottom:12px;scroll-margin-top:130px}
-.sect h3{font-size:18px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
-.sect h3 small{font-family:Sarabun;font-weight:500;color:var(--gold);font-size:14.5px}
+.chap a{display:block;padding:7px 12px;color:var(--ink);font-size:14.5px;border-radius:var(--radius-none)}
+.chap a:hover{background:var(--kpi-mint);text-decoration:none;color:var(--kpi-green)}
+.chap a.on{background:var(--kpi-green-deep);color:var(--on-green)}
+.chap a.on .muted{color:var(--on-green-muted)}
+.sect{padding:18px 22px;margin-bottom:12px;scroll-margin-top:150px}
+.sect h3{font-size:19px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;color:var(--kpi-green)}
+.sect h3 small{font-weight:400;color:var(--ink-muted);font-size:15px}
 .sect p{margin:0 0 .5em;line-height:1.85;font-size:16.5px}
 .sect p+p{text-indent:2em}
-.refs{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line2);display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}
+.refs{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}
 .preamble{padding:24px 28px;line-height:1.9;text-align:justify}
-.parth{font-family:"Noto Serif Thai";font-size:17px;color:var(--ink2);margin:20px 0 10px}
+.parth{font-size:18px;font-weight:700;color:var(--kpi-green);margin:22px 0 10px;padding-left:10px;border-left:4px solid var(--kpi-green)}
 
 /* members */
 .mgrid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
-.mcard{padding:14px;display:flex;gap:12px;align-items:center;color:var(--ink)}
-.mcard:hover{text-decoration:none;border-color:var(--gold)}
-.mcard img,.ph{width:58px;height:62px;object-fit:cover;border-radius:7px;background:var(--bg);flex:none}
+.mcard{padding:12px;display:flex;gap:12px;align-items:center;color:var(--ink)}
+.mcard:hover{text-decoration:none;border-color:var(--kpi-green);background:var(--kpi-mint);color:var(--ink)}
+.mcard img,.ph{width:58px;height:62px;object-fit:cover;border-radius:var(--radius-sm);background:var(--surface-muted);flex:none}
 .mcard b{display:block;font-size:15px;line-height:1.35}
 .mcard span{font-size:12.5px;color:var(--muted);line-height:1.35;display:block}
-.profile{display:grid;grid-template-columns:220px 1fr;gap:26px;padding:26px}
-.profile img{width:100%;border-radius:10px;border:1px solid var(--line)}
-.profile dl{margin:0} .profile dt{font-weight:600;color:var(--navy);margin-top:14px}
+.profile{display:grid;grid-template-columns:220px 1fr;gap:26px;padding:26px;border-radius:var(--radius-md)}
+.profile img{width:100%;border-radius:var(--radius-sm);border:1px solid var(--line)}
+.profile dl{margin:0} .profile dt{font-weight:700;color:var(--kpi-green);margin-top:14px}
 .profile dd{margin:4px 0 0} .profile dd div{padding:2px 0}
 
 /* search */
-.sbar{display:flex;gap:10px;margin-bottom:14px}
+.sbar{display:flex;gap:0;margin-bottom:14px}
 .sbar input{flex:1;font-size:17px;padding:11px 16px}
-.res-m{margin-bottom:14px;overflow:hidden}
-.res-m .rh{display:flex;justify-content:space-between;gap:12px;padding:12px 18px;border-bottom:1px solid var(--line);background:#fcfaf4;align-items:center}
-.res-m .rh a{font-weight:600;color:var(--ink)}
-.snip{display:block;padding:10px 18px;color:var(--ink);border-bottom:1px solid #f0ebde;font-size:15px;line-height:1.7}
-.snip:hover{background:#fff;text-decoration:none}
+.res-m{margin-bottom:12px;overflow:hidden}
+.res-m .rh{display:flex;justify-content:space-between;gap:12px;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--kpi-mint);align-items:center;border-left:4px solid var(--c)}
+.res-m .rh a{font-weight:700;color:var(--ink)}
+.snip{display:block;padding:10px 18px;color:var(--ink);border-bottom:1px solid #eee;font-size:15px;line-height:1.7}
+.snip:hover{background:#f6faf8;text-decoration:none;color:var(--ink)}
 .snip .pg{color:var(--muted);font-size:12.5px;margin-right:8px}
 .more{padding:8px 18px;font-size:14px}
-.sumbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.progress{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin:10px 0}
-.progress div{height:100%;background:var(--gold);transition:width .2s}
-.stabs{display:flex;gap:6px;margin:4px 0 14px;flex-wrap:wrap}
+.sumbar{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
+.progress{height:6px;background:var(--surface-muted);overflow:hidden;margin:10px 0}
+.progress div{height:100%;background:var(--kpi-green);transition:width .2s}
+.stabs{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0;margin:4px 0 14px}
+.stabs .chip{border-radius:var(--radius-none);background:var(--surface);border:1px solid var(--kpi-mint);font-weight:700;padding:6px 16px}
+.stabs .chip.on{background:var(--kpi-green-deep);color:var(--on-green);border-color:var(--kpi-green-deep)}
 
 /* about */
-.about{display:grid;grid-template-columns:240px minmax(0,1fr);gap:22px;align-items:start}
+.about{display:grid;grid-template-columns:260px minmax(0,1fr);gap:22px;align-items:start}
 .about .doc{padding:28px 36px}
-.about .side a{display:block;padding:8px 10px;border-radius:6px;color:var(--ink)}
-.about .side a.on{background:var(--navy);color:#fff}
+.about .side{padding:0}
+.about .side a{display:block;padding:9px 14px;color:var(--ink);border-bottom:1px solid var(--kpi-mint)}
+.about .side a:hover{background:var(--kpi-mint);text-decoration:none;color:var(--kpi-green)}
+.about .side a.on{background:var(--kpi-green-deep);color:var(--on-green)}
 
-.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:9px 18px;border-radius:9px;font-size:14px;z-index:99;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:9px 18px;font-size:14px;z-index:99;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.show{opacity:1}
 
 @media (max-width:980px){
@@ -199,31 +233,372 @@ mark.cur{background:#ffb84d;outline:2px solid #e08a00}
   .reader,.law,.about{grid-template-columns:minmax(0,1fr)}
   .doc p{text-align:left}
   .rtools .find{min-width:0;flex-basis:100%;order:2}
-  .brand{max-width:100%}
-  .side{position:fixed;inset:0 25% 0 0;max-height:none;top:0;z-index:40;transform:translateX(-102%);transition:transform .2s;border-radius:0;padding-top:20px;background:var(--paper)}
-  .side.open{transform:none;box-shadow:0 0 0 100vmax rgba(0,0,0,.35)}
+  .side{position:fixed;inset:0 25% 0 0;max-height:none;top:0;z-index:40;transform:translateX(-102%);transition:transform .2s;border-radius:0}
+  .side.open{transform:none;box-shadow:0 0 0 100vmax rgba(0,0,0,.45)}
   .sidebtn{display:inline-flex}
   .about .side{position:static;transform:none;inset:auto}
   .doc{padding:20px 18px}
   .profile{grid-template-columns:1fr} .profile img{max-width:180px}
-  .brand small{display:none}
+  .brand .t small,.wordmark{display:none}
 }
 @media (max-width:600px){
   .top-in{flex-wrap:wrap;gap:8px} .gsearch{max-width:none;flex-basis:100%}
-  nav.tabs{top:104px} .rtools{top:150px}
+  header.top{position:static} nav.tabs{top:0} .rtools{top:48px} .side{top:0}
+  .util-in>span:first-child,.kpi-textsize>span{display:none} .util-in{justify-content:flex-end}
+  .emblem{height:40px}
   .mrow{grid-template-columns:62px 1fr} .mrow .meta{grid-column:2;text-align:left}
   .quick{grid-template-columns:1fr} .stats{grid-template-columns:1fr 1fr}
-  .hero h1{font-size:24px}
+  .hero h1{font-size:25px} main > h2{font-size:22px}
 }
-@media print{header.top,nav.tabs,.rtools,.side,footer,.pager{display:none!important} .reader{display:block} .doc{border:0;box-shadow:none}}
+
+/* ui-ux-pro-max: accessibility + interaction */
+html{scroll-padding-top:150px}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--kpi-green);color:var(--on-green);padding:10px 16px;font-weight:700;border-radius:var(--radius-sm)}
+.skip:focus{top:8px;color:var(--on-green);text-decoration:none}
+[tabindex]:focus-visible,summary:focus-visible{outline:2px solid var(--kpi-teal);outline-offset:2px}
+main:focus{outline:none}
+nav.tabs a:focus-visible,.hero a:focus-visible,.hero button:focus-visible,.kpi-footer a:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+.kpi-textsize button{min-width:28px;min-height:28px;padding:2px 4px;display:inline-flex;align-items:center;justify-content:center}
+.kpi-textsize{gap:4px;align-items:center}
+.chip{min-height:32px}
+.sugg{gap:8px} .sugg button{min-height:32px}
+.btn{min-height:38px}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.rtools .btn.ic{min-width:40px;justify-content:center;padding:8px 10px}
+.empty-s{padding:32px 20px;text-align:center;color:var(--ink-muted)}
+.empty-s b{display:block;color:var(--ink);font-size:17px;margin-bottom:6px}
+.empty-s ul{display:inline-block;text-align:left;margin:10px 0 14px;padding-left:20px;line-height:1.9}
+.empty-s .sugg2{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (pointer:coarse){
+  .btn,.chip,.tabs-in a,.sugg button,.gsearch input{min-height:44px}
+  .kpi-textsize button{min-width:40px;min-height:40px}
+  .side a{padding-top:10px;padding-bottom:10px}
+}
+@media (max-width:600px){html{scroll-padding-top:100px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .spin{animation:none;border-top-color:var(--kpi-green)}
+}
+.doc.credits{padding:40px 48px 48px}
+.cr{max-width:880px;margin:0 auto;text-align:center;line-height:1.6}
+.cr-head{padding-bottom:26px;border-bottom:3px solid var(--kpi-green);margin-bottom:8px}
+.cr-eyebrow{display:inline-block;background:var(--kpi-green);color:var(--on-green);font-weight:700;font-size:13px;letter-spacing:.04em;padding:4px 14px;border-radius:var(--radius-sm);margin-bottom:16px}
+.cr-head h2{font-size:26px;margin:0 0 4px;color:var(--kpi-green)}
+.cr-head .sub{font-size:18px;color:var(--ink);margin:0}
+.cr-head .en{font-size:14px;color:var(--ink-muted);margin:10px 0 0;line-height:1.5}
+.cr-sec{margin-top:38px}
+.cr-sec h3{display:flex;align-items:center;gap:14px;font-size:17px;color:var(--kpi-green);margin:0 0 18px}
+.cr-sec h3:before,.cr-sec h3:after{content:"";flex:1;height:1px;background:var(--line)}
+.cr-grid{display:grid;gap:12px;justify-content:center}
+.cr-g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cr-g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cr-g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cr-p{border:1px solid var(--line);border-top:3px solid var(--kpi-green);border-radius:var(--radius-sm);padding:14px 12px;background:var(--surface);display:flex;flex-direction:column;justify-content:center;gap:2px}
+.cr-p b{font-size:15.5px;color:var(--ink)}
+.cr-p span{font-size:13px;color:var(--ink-muted)}
+.cr-p .role{order:-1;align-self:center;font-size:12px;font-weight:700;color:var(--kpi-teal-deep);background:var(--kpi-mint);padding:1px 10px;border-radius:var(--radius-sm);margin-bottom:6px}
+.cr-p.lead{border-top-color:var(--kpi-teal-deep);background:var(--kpi-mint)}
+.cr-org{border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden;text-align:left;background:var(--surface)}
+.cr-org .oh{background:var(--kpi-green);color:var(--on-green);padding:12px 18px}
+.cr-org .oh b{display:block;font-size:17px}.cr-org .oh span{font-size:13px;opacity:.9}
+
+.cr-org .ob>div+div{border-top:1px dashed var(--line);padding-top:10px}
+.cr-org .ob{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:14px 18px;font-size:13px;color:var(--ink-muted);line-height:1.65}
+.cr-names{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.cr-names span{background:var(--kpi-mint);color:var(--ink);padding:6px 14px;border-radius:var(--radius-sm);font-size:14.5px}
+.cr p{text-align:center!important;text-justify:auto}
+.cr-p .role{font-style:normal}
+.cr-note{margin-top:34px;font-size:12.5px;color:var(--muted)}
+.cm{max-width:960px;margin:0 auto}
+.cm-head{text-align:center;padding-bottom:22px;border-bottom:3px solid var(--kpi-green)}
+.cm-head h2{font-size:25px;color:var(--kpi-green);margin:0 0 4px}
+.cm-head .sub{margin:0!important;text-align:center!important;font-size:17px;color:var(--ink)}
+.cm-stats{display:flex;justify-content:center;gap:10px;margin-top:16px;flex-wrap:wrap}
+.cm-stats span{background:var(--kpi-mint);padding:4px 14px;border-radius:var(--radius-sm);font-size:14px}
+.cm-stats b{color:var(--kpi-green);font-size:17px;margin-right:4px}
+.cm-switch{display:flex;justify-content:center;gap:8px;margin-top:14px;flex-wrap:wrap}
+.cm-switch .btn{white-space:nowrap;padding:8px 14px}
+.cm-sec{margin-top:34px}
+.cm-sec h3{display:flex;align-items:center;gap:14px;font-size:17px;color:var(--kpi-green);margin:0 0 18px}
+.cm-sec h3:before,.cm-sec h3:after{content:"";flex:1;height:1px;background:var(--line)}
+.cm-chair{display:flex;justify-content:center;margin-bottom:14px}
+.cm-off{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.cm-o{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:18px 12px 14px;border:1px solid var(--line);border-top:3px solid var(--kpi-green);border-radius:var(--radius-sm);background:var(--surface);color:var(--ink)}
+a.cm-o:hover{text-decoration:none;background:var(--kpi-mint);border-color:var(--kpi-green);color:var(--ink)}
+.cm-o img,.cm-o .ph{width:84px;height:96px;object-fit:cover;border-radius:var(--radius-sm);background:var(--surface-muted);margin-bottom:6px}
+.cm-o .ttl{font-size:12.5px;color:var(--ink-muted)}
+.cm-o b{font-size:16px;line-height:1.35}
+.cm-o .role{margin-top:6px;font-size:12.5px;font-weight:700;color:var(--kpi-teal-deep);background:var(--kpi-mint);padding:2px 10px;border-radius:var(--radius-sm);line-height:1.5}
+.cm-o .no{position:absolute;top:8px;left:10px;font-size:12px;font-weight:700;color:var(--muted)}
+.cm-o.chair{width:min(100%,320px);background:var(--kpi-mint);border-top-color:var(--kpi-green-deep)}
+.cm-o.chair img,.cm-o.chair .ph{width:104px;height:120px}
+.cm-o.chair .role{background:var(--kpi-green);color:var(--on-green)}
+.cm-o.chair b{font-size:18px}
+.cm-mem{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.cm-m{display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--radius-sm);color:var(--ink);background:var(--surface)}
+a.cm-m:hover{text-decoration:none;background:var(--kpi-mint);border-color:var(--kpi-green);color:var(--ink)}
+.cm-m img,.cm-m .ph{width:44px;height:50px;object-fit:cover;border-radius:var(--radius-sm);background:var(--surface-muted);flex:none}
+.cm-m .no{flex:none;width:26px;font-weight:700;color:var(--kpi-green);font-size:14px;text-align:right}
+.cm-m b{display:block;font-size:15px;line-height:1.35}.cm-m small{display:block;font-size:12.5px;color:var(--muted);line-height:1.35}
+.cm-m.na{border-style:dashed}
+.cm-note{margin-top:22px!important;font-size:13px;color:var(--muted);text-align:center!important}
+.cm-hint{text-align:center!important;font-size:13px;color:var(--muted);margin:10px 0 0!important}
+@media (max-width:600px){.cm-off{grid-template-columns:repeat(2,minmax(0,1fr))}.cm-o img,.cm-o .ph{width:68px;height:78px}.cm-head h2{font-size:21px}}
+.fw{max-width:860px;margin:0 auto}
+.fw-head{text-align:center;padding-bottom:22px;border-bottom:3px solid var(--kpi-green)}
+.fw-head h2{font-size:28px;color:var(--kpi-green);margin:0}
+.fw-head .sub{text-align:center!important;margin:4px 0 0!important;color:var(--ink-muted);font-size:15px}
+.fw-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:26px 0 8px}
+.fw-f{background:var(--kpi-mint);border-radius:var(--radius-sm);padding:14px 10px;text-align:center}
+.fw-f b{display:block;font-size:28px;line-height:1.1;color:var(--kpi-green);font-family:var(--font-sans)}
+.fw-f span{display:block;font-size:13px;color:var(--ink);line-height:1.4;margin-top:4px}
+.fw-tl{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:26px 0 6px;padding-top:4px}
+.fw-tl:before{content:"";position:absolute;left:8%;right:8%;top:11px;height:2px;background:var(--kpi-green)}
+.fw-t{position:relative;text-align:center;padding-top:22px}
+.fw-t:before{content:"";position:absolute;top:4px;left:50%;width:14px;height:14px;margin-left:-7px;background:var(--surface);border:3px solid var(--kpi-green);border-radius:50%}
+.fw-t.key:before{background:var(--kpi-green)}
+.fw-t b{display:block;font-size:13.5px;color:var(--kpi-green)}
+.fw-t span{display:block;font-size:12.5px;color:var(--ink-muted);line-height:1.45}
+.fw-tabs{display:flex;justify-content:center;gap:0;margin:30px 0 22px;border-bottom:1px solid var(--line)}
+.fw-tabs button{border:0;background:none;padding:10px 22px;min-height:44px;font-weight:700;color:var(--ink-muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.fw-tabs button[aria-selected="true"]{color:var(--kpi-green);border-bottom-color:var(--kpi-green)}
+.fw-body{max-width:720px;margin:0 auto;font-size:var(--fs);line-height:1.95}
+.fw-body p{text-indent:2.5em;margin:0 0 1em!important;text-align:justify}
+.fw-body[lang=en] p{text-indent:0;text-align:left;line-height:1.75}
+.fw-body p:first-child::first-line{font-weight:700;color:var(--kpi-green)}
+.fw-quote{margin:26px auto!important;max-width:620px;text-indent:0!important;text-align:center!important;font-size:1.08em;color:var(--kpi-green-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 10px}
+.fw-sign{text-align:right!important;text-indent:0!important;margin-top:28px!important;font-weight:700;color:var(--kpi-green)}
+@media (max-width:760px){.fw-body p{text-align:left;text-indent:1.5em}.fw-body p:first-child::first-line{font-weight:inherit;color:inherit}.fw-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.fw-tl{grid-template-columns:minmax(0,1fr);gap:0;padding-left:26px}.fw-tl:before{left:11px;right:auto;top:0;bottom:0;width:2px;height:auto}.fw-t{text-align:left;padding:0 0 14px}.fw-t:before{left:-22px;top:4px;margin:0}.fw-head h2{font-size:24px}}
+.hs{max-width:900px;margin:0 auto}
+.hs-head{text-align:center;padding-bottom:22px;border-bottom:3px solid var(--kpi-green)}
+.hs-head h2{font-size:26px;color:var(--kpi-green);margin:0;line-height:1.4}
+.hs-head .sub{text-align:center!important;margin:6px 0 0!important;color:var(--ink-muted);font-size:14.5px}
+.hs-toc{margin:24px 0 8px;border:1px solid var(--line);border-radius:var(--radius-md);padding:16px 18px;background:var(--surface)}
+.hs-toc b{display:block;color:var(--kpi-green);margin-bottom:10px;font-size:15px}
+.hs-toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px}
+.hs-toc button{border:0;background:none;text-align:left;padding:6px 4px;min-height:36px;color:var(--ink);display:flex;gap:10px;align-items:baseline;width:100%;border-radius:var(--radius-sm)}
+.hs-toc button:hover{background:var(--kpi-mint);color:var(--kpi-green)}
+.hs-toc button span{flex:none;display:inline-flex;justify-content:center;min-width:26px;font-weight:700;color:var(--kpi-green)}
+.hs-body{font-size:var(--fs);line-height:1.95}
+.hs-body p{margin:0 0 .9em!important;text-indent:2.5em;text-align:justify}
+.hs-sec{margin-top:38px}
+.hs-sec h3{display:flex;align-items:center;gap:12px;font-size:20px;color:var(--kpi-green);margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.hs-sec h3 .n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;background:var(--kpi-green);color:var(--on-green);border-radius:var(--radius-sm);font-size:17px}
+.hs-body h4{font-size:17px;color:var(--kpi-teal-deep);margin:22px 0 10px;padding-left:12px;border-left:4px solid var(--kpi-teal)}
+.hs-body p.it{text-indent:0;padding-left:2.4em;position:relative}
+.hs-body p.it .k{position:absolute;left:0;font-weight:700;color:var(--kpi-green)}
+.hs-body p.it2{text-indent:0;padding-left:4.4em;position:relative}
+.hs-body p.it2 .k{position:absolute;left:2.4em;font-weight:700;color:var(--kpi-teal-deep)}
+.hs-body p.lead b{color:var(--kpi-green)}
+.hs-frame{border:1px solid var(--line);border-left:4px solid var(--kpi-green);background:var(--kpi-mint);border-radius:var(--radius-sm);padding:14px 18px;margin:18px 0 12px}
+.hs-frame p{text-indent:0!important;margin:0!important}
+.hs-frame .t{display:block;font-weight:700;color:var(--kpi-green);font-size:1.05em;margin-bottom:4px}
+.hs-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin:14px 0 18px}
+.hs-card{border:1px solid var(--line);border-top:3px solid var(--kpi-green);border-radius:var(--radius-sm);padding:12px 14px;font-size:.92em;line-height:1.7}
+.hs-card .no{display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;background:var(--kpi-green);color:var(--on-green);border-radius:var(--radius-sm);font-weight:700;font-size:14px;margin-bottom:6px}
+.hs-card b{display:block;color:var(--ink);margin-bottom:4px;line-height:1.5}
+.hs-when{display:grid;grid-template-columns:170px minmax(0,1fr);gap:0;margin:14px 0 18px;border-left:2px solid var(--kpi-green)}
+.hs-when>div{display:contents}
+.hs-when .d{position:relative;padding:4px 14px 14px 18px;font-weight:700;color:var(--kpi-green);font-size:.92em;line-height:1.5}
+.hs-when .d:before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;background:var(--surface);border:2px solid var(--kpi-green);border-radius:50%}
+.hs-when .x{padding:2px 0 14px;font-size:.95em;line-height:1.8}
+.gantt{margin:6px 0 24px;border:1px solid var(--line);border-radius:var(--radius-md);padding:14px 16px 10px;background:var(--surface)}
+.gantt .gt{font-weight:700;font-size:14px;color:var(--ink);margin-bottom:10px;text-align:center}
+.gantt .gr{display:grid;grid-template-columns:170px minmax(0,1fr);align-items:center;gap:10px;min-height:30px}
+.gantt .gl{font-size:13px;color:var(--ink);line-height:1.35}
+.gantt .gb{position:relative;height:30px;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(var(--u) - 1px),var(--line) calc(var(--u) - 1px),var(--line) var(--u))}
+.gantt .gb i{position:absolute;top:7px;height:16px;background:var(--kpi-green);border-radius:var(--radius-sm)}
+.gantt .gb i.alt{background:var(--kpi-teal)}
+.gantt .gb i.pt{background:var(--kpi-green-deep);min-width:10px}
+.gantt .gh{display:grid;font-size:12px;color:var(--ink-muted);text-align:center;margin-left:180px}
+.gantt .gs{font-size:12px;color:var(--muted);margin-top:8px;text-align:right}
+sup.fnr{line-height:0}
+sup.fnr button{border:0;background:var(--kpi-mint);color:var(--kpi-teal-deep);font-size:11px;font-weight:700;padding:1px 4px;border-radius:var(--radius-sm);min-width:20px;min-height:18px;vertical-align:super;text-indent:0}
+sup.fnr button:hover{background:var(--kpi-green);color:var(--on-green)}
+.hs-fn{margin-top:40px;border-top:3px solid var(--kpi-green)}
+.hs-fn summary{cursor:pointer;padding:14px 4px;font-weight:700;color:var(--kpi-green);font-size:17px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.hs-fn summary::-webkit-details-marker{display:none}
+.hs-fn summary:after{content:"แสดง";font-size:13px;font-weight:700;border:1px solid var(--kpi-green);padding:2px 12px;border-radius:var(--radius-sm)}
+.hs-fn[open] summary:after{content:"ซ่อน"}
+.hs-fn ol{list-style:none;margin:0;padding:0;font-size:14px;line-height:1.75;color:var(--ink)}
+.hs-fn li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;padding:8px 6px;border-bottom:1px solid var(--line);scroll-margin-top:170px}
+.hs-fn li>span{font-weight:700;color:var(--kpi-teal-deep)}
+.hs-fn li.flash{animation:fl 2.2s ease}
+.hs-fn .back{border:0;background:none;color:var(--kpi-teal);font-size:12.5px;padding:0 0 0 6px;font-weight:700}
+.hs-quote{border:1px solid var(--line);border-left:4px solid var(--kpi-teal);padding:10px 14px;margin:6px 0;background:var(--surface-muted);font-size:13.5px}
+@media (max-width:760px){.hs-body p{text-align:left;text-indent:1.5em}.hs-toc ol{grid-template-columns:minmax(0,1fr)}.hs-when{grid-template-columns:minmax(0,1fr)}.hs-when .x{padding:0 0 14px 18px}.hs-when .d{padding-bottom:2px}.gantt .gr{grid-template-columns:96px minmax(0,1fr);gap:6px}.gantt .gh{margin-left:102px}.gantt .gl{font-size:12px}.gantt .gh{font-size:10px;letter-spacing:-.02em}.hs-head h2{font-size:21px}.hs-sec h3{font-size:18px}}
+.pr{max-width:900px;margin:0 auto}
+.pr-royal{position:relative;border:1px solid var(--kpi-green);border-radius:var(--radius-md);padding:34px 40px 30px;background:var(--surface);text-align:center}
+.pr-royal:before{content:"";position:absolute;inset:6px;border:1px solid var(--kpi-mint);border-radius:var(--radius-sm);pointer-events:none}
+.pr-royal .orn{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--kpi-green);margin-bottom:10px}
+.pr-royal .orn:before,.pr-royal .orn:after{content:"";width:70px;height:1px;background:var(--kpi-green)}
+.pr-royal .orn i{width:8px;height:8px;background:var(--kpi-green);transform:rotate(45deg)}
+.pr-royal h2{font-size:28px;color:var(--kpi-green);margin:0}
+.pr-royal .meta{text-align:center!important;margin:6px 0 0!important;color:var(--ink);font-size:15px;line-height:1.7}
+.pr-royal .meta b{color:var(--kpi-green-deep)}
+.pr-royal .txt{max-width:700px;margin:22px auto 0;text-align:left;font-size:var(--fs);line-height:2}
+.pr-royal .txt p{text-indent:2.5em;margin:0 0 .9em!important;text-align:justify}
+.pr-src{text-align:center!important;font-size:13px;color:var(--muted);margin:12px 0 0!important}
+.pr-part{margin-top:44px}
+.pr-part>h2{text-align:center;font-size:23px;color:var(--kpi-green);margin:0 0 6px}
+.pr-part>.kick{display:block;text-align:center;font-size:13px;font-weight:700;color:var(--kpi-teal);letter-spacing:.04em;margin-bottom:4px}
+.pr-part>.rule{width:64px;height:3px;background:var(--kpi-green);margin:10px auto 22px}
+.pr-body{font-size:var(--fs);line-height:1.95}
+.pr-body p{text-indent:2.5em;margin:0 0 .9em!important;text-align:justify}
+.pr-body h3{font-size:18px;color:var(--kpi-green);margin:28px 0 14px;display:flex;align-items:center;gap:10px}
+.pr-body h3:before{content:"";width:6px;height:22px;background:var(--kpi-green);border-radius:2px}
+.pr-ms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 20px}
+.pr-m{border:1px solid var(--line);border-top:3px solid var(--kpi-green);border-radius:var(--radius-sm);padding:14px 16px;font-size:.9em;line-height:1.7}
+.pr-m .d{display:block;font-weight:700;color:var(--kpi-green);font-size:15px;margin-bottom:2px}
+.pr-m .w{display:block;font-size:12.5px;color:var(--ink-muted);margin-bottom:8px}
+.pr-quote{margin:18px 0 22px!important;padding:16px 22px;border-left:4px solid var(--kpi-teal);background:var(--kpi-mint);text-indent:0!important;font-size:.98em;color:var(--ink);border-radius:0 var(--radius-sm) var(--radius-sm) 0}
+.pr-quote b{display:block;font-size:13px;color:var(--kpi-teal-deep);margin-bottom:4px}
+.pr-comp{border:1px solid var(--line);border-radius:var(--radius-md);padding:18px 20px;margin:12px 0 20px}
+.pr-comp .total{display:flex;align-items:baseline;gap:10px;justify-content:center;margin-bottom:14px}
+.pr-comp .total b{font-size:40px;line-height:1;color:var(--kpi-green)}
+.pr-comp .bar{display:flex;height:34px;border-radius:var(--radius-sm);overflow:hidden;gap:2px}
+.pr-comp .bar span{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:14px}
+.pr-comp .leg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
+.pr-comp .leg div{font-size:13px;line-height:1.5;padding-left:16px;position:relative}
+.pr-comp .leg div:before{content:"";position:absolute;left:0;top:4px;width:10px;height:10px;border-radius:2px;background:var(--c)}
+.pr-comp .leg b{display:block;font-size:18px;color:var(--ink)}
+.pr-duty{display:flex;gap:16px;align-items:center;border:1px solid var(--kpi-green);border-radius:var(--radius-md);padding:16px 20px;margin:14px 0 20px}
+.pr-duty .n{flex:none;text-align:center;color:var(--kpi-green)}
+.pr-duty .n b{display:block;font-size:40px;line-height:1}
+.pr-duty .n span{font-size:13px;font-weight:700}
+.pr-duty p{margin:0!important;text-indent:0!important}
+.pr-steps{list-style:none;margin:16px 0 20px;padding:0;counter-reset:st}
+.pr-steps>li{position:relative;padding:0 0 18px 58px;counter-increment:st}
+.pr-steps>li:before{content:counter(st);position:absolute;left:0;top:0;width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:var(--kpi-green);color:var(--on-green);font-weight:700;font-size:18px;border-radius:var(--radius-sm)}
+.pr-steps>li:after{content:"";position:absolute;left:19px;top:44px;bottom:4px;width:2px;background:var(--line2)}
+.pr-steps>li:last-child:after{display:none}
+.pr-steps .t{display:block;font-weight:700;color:var(--ink);font-size:16px;margin:6px 0 4px}
+.pr-steps .x{font-size:.95em;line-height:1.8}
+.pr-fork{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.pr-fork div{border:1px solid var(--line);border-radius:var(--radius-sm);padding:10px 14px;font-size:.88em;line-height:1.7}
+.pr-fork div b{display:block;font-size:14px;margin-bottom:2px}
+.pr-fork .ok{border-top:3px solid var(--kpi-green)}.pr-fork .ok b{color:var(--kpi-green)}
+.pr-fork .no{border-top:3px solid var(--p)}.pr-fork .no b{color:var(--p)}
+.pr-off{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 22px}
+.pr-phase{display:grid;gap:12px;margin:16px 0 20px}
+.pr-ph{display:grid;grid-template-columns:150px minmax(0,1fr);border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden}
+.pr-ph .when{background:var(--kpi-green);color:var(--on-green);padding:14px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.pr-ph .when b{font-size:15px;line-height:1.4}.pr-ph .when span{font-size:12.5px;opacity:.9}
+.pr-ph .what{padding:14px 18px;font-size:.93em;line-height:1.8}
+.pr-ph .what p{text-indent:0!important;margin:0 0 .5em!important}
+.pr-ph .what ul{margin:4px 0 0;padding-left:20px}
+.pr-ph .what li{margin-bottom:4px}
+.pr-ph .what .sub b{color:var(--kpi-green)}
+.pr-ph:nth-child(2) .when{background:var(--kpi-teal)}.pr-ph:nth-child(3) .when{background:var(--kpi-teal-deep)}.pr-ph:nth-child(4) .when{background:var(--kpi-green-deep)}
+.pr-end{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.pr-end .fw-f{min-width:180px}
+@media (max-width:760px){.pr-royal{padding:24px 18px}.pr-royal .txt p,.pr-body p{text-align:left;text-indent:1.5em}.pr-ms,.pr-off{grid-template-columns:minmax(0,1fr)}.pr-comp .leg{grid-template-columns:repeat(2,minmax(0,1fr))}.pr-fork{grid-template-columns:minmax(0,1fr)}.pr-ph{grid-template-columns:minmax(0,1fr)}.pr-ph .when{flex-direction:row;gap:8px;justify-content:flex-start;padding:10px 14px;text-align:left}.pr-royal h2{font-size:24px}}
+.st-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:22px 0 4px;position:sticky;top:122px;z-index:5;background:var(--surface);padding:10px 0;border-bottom:1px solid var(--line)}
+.st-tools .input{flex:1;min-width:220px;min-height:44px}
+.st-tools .chip{min-height:40px}
+.st-tools .cnt{font-size:13px;color:var(--muted);margin-left:auto}
+.st-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.st-c{display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--radius-sm);color:var(--ink);background:var(--surface);min-height:76px}
+a.st-c:hover{text-decoration:none;background:var(--kpi-mint);border-color:var(--kpi-green);color:var(--ink)}
+.st-c img,.st-c .ph{width:48px;height:56px;object-fit:cover;border-radius:var(--radius-sm);background:var(--surface-muted);flex:none}
+.st-c .no{flex:none;width:24px;text-align:right;font-weight:700;color:var(--kpi-green);font-size:13.5px}
+.st-c b{display:block;font-size:15px;line-height:1.35}
+.st-c small{display:block;font-size:12.5px;color:var(--muted);line-height:1.35;margin-top:2px}
+.st-c small.pv{color:var(--kpi-teal-deep);font-weight:700}
+.st-sub{display:flex;align-items:center;gap:10px;font-size:15.5px;color:var(--kpi-teal-deep);margin:22px 0 12px}
+.st-sub .k{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:26px;background:var(--kpi-mint);border-radius:var(--radius-sm);font-weight:700;font-size:13px}
+.st-sub .n{margin-left:auto;font-size:12.5px;color:var(--muted);font-weight:400}
+.st-c[hidden],.st-s[hidden],.st-g[hidden]{display:none!important}
+.st-empty{display:none;text-align:center;color:var(--muted);padding:30px}
+@media (max-width:600px){.st-tools{top:48px}.st-grid{grid-template-columns:minmax(0,1fr)}}
+.dr-intro{max-width:760px;margin:20px auto 0;text-align:center!important;font-size:15px;color:var(--ink-muted);line-height:1.8}
+.dr-toc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:22px 0 6px}
+.dr-toc button{border:1px solid var(--line);background:var(--surface);border-radius:var(--radius-sm);padding:10px 8px;text-align:center;min-height:64px;display:flex;flex-direction:column;justify-content:center;gap:2px;color:var(--ink)}
+.dr-toc button:hover{border-color:var(--kpi-green);background:var(--kpi-mint)}
+.dr-toc button b{color:var(--kpi-green);font-size:15px}
+.dr-toc button span{font-size:12px;color:var(--ink-muted);line-height:1.35}
+.dr-c{margin-top:22px;border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden;scroll-margin-top:150px;background:var(--surface)}
+.dr-h{display:flex;align-items:center;gap:14px;padding:14px 20px;background:var(--kpi-mint);border-bottom:1px solid var(--line)}
+.dr-h .no{flex:none;background:var(--kpi-green);color:var(--on-green);border-radius:var(--radius-sm);padding:6px 12px;font-weight:700;font-size:15px;white-space:nowrap}
+.dr-h .tp{flex:1;font-weight:700;color:var(--ink);line-height:1.45}
+.dr-h .st{flex:none;font-size:12px;font-weight:700;color:var(--p);border:1px solid var(--p);padding:2px 10px;border-radius:var(--radius-sm);white-space:nowrap}
+.dr-b{padding:16px 22px 6px;font-size:var(--fs);line-height:1.9}
+.dr-b p{margin:0 0 .7em!important;text-indent:0!important;text-align:left!important}
+.dr-b ol{margin:0 0 .9em;padding:0;list-style:none;counter-reset:dr}
+.dr-b ol li{position:relative;padding:6px 0 6px 42px;border-top:1px dashed var(--line);counter-increment:dr}
+.dr-b ol li:before{content:"(" counter(dr) ")";position:absolute;left:0;top:6px;font-weight:700;color:var(--kpi-green)}
+.dr-sub{border-left:3px solid var(--kpi-teal);padding-left:14px;margin:10px 0 14px}
+.dr-sub .lb{display:inline-block;font-weight:700;color:var(--kpi-teal-deep);margin-bottom:4px}
+.dr-note{font-size:13px!important;color:var(--muted)}
+.dr-f{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 20px;border-top:1px solid var(--line);background:var(--surface);font-size:13.5px}
+.dr-f .lb{color:var(--ink-muted);margin-right:2px}
+.dr-f a.fin{font-weight:700;border:1px solid var(--kpi-green);color:var(--kpi-green);padding:4px 12px;border-radius:var(--radius-sm);min-height:32px;display:inline-flex;align-items:center}
+.dr-f a.fin:hover{background:var(--kpi-green);color:var(--on-green);text-decoration:none}
+.dr-f .none{color:var(--muted)}
+@media (max-width:760px){.dr-toc{grid-template-columns:repeat(2,minmax(0,1fr))}.dr-h{flex-wrap:wrap;gap:8px;padding:12px 14px}.dr-h .tp{flex-basis:100%;order:3}.dr-b{padding:14px 14px 4px}}
+.bib-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.bib{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:16px;align-items:center;border:1px solid var(--line);border-left:4px solid var(--kpi-green);border-radius:var(--radius-sm);padding:14px 18px;background:var(--surface)}
+.bib .ic{width:56px;height:72px;background:var(--kpi-green);border-radius:2px 6px 6px 2px;position:relative;color:var(--on-green);display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px;font-size:12px;font-weight:700}
+.bib .ic:before{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:rgba(255,255,255,.35)}
+.bib .au{display:block;font-weight:700;color:var(--kpi-green);font-size:14px}
+.bib .ti{display:block;font-size:17px;font-weight:700;color:var(--ink);line-height:1.45;margin:2px 0}
+.bib .pb{display:block;font-size:13.5px;color:var(--ink-muted)}
+.bib .cp{border:1px solid var(--kpi-green);background:var(--surface);color:var(--kpi-green);font-weight:700;font-size:13px;padding:6px 12px;border-radius:var(--radius-sm);min-height:36px;white-space:nowrap}
+.bib .cp:hover{background:var(--kpi-green);color:var(--on-green)}
+.cn-tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:cn}
+.cn{position:relative;border:1px solid var(--line);border-top:3px solid var(--kpi-teal);border-radius:var(--radius-sm);padding:12px 14px 12px;background:var(--surface);counter-increment:cn;min-height:96px;display:flex;flex-direction:column;justify-content:center}
+.cn:after{content:counter(cn);position:absolute;top:8px;right:10px;font-size:12px;font-weight:700;color:var(--muted)}
+.cn b{font-size:26px;line-height:1.1;color:var(--kpi-teal-deep)}
+.cn span{font-size:12.5px;color:var(--ink-muted);line-height:1.45;margin-top:4px}
+.cn.first{border-top-color:var(--p)}.cn.first b{color:var(--p)}
+.cn.cur{border:1px solid var(--kpi-green);border-top:3px solid var(--kpi-green);background:var(--kpi-mint)}
+.cn.cur b{color:var(--kpi-green)}
+a.cn:hover{text-decoration:none;background:var(--kpi-green);color:var(--on-green)}
+a.cn:hover b,a.cn:hover span{color:var(--on-green)}
+.cn-note{text-align:center!important;font-size:13px;color:var(--muted);margin-top:12px!important}
+@media (max-width:760px){.bib{grid-template-columns:44px minmax(0,1fr);padding:12px 14px}.bib .ic{width:44px;height:58px}.bib .cp{grid-column:1/-1;justify-self:start}.cn-tl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.wb-intro{max-width:760px;margin:20px auto 0;text-align:center!important;font-size:16px;line-height:1.85;color:var(--ink)}
+.wb-cmp{border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden}
+.wb-row{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1fr)}
+.wb-row>div{padding:12px 16px;border-top:1px solid var(--line);font-size:14px;line-height:1.65}
+.wb-row:first-child>div{border-top:0}
+.wb-row .k{font-weight:700;color:var(--ink);background:var(--surface-muted)}
+.wb-row .old{color:var(--ink-muted);background:var(--surface)}
+.wb-row .new{background:var(--kpi-mint);color:var(--ink)}
+.wb-row.hd>div{font-weight:700;font-size:15px}
+.wb-row.hd .old{background:#6b6b6b;color:#fff}.wb-row.hd .new{background:var(--kpi-green);color:var(--on-green)}.wb-row.hd .k{background:var(--surface-muted)}
+.wb-feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.wb-f{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:var(--radius-sm);padding:16px;color:var(--ink);background:var(--surface)}
+a.wb-f:hover{text-decoration:none;border-color:var(--kpi-green);background:var(--kpi-mint);color:var(--ink)}
+.wb-f .ic{flex:none;width:44px;height:44px;border-radius:var(--radius-sm);background:var(--kpi-mint);color:var(--kpi-green);display:flex;align-items:center;justify-content:center}
+a.wb-f:hover .ic{background:var(--kpi-green);color:var(--on-green)}
+.wb-f b{display:block;font-size:15.5px;margin-bottom:2px}
+.wb-f span{font-size:13.5px;color:var(--ink-muted);line-height:1.6}
+.wb-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.wb-n{border-left:4px solid var(--kpi-teal);background:var(--surface);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:14px 16px;font-size:14px;line-height:1.7}
+.wb-n b{display:block;color:var(--kpi-teal-deep);margin-bottom:4px}
+.wb-cite{border:1px solid var(--kpi-green);border-radius:var(--radius-md);padding:18px 20px;background:var(--surface)}
+.wb-cite code{display:block;font-family:var(--font-sans);font-size:15px;line-height:1.8;background:var(--kpi-mint);padding:12px 14px;border-radius:var(--radius-sm);color:var(--ink);word-break:break-word}
+.wb-cite .row{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.wb-pub{margin-top:30px;text-align:center!important;font-size:14px;color:var(--ink-muted)}
+.wb-pub b{color:var(--kpi-green)}
+@media (max-width:760px){.wb-row{grid-template-columns:minmax(0,1fr)}.wb-row .k{padding:8px 14px}.wb-row.hd{display:none}.wb-row .old:before{content:"ซีดีรอม: ";font-weight:700}.wb-row .new:before{content:"ออนไลน์: ";font-weight:700;color:var(--kpi-green)}.wb-feat,.wb-notes{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:980px){.about>.side{position:static!important}}
+@media (max-width:760px){.doc.credits{padding:24px 16px}.cr-g3,.cr-g4{grid-template-columns:repeat(2,minmax(0,1fr))}.cr-g2,.cr-org .ob{grid-template-columns:minmax(0,1fr)}.cr-head h2{font-size:21px}}
+@media (max-width:420px){.cr-g3,.cr-g4{grid-template-columns:minmax(0,1fr)}}
+@media print{.util,header.top,nav.tabs,.rtools,.side,.kpi-footer,.pager{display:none!important} .reader{display:block} .doc{border:0}}
 </style>
 </head>
 <body>
+<a class="skip" href="#app">ข้ามไปยังเนื้อหาหลัก</a>
+<div class="util"><div class="util-in"><span>สำนักวิจัยและพัฒนา สถาบันพระปกเกล้า</span>
+  <span class="kpi-textsize" role="group" aria-label="ขนาดตัวอักษร"><span>ขนาดตัวอักษร</span><button class="s is-active" data-z="1" title="ปกติ" aria-label="ขนาดตัวอักษรปกติ" aria-pressed="true">ก</button><button class="m" data-z="1.1" title="ใหญ่" aria-label="ขนาดตัวอักษรใหญ่" aria-pressed="false">ก</button><button class="l" data-z="1.2" title="ใหญ่มาก" aria-label="ขนาดตัวอักษรใหญ่มาก" aria-pressed="false">ก</button></span></div></div>
 <header class="top"><div class="top-in">
-  <a class="brand" href="#home"><span class="seal">สสร</span><span><b>ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ</b><small>รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2540</small></span></a>
-  <form class="gsearch" id="gform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="gq" placeholder="ค้นหาข้อความในรายงานการประชุม มาตรา หรือชื่อสมาชิก" autocomplete="off"></form>
+  <a class="brand" href="#home"><img class="emblem" src="data:image/webp;base64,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" alt="ตราสถาบันพระปกเกล้า"><span class="wordmark"><b>สถาบันพระปกเกล้า</b><small>King Prajadhipok's Institute</small></span><span class="t"><b>ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ</b><small>รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2540</small></span></a>
+  <form class="gsearch" id="gform" role="search"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="gq" placeholder="ค้นหาข้อความ มาตรา หรือชื่อสมาชิก" autocomplete="off" aria-label="ค้นหา"></form>
 </div></header>
-<nav class="tabs"><div class="tabs-in" id="tabs">
+<nav class="tabs" aria-label="เมนูหลัก"><div class="tabs-in" id="tabs">
   <a href="#home" data-t="home">หน้าแรก</a>
   <a href="#meetings" data-t="meetings">รายงานการประชุม</a>
   <a href="#law" data-t="law">รัฐธรรมนูญ 2540</a>
@@ -231,8 +606,11 @@ mark.cur{background:#ffb84d;outline:2px solid #e08a00}
   <a href="#search" data-t="search">ค้นหาขั้นสูง</a>
   <a href="#about" data-t="about">เกี่ยวกับฐานข้อมูล</a>
 </div></nav>
-<main id="app"><div class="loading"><div class="spin"></div>กำลังโหลดฐานข้อมูล…</div></main>
-<footer>ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ (สสร.) พ.ศ. 2540 · แปลงจากซีดีรอมต้นฉบับเป็นระบบออนไลน์ · <span id="fver"></span></footer>
+<main id="app" tabindex="-1" aria-live="polite" aria-busy="true"><div class="loading" role="status"><div class="spin" aria-hidden="true"></div>กำลังโหลดฐานข้อมูล…</div></main>
+<footer class="kpi-footer"><div class="kpi-footer-main"><div class="in">
+  <div><h4>สถาบันพระปกเกล้า</h4>ศูนย์ราชการเฉลิมพระเกียรติ 80 พรรษา อาคารรัฐประศาสนภักดี ชั้น 5 (ฝั่งทิศใต้) เลขที่ 120 หมู่ 3 ถนนแจ้งวัฒนะ แขวงทุ่งสองห้อง เขตหลักสี่ กรุงเทพฯ 10210<br>โทรศัพท์ 02-141-9600, 02-143-8181</div>
+  <div><h4>ฐานข้อมูลนี้</h4><a href="#meetings">รายงานการประชุม</a><a href="#law">รัฐธรรมนูญ 2540</a><a href="#members">สมาชิก สสร.</a><a href="#about-web">เกี่ยวกับฉบับออนไลน์</a><a href="https://kpi.ac.th/" rel="noopener">เว็บไซต์สถาบันพระปกเกล้า</a></div>
+</div></div><div class="kpi-footer-bar"><div class="in">ต้นฉบับซีดีรอมจัดทำโดยสถาบันพระปกเกล้า ร่วมกับมูลนิธิเอเชีย · <span id="fver"></span></div></div></footer>
 <div class="toast" id="toast"></div>
 <script>
 const SCAN_BASE = /*SCAN*/"scans/"/*SCAN*/;   // e.g. "scans/" in the full static-site package
@@ -276,10 +654,16 @@ async function loadT(id){
 
 /* ------------------------------------------------------------- router */
 window.addEventListener('hashchange', route);
-function setTab(t){ document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === t)); }
+function setTab(t){ let name=''; document.querySelectorAll('#tabs a').forEach(a => { const on = a.dataset.t === t; a.classList.toggle('on', on); if (on){ a.setAttribute('aria-current','page'); name=a.textContent.trim(); } else a.removeAttribute('aria-current'); });
+  document.title = (t==='home' ? '' : name + ' · ') + 'ฐานข้อมูลรายงานการประชุม สสร. 2540 · สถาบันพระปกเกล้า'; }
 async function route(){
   const h = location.hash.slice(1) || 'home';
   const app = $('#app');
+  app.setAttribute('aria-busy','true'); try { await route_(h, app); } finally { app.setAttribute('aria-busy','false'); }
+  if (route.n++ && !/^(law-|ch-)/.test(h) && !/-[pi]\d+$/.test(h)) app.focus({preventScroll:true});
+}
+route.n = 0;
+async function route_(h, app){
   let m;
   if (!/^(law|law-\d+|ch-\d+)$/.test(h)) delete app.dataset.view;
   if (h === 'home') { setTab('home'); viewHome(app); }
@@ -335,17 +719,17 @@ function timelineSVG(){
   const x = d => L + (W-L-R) * (Date.parse(d+'T00:00:00Z') - t0) / (t1 - t0);
   const rows = [['y','คณะกรรมาธิการยกร่าง'],['p','คณะกรรมาธิการพิจารณาร่าง'],['s','สภาร่างรัฐธรรมนูญ']];
   let s = `<svg viewBox="0 0 ${W} ${top + rows.length*rowH + 44}" role="img" aria-label="ลำดับเวลาการประชุม">`;
-  for (let mo = 0; mo <= 9; mo++){ const xx = L + (W-L-R) * (Date.UTC(1997,mo,1)-t0)/(t1-t0); s += `<line x1="${xx}" x2="${xx}" y1="${top-8}" y2="${top+rows.length*rowH}" stroke="#e3ddcf"/><text x="${xx+4}" y="${top-12}" font-size="12" fill="#7a8091">${MSHORT[mo]}</text>`; }
+  for (let mo = 0; mo <= 9; mo++){ const xx = L + (W-L-R) * (Date.UTC(1997,mo,1)-t0)/(t1-t0); s += `<line x1="${xx}" x2="${xx}" y1="${top-8}" y2="${top+rows.length*rowH}" stroke="#e4e4e4"/><text x="${xx+4}" y="${top-12}" font-size="12" fill="#5f5f5f">${MSHORT[mo]}</text>`; }
   rows.forEach(([b,label],i) => {
     const y = top + i*rowH + rowH/2;
-    s += `<text x="0" y="${y+4}" font-size="13" fill="#4a5161">${label}</text><line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#ece6d8"/>`;
+    s += `<text x="0" y="${y+4}" font-size="13" fill="#2f2f2f">${label}</text><line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#e8f3ee"/>`;
     DB.meetings.filter(m=>m.body===b).forEach(m => {
       const r = 3 + Math.sqrt(m.pages||1)/1.6;
       s += `<g class="m" data-id="${m.id}"><title>${esc(mTitle(m))} — ${m.thaiDate} (${m.pages} หน้า)</title><circle cx="${x(m.iso)}" cy="${y}" r="${Math.min(r,13)}" fill="var(--${b})" fill-opacity=".78" stroke="#fff"/></g>`;
     });
   });
   const ev = [['1997-01-07','ประชุม สสร. ครั้งแรก',0],['1997-08-15','สสร. ลงมติเห็นชอบร่าง',0],['1997-10-11','ประกาศใช้ 11 ต.ค. 2540',14]];
-  ev.forEach(([d,t,dy]) => { const xx = x(d); const yy = top + rows.length*rowH + 16 + dy; s += `<path d="M${xx} ${yy-12} v6" stroke="#a8822f" stroke-width="2"/><text x="${xx}" y="${yy+4}" font-size="11.5" fill="#a8822f" text-anchor="${d>'1997-09'?'end':'start'}">${t}</text>`; });
+  ev.forEach(([d,t,dy]) => { const xx = x(d); const yy = top + rows.length*rowH + 16 + dy; s += `<path d="M${xx} ${yy-12} v6" stroke="#005f25" stroke-width="2"/><text x="${xx}" y="${yy+4}" font-size="11.5" fill="#005f25" text-anchor="${d>'1997-09'?'end':'start'}">${t}</text>`; });
   return s + '</svg>';
 }
 
@@ -397,7 +781,7 @@ async function viewReader(app, id, mode, num){
   if (!m){ app.innerHTML = '<div class="empty">ไม่พบการประชุมนี้</div>'; return; }
   const same = app.dataset.doc === id;
   if (!same){
-    app.innerHTML = `<div class="loading"><div class="spin"></div>กำลังเปิดรายงานการประชุม…</div>`;
+    app.innerHTML = `<div class="loading" role="status"><div class="spin" aria-hidden="true"></div>กำลังเปิดรายงานการประชุม…</div>`;
     let paras;
     try { paras = await loadT(id); } catch(e) { app.innerHTML = `<div class="empty">โหลดไม่สำเร็จ (${esc(e.message)})</div>`; return; }
     const idx = DB.meetings.indexOf(m);
@@ -423,9 +807,9 @@ async function viewReader(app, id, mode, num){
           <div class="row" style="margin-top:12px">${scanBtn}<button class="btn" id="cite">${icon('quote')} คัดลอกการอ้างอิง</button><button class="btn" id="plink">${icon('link')} คัดลอกลิงก์</button></div>
         </div>
         <div class="card rtools">
-          <button class="btn sidebtn" id="sbtn">☰ สารบัญ</button>
-          <div class="find"><input class="input" id="fq" placeholder="ค้นหาในรายงานนี้"><span class="small muted" id="fc"></span><button class="btn" id="fp" title="ก่อนหน้า">↑</button><button class="btn" id="fn" title="ถัดไป">↓</button></div>
-          <button class="btn" id="fsm" title="ลดขนาดตัวอักษร">ก-</button><button class="btn" id="fsp" title="เพิ่มขนาดตัวอักษร">ก+</button>
+          <button class="btn sidebtn" id="sbtn" aria-label="เปิดสารบัญ">☰ สารบัญ</button>
+          <div class="find"><input class="input" id="fq" placeholder="ค้นหาในรายงานนี้" aria-label="ค้นหาในรายงานนี้"><span class="small muted" id="fc" role="status" aria-live="polite"></span><button class="btn ic" id="fp" title="ผลก่อนหน้า" aria-label="ผลการค้นหาก่อนหน้า">↑</button><button class="btn ic" id="fn" title="ผลถัดไป" aria-label="ผลการค้นหาถัดไป">↓</button></div>
+          <button class="btn ic" id="fsm" title="ลดขนาดตัวอักษร" aria-label="ลดขนาดตัวอักษรเนื้อหา">ก-</button><button class="btn ic" id="fsp" title="เพิ่มขนาดตัวอักษร" aria-label="เพิ่มขนาดตัวอักษรเนื้อหา">ก+</button>
         </div>
         <article class="card doc" id="doc">${body}</article>
         <div class="pager">${prev ? `<a class="btn" href="#m-${prev.id}">← ${prev.thaiDate}</a>` : '<span></span>'}${next ? `<a class="btn" href="#m-${next.id}">${next.thaiDate} →</a>` : ''}</div>
@@ -501,7 +885,7 @@ function viewLaw(app, h){
     const nav = `<a href="#ch-0" data-ci="-1" class="${ci===-1?'on':''}" id="pre">คำปรารภ</a>` + C.chapters.map((c,i) => `<a href="#ch-${i}" class="${i===ci?'on':''}">${esc(c.title)} <span class="muted small">(${c.parts.reduce((a,p)=>a+p.sections.length,0)})</span></a>`).join('');
     app.innerHTML = `<div class="crumb">รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2540</div>
     <div class="law"><aside class="card side chap" id="side">
-      <div style="padding:0 8px 10px"><input class="input" id="lf" placeholder="ค้นหาในตัวบท / เลขมาตรา" style="width:100%" value="${esc(state.lawFilter)}"></div>${nav}</aside>
+      <div style="padding:12px 12px 10px"><input class="input" id="lf" placeholder="ค้นหาในตัวบท / เลขมาตรา" style="width:100%" value="${esc(state.lawFilter)}"></div>${nav}</aside>
     <div><div class="row" style="justify-content:space-between;margin-bottom:10px"><h2 style="margin:0" id="lh"></h2><button class="btn sidebtn" id="sbtn">☰ หมวด</button></div><div id="lawc"></div></div></div>`;
     app.dataset.view = 'law'; app.dataset.ci = ci;
     $('#sbtn').onclick = () => $('#side').classList.toggle('open');
@@ -598,7 +982,7 @@ async function doSearch(){
   if (state.lastSearch && state.lastSearch.q === q) { renderResults(); return; }
   const need = DB.meetings.filter(m => !NORMCACHE[m.id]);
   if (need.length){
-    box.innerHTML = `<div class="card pad"><div class="row"><div class="spin"></div>กำลังโหลดเนื้อหารายงานการประชุมเพื่อค้นหา (ครั้งแรกเท่านั้น)… <span id="pc"></span></div><div class="progress"><div id="pb" style="width:0"></div></div></div>`;
+    box.innerHTML = `<div class="card pad" role="status" aria-live="polite"><div class="row"><div class="spin" aria-hidden="true"></div>กำลังโหลดเนื้อหารายงานการประชุมเพื่อค้นหา (ครั้งแรกเท่านั้น)… <span id="pc"></span></div><div class="progress"><div id="pb" style="width:0"></div></div></div>`;
     let done = DB.meetings.length - need.length;
     const queue = need.slice();
     const worker = async () => { while (queue.length){ const m = queue.shift(); const paras = await loadT(m.id); NORMCACHE[m.id] = paras.map(p => p[0] === 'pg' ? null : norm(p[1])); done++; const pb = $('#pb'); if (pb){ pb.style.width = (100*done/DB.meetings.length) + '%'; $('#pc').textContent = `${done}/${DB.meetings.length}`; } } };
@@ -631,6 +1015,7 @@ function snippet(text, terms, len=110){
   let s = (a > 0 ? '… ' : '') + text.slice(a, b) + (b < text.length ? ' …' : '');
   return hl(esc(s), terms);
 }
+function emptySearch(where){ const S=['ศาลรัฐธรรมนูญ','สิทธิชุมชน','การกระจายอำนาจ','วุฒิสภา']; return `<div class="empty-s"><b>ไม่พบ${where}ที่ตรงกับคำค้น “${esc(state.q||'')}”</b><div>ลองปรับการค้นหาดังนี้</div><ul><li>ตรวจตัวสะกด หรือใช้คำที่สั้นลง</li><li>ลดจำนวนคำค้น (ระบบค้นหาย่อหน้าที่มีครบทุกคำ)</li><li>ขยายช่วงเดือนหรือเลือกที่ประชุมให้ครบ</li><li>ดูผลในแท็บรัฐธรรมนูญหรือสมาชิก</li></ul><div class="sugg2">${S.map(x=>`<button class="chip" data-q="${x}">${x}</button>`).join('')}</div></div>`; }
 function renderResults(){
   const L = state.lastSearch; const box = $('#sres'); if (!L || !box) return;
   const mf = state.mfrom ?? 0, mt = state.mto ?? 9;
@@ -639,18 +1024,19 @@ function renderResults(){
   const byBody = b => ms.filter(m => m.body === b).reduce((a,m)=>a+L.hits[m.id].length,0);
   const tab = L.tab;
   let html = `<div class="stabs">
-    <button class="chip ${tab==='m'?'on':''}" data-tab="m">รายงานการประชุม ${nPara.toLocaleString()} ย่อหน้า · ${ms.length} ครั้ง</button>
-    <button class="chip ${tab==='l'?'on':''}" data-tab="l">รัฐธรรมนูญ ${L.lawHits.length} มาตรา</button>
-    <button class="chip ${tab==='p'?'on':''}" data-tab="p">สมาชิก ${L.memHits.length} คน</button></div>`;
+    <button class="chip ${tab==='m'?'on':''}" data-tab="m" aria-pressed="${tab==='m'}">รายงานการประชุม ${nPara.toLocaleString()} ย่อหน้า · ${ms.length} ครั้ง</button>
+    <button class="chip ${tab==='l'?'on':''}" data-tab="l" aria-pressed="${tab==='l'}">รัฐธรรมนูญ ${L.lawHits.length} มาตรา</button>
+    <button class="chip ${tab==='p'?'on':''}" data-tab="p" aria-pressed="${tab==='p'}">สมาชิก ${L.memHits.length} คน</button></div>`;
   if (tab === 'm'){
     html += `<div class="sumbar small muted">${['y','p','s'].map(b => `<span class="row" style="gap:5px"><span class="dot" style="background:var(--${b})"></span>${bodyShort(b)} ${byBody(b).toLocaleString()}</span>`).join('')}<span>· ใช้เวลา ${L.ms} ms</span></div>`;
-    html += ms.map(m => resBlock(m, L, 4)).join('') || '<div class="empty">ไม่พบข้อความที่ตรงกับคำค้นในช่วงที่เลือก</div>';
+    html += ms.map(m => resBlock(m, L, 4)).join('') || emptySearch('ข้อความในรายงานการประชุม');
   } else if (tab === 'l'){
-    html += L.lawHits.map(s => sectHTML(s, L.terms)).join('') || '<div class="empty">ไม่พบ</div>';
+    html += L.lawHits.map(s => sectHTML(s, L.terms)).join('') || emptySearch('มาตรา');
   } else {
-    html += `<div class="grid mgrid">${L.memHits.map(m => `<a class="card mcard" href="#member-${m.id}">${m.img ? `<img src="${m.img}" alt="">` : '<div class="ph"></div>'}<div><b>${esc(m.name)}</b><span>${esc(m.role)}</span></div></a>`).join('')}</div>` + (L.memHits.length ? '' : '<div class="empty">ไม่พบ</div>');
+    html += `<div class="grid mgrid">${L.memHits.map(m => `<a class="card mcard" href="#member-${m.id}">${m.img ? `<img src="${m.img}" alt="">` : '<div class="ph"></div>'}<div><b>${esc(m.name)}</b><span>${esc(m.role)}</span></div></a>`).join('')}</div>` + (L.memHits.length ? '' : emptySearch('รายชื่อสมาชิก'));
   }
   box.innerHTML = html;
+  box.querySelectorAll('.sugg2 button').forEach(b => b.onclick = () => goSearch(b.dataset.q));
   box.querySelectorAll('.stabs .chip').forEach(b => b.onclick = () => { L.tab = b.dataset.tab; renderResults(); });
   box.querySelectorAll('.more button').forEach(b => b.onclick = async () => { const m = BYID[b.dataset.id]; const el = b.closest('.res-m'); el.outerHTML = resBlock(m, L, 1e9); });
 }
@@ -669,33 +1055,445 @@ loadT = async function(id){ const p = await _loadT(id); TCACHE_SYNC[id] = p; ret
 
 /* ------------------------------------------------------------- about */
 const ABOUT = [['about','คำนำ'],['history','ความเป็นมาของรัฐธรรมนูญ 2540'],['process','กระบวนการจัดทำรัฐธรรมนูญ'],['yteam','รายนามคณะกรรมาธิการยกร่าง'],['pteam','รายนามคณะกรรมาธิการพิจารณาร่าง'],['steam','รายนามสมาชิกสภาร่างรัฐธรรมนูญ'],['appendix','บรรณานุกรม'],['team','คณะผู้จัดทำซีดีรอมต้นฉบับ'],['drafts','ร่างบทเฉพาะกาลที่ไม่ปรากฏในฉบับประกาศใช้'],['web','เกี่ยวกับฉบับออนไลน์นี้']];
+function webHTML(){
+  const ms = DB.meetings, scans = ms.reduce((a,m)=>a+(m.scanPages||0),0), chars = ms.reduce((a,m)=>a+(m.chars||0),0);
+  const I = d => `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const ICON = {search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>', doc:'<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/>', quote:'<path d="M7 7h4v4c0 3-2 5-4 6M14 7h4v4c0 3-2 5-4 6"/>', law:'<path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/>', text:'<path d="M4 7V5h10v2M9 5v14M7 19h4M14 12v-1h6v1M17 11v8M16 19h2"/>', phone:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>'};
+  const feat = [['search','#search','ค้นหาข้อความเต็ม','ค้นทุกถ้อยคำในรายงานการประชุม 88 ครั้ง พร้อมมาตราและรายชื่อสมาชิก ใช้ได้ทั้งเลขไทยและเลขอารบิก'],
+    ['doc','#meetings','อ่านพร้อมเลขหน้าต้นฉบับ','ทุกย่อหน้าคงเลขหน้าเดิมของรายงาน และค้นหาคำภายในรายงานที่เปิดอยู่ได้'],
+    ['quote','#meetings','คัดลอกการอ้างอิงและลิงก์','สร้างข้อความอ้างอิงและลิงก์ตรงไปยังรายงานหรือหน้าที่ต้องการ เพื่อแชร์หรือใส่ในงานวิจัย'],
+    ['law','#law','รัฐธรรมนูญรายมาตรา','ตัวบท 336 มาตรา เชื่อมไปยังการประชุมที่พิจารณาแต่ละมาตราตามดัชนีของต้นฉบับ'],
+    ['text','#about-web','ปรับขนาดตัวอักษร','ปุ่ม ก ก ก ด้านบนขวาของทุกหน้า ช่วยให้อ่านเนื้อหายาวได้สบายตา'],
+    ['phone','#home','ใช้ได้ทุกอุปกรณ์','รองรับคอมพิวเตอร์ แท็บเล็ต และโทรศัพท์มือถือ ไม่ต้องติดตั้งโปรแกรมใด ๆ']];
+  const cmp = [['การติดตั้ง','ต้องติดตั้งโปรแกรมค้นหาลงเครื่อง 11 ขั้นตอน และตั้งค่าโปรแกรมดูภาพเอกสารแยกต่างหาก','เปิดลิงก์ในเว็บเบราว์เซอร์ได้ทันที ไม่ต้องติดตั้ง'],
+    ['ระบบที่ต้องใช้','Windows 95 OSR, Internet Explorer 4.01 และเครื่องอ่าน CD-ROM 4X','เว็บเบราว์เซอร์รุ่นปัจจุบัน เช่น Chrome, Edge, Firefox หรือ Safari'],
+    ['การค้นหา','ค้นตามรายชื่อผู้อภิปรายและรายนามมาตรา หลังติดตั้งโปรแกรมแล้ว','ค้นข้อความเต็มทุกรายงาน กรองตามคณะและช่วงเดือน'],
+    ['ภาพต้นฉบับ','ไฟล์ TIF เปิดด้วยโปรแกรม WangImg หรือ Kodakimg',SCAN_BASE ? 'ไฟล์ PDF เปิดในเบราว์เซอร์จากหน้ารายงานได้โดยตรง' : 'ไฟล์ PDF ในชุดเว็บไซต์ฉบับเต็ม (โฟลเดอร์ scans)'],
+    ['หน้าจอ','ออกแบบสำหรับความละเอียด 800×600','ปรับตามขนาดจอ และปรับขนาดตัวอักษรได้'],
+    ['การเข้าถึง','ต้องมีแผ่นซีดีรอมอยู่กับเครื่อง','เข้าถึงได้จากทุกที่ผ่าน go.kpi.ac.th/ssr2540']];
+  const today = new Date().toLocaleDateString('th-TH', {day:'numeric', month:'long', year:'numeric'});
+  const cite = `สถาบันพระปกเกล้า. ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ (สสร.) รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2540 [ฉบับออนไลน์]. สืบค้นเมื่อ ${today}, จาก https://go.kpi.ac.th/ssr2540`;
+  return `<div class="cm">
+  <header class="cm-head"><span class="cr-eyebrow">เกี่ยวกับฐานข้อมูล</span><h2>เกี่ยวกับฉบับออนไลน์นี้</h2><p class="sub">จากซีดีรอมที่ใช้งานไม่ได้แล้ว สู่ฐานข้อมูลที่เปิดได้จากทุกอุปกรณ์</p></header>
+  <p class="wb-intro">ฐานข้อมูลนี้แปลงมาจากซีดีรอม “ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ (สสร.) รัฐธรรมนูญแห่งราชอาณาจักรไทย พ.ศ. 2540” ซึ่งเดิมต้องติดตั้งโปรแกรมและเปิดด้วย Internet Explorer บน Windows รุ่นเก่า และปัจจุบันไม่สามารถใช้งานได้แล้ว</p>
+  <div class="fw-facts">
+    <div class="fw-f"><b>${ms.length}</b><span>รายงานการประชุม<br>สสร. ${ms.filter(m=>m.body==='s').length} · ยกร่าง ${ms.filter(m=>m.body==='y').length} · พิจารณาร่าง ${ms.filter(m=>m.body==='p').length}</span></div>
+    <div class="fw-f"><b>${scans.toLocaleString()}</b><span>หน้าภาพสแกน<br>ต้นฉบับ</span></div>
+    <div class="fw-f"><b>${(chars/1e6).toFixed(1)}</b><span>ล้านตัวอักษร<br>ที่ค้นหาได้</span></div>
+    <div class="fw-f"><b>336</b><span>มาตรา เชื่อมโยง<br>กับการประชุม</span></div>
+  </div>
+  <section class="cm-sec"><h3>ซีดีรอมต้นฉบับ กับ ฉบับออนไลน์</h3>
+    <div class="wb-cmp"><div class="wb-row hd"><div class="k"></div><div class="old">ซีดีรอมต้นฉบับ</div><div class="new">ฉบับออนไลน์</div></div>${cmp.map(r => `<div class="wb-row"><div class="k">${r[0]}</div><div class="old">${r[1]}</div><div class="new">${r[2]}</div></div>`).join('')}</div></section>
+  <section class="cm-sec"><h3>ขั้นตอนการแปลงข้อมูล</h3>
+    <ol class="pr-steps">
+      <li><span class="t">แปลงรหัสอักษร</span><div class="x">ข้อความทั้งหมดถูกแปลงจาก TIS-620 / Windows-874 เป็น Unicode (UTF-8) เพื่อให้แสดงผลภาษาไทยได้ถูกต้องในทุกระบบ</div></li>
+      <li><span class="t">จัดโครงสร้างเนื้อหาใหม่</span><div class="x">เรียบเรียงข้อความเป็นย่อหน้า แยกชื่อผู้อภิปราย และคงเลขหน้าของต้นฉบับไว้ทุกหน้า</div></li>
+      <li><span class="t">เชื่อมโยงดัชนี</span><div class="x">เชื่อมตัวบทรัฐธรรมนูญแต่ละมาตรากับการประชุมที่พิจารณา และเชื่อมรายนามกรรมาธิการกับประวัติสมาชิก</div></li>
+      <li><span class="t">แปลงภาพสแกน</span><div class="x">แปลงภาพต้นฉบับ ${scans.toLocaleString()} หน้า จาก TIFF เป็น PDF แบบไม่ลดคุณภาพ ${SCAN_BASE ? 'เปิดได้จากปุ่ม “ภาพสแกนต้นฉบับ” ในหน้ารายงาน' : '(อยู่ในชุดเว็บไซต์ฉบับเต็ม โฟลเดอร์ scans)'}</div></li>
+      <li><span class="t">สร้างระบบค้นหา</span><div class="x">ระบบค้นหาข้อความเต็มทำงานในเว็บเบราว์เซอร์โดยตรง ไม่ต้องใช้เซิร์ฟเวอร์ฐานข้อมูล</div></li>
+    </ol></section>
+  <section class="cm-sec"><h3>ความสามารถของฉบับออนไลน์</h3>
+    <div class="wb-feat">${feat.map(f => `<a class="wb-f" href="${f[1]}"><span class="ic">${I(ICON[f[0]])}</span><span><b>${f[2]}</b><span>${f[3]}</span></span></a>`).join('')}</div></section>
+  <section class="cm-sec"><h3>ข้อควรทราบ</h3>
+    <div class="wb-notes">
+      <div class="wb-n"><b>ความถูกต้องของข้อความ</b>ข้อความบางส่วนอาจตัดคำหรือเว้นวรรคต่างจากต้นฉบับเล็กน้อยจากการแปลงรูปแบบ หากต้องการอ้างอิงอย่างเป็นทางการ โปรดตรวจสอบกับภาพสแกนต้นฉบับ</div>
+      <div class="wb-n"><b>ข้อมูลส่วนบุคคล</b>ประวัติสมาชิก สสร. 99 คน ตัดที่อยู่และหมายเลขโทรศัพท์ส่วนบุคคลออก คงไว้เฉพาะประวัติการศึกษาและการทำงาน</div>
+      <div class="wb-n"><b>การจัดรูปแบบ</b>หน้าในหมวด “เกี่ยวกับฐานข้อมูล” จัดรูปแบบใหม่และแก้คำสะกดที่ผิดชัดเจนเล็กน้อย ส่วนรายงานการประชุมคงข้อความตามต้นฉบับ</div>
+    </div></section>
+  <section class="cm-sec"><h3>การอ้างอิงฉบับออนไลน์</h3>
+    <div class="wb-cite"><code id="wbc">${esc(cite)}</code><div class="row"><button class="btn pri" id="wbcp">คัดลอกการอ้างอิง</button><span class="small muted">ใช้คู่กับการอ้างอิงรายงานการประชุมแต่ละครั้ง ซึ่งคัดลอกได้จากปุ่มในหน้ารายงาน</span></div></div></section>
+  <p class="wb-pub">เผยแพร่โดย <b>สำนักวิจัยและพัฒนา สถาบันพระปกเกล้า</b> · ต้นฉบับซีดีรอมจัดทำโดยสถาบันพระปกเกล้า ร่วมกับมูลนิธิเอเชีย</p>
+  </div>`;
+}
+function bibHTML(){
+  const B = [['คณะ ส.ส.ร.','รวมสาระรัฐธรรมนูญฉบับประชาชน','กรุงเทพฯ','สำนักพิมพ์มติชน','2541'],
+    ['บวรศักดิ์ อุวรรณโณ','รัฐธรรมนูญน่ารู้','กรุงเทพฯ','วิญญูชน','2542'],
+    ['บุญเลิศ คชายุทธเดช (ช้างใหญ่)','บันทึกส่วนตัว ส.ส.ร. เบื้องหน้า–เบื้องหลัง กว่าจะเป็นรัฐธรรมนูญฉบับประชาชน','กรุงเทพฯ','สำนักพิมพ์อมรินทร์','2543'],
+    ['มนตรี รูปสุวรรณ และคณะ','เจตนารมณ์ของรัฐธรรมนูญ','กรุงเทพฯ','วิญญูชน','2542']];
+  const laws = (DB.pages.appendix || []).map(p => p[1].trim()).filter(t => /รัฐธรรมนูญแห่งราชอาณาจักรไทย|ธรรมนูญการปกครอง/.test(t));
+  const cite = b => `${b[0]}. ${b[1]}. ${b[2]}: ${b[3]}, ${b[4]}.`;
+  return `<div class="cm">
+  <header class="cm-head"><span class="cr-eyebrow">รายการอ้างอิง</span><h2>บรรณานุกรม</h2><p class="sub">เอกสารและกฎหมายที่ใช้อ้างอิงในซีดีรอมต้นฉบับ</p>
+    <div class="cm-stats"><span><b>${B.length}</b>หนังสือ</span><span><b>${laws.length}</b>ธรรมนูญและรัฐธรรมนูญ</span></div></header>
+  <section class="cm-sec"><h3>หนังสือ</h3><ol class="bib-list">${B.map((b,i) => `<li class="bib"><span class="ic" aria-hidden="true">${b[4]}</span><div><span class="au">${esc(b[0])}</span><span class="ti">${esc(b[1])}</span><span class="pb">${esc(b[2])} : ${esc(b[3])}, ${b[4]}</span></div><button class="cp" data-c="${esc(cite(b))}" aria-label="คัดลอกรายการอ้างอิง ${esc(b[1])}">คัดลอกอ้างอิง</button></li>`).join('')}</ol></section>
+  <section class="cm-sec"><h3>ธรรมนูญและรัฐธรรมนูญแห่งราชอาณาจักรไทย</h3>
+    <div class="cn-tl">${laws.map((t, i) => { const y = (t.match(/(\d{4})/)||[])[1] || ''; const isCur = y === '2540'; const tag = isCur ? 'a' : 'div';
+      const sub = /ธรรมนูญการปกครอง/.test(t) ? 'พระราชบัญญัติธรรมนูญการปกครองแผ่นดินสยามชั่วคราว' : /ร\.ส\.ช\./.test(t) ? 'รัฐธรรมนูญแห่งราชอาณาจักรไทย (ฉบับ ร.ส.ช.)' : isCur ? 'ฉบับที่เป็นเนื้อหาของฐานข้อมูลนี้ เปิดอ่านรายมาตรา' : 'รัฐธรรมนูญแห่งราชอาณาจักรไทย';
+      return `<${tag} class="cn${i===0?' first':''}${isCur?' cur':''}"${isCur?' href="#law"':''} title="${esc(t)}"><b>${y}</b><span>${sub}</span></${tag}>`; }).join('')}</div>
+    <p class="cn-note">เรียงตามปีพุทธศักราชที่ประกาศใช้ ตามรายการในซีดีรอมต้นฉบับ</p></section>
+  </div>`;
+}
+function draftsHTML(){
+  const P = DB.pages;
+  const D = [['m323autta','กฎหมายประกอบรัฐธรรมนูญว่าด้วยพรรคการเมือง'],['m323benja','การเลือกตั้งทั่วไปครั้งแรก'],['m323cho','กฎหมายประกอบรัฐธรรมนูญว่าด้วยการเลือกตั้งสมาชิกสภาผู้แทนราษฎร'],['m323toch','กฎหมายประกอบรัฐธรรมนูญว่าด้วยผู้ตรวจการแผ่นดินของรัฐสภา'],
+    ['m335','บทยกเว้นการใช้บังคับบางมาตราเป็นการชั่วคราว'],['m338','การเสนอความเห็นเพื่อแก้ไขเพิ่มเติมรัฐธรรมนูญเมื่อครบสี่ปี'],['m338twi','การออกเสียงประชามติเรื่องวุฒิสภาเมื่อครบหกปี'],['m339','การให้ความยินยอมหรือความเห็นชอบในระหว่างยุบสภา']];
+  const fix = t => t.replace('ไปเอกตั้ง','ไปเลือกตั้ง').replace('จนกว่าจะพันสิบปี','จนกว่าจะพ้นสิบปี').replace('อัฎฐ','อัฏฐ');
+  const LBL = /^(?:มาตรา|ม\.)\s*(\d+)\s*(ทวิ|อัฏฐ|เบญจ|ฉ|ทศ)?\s*/;
+  const label = t => { const m = fix(t).match(LBL); return m ? `มาตรา ${m[1]}${m[2] ? ' ' + m[2] : ''}` : ''; };
+  const final = {};
+  DB.constitution.sections.forEach(s => (s.refs||[]).forEach(r => { if (P[r.m] && D.some(d => d[0] === r.m)) (final[r.m] = final[r.m] || []).includes(s.n) || final[r.m].push(s.n); }));
+  const block = paras => { // lead paragraph, then numbered items when the lead ends with ดังต่อไปนี้
+    const [lead, ...rest] = paras; const items = /ดังต่อไปนี้\s*$/.test(lead);
+    return `<p>${esc(fix(lead).replace(LBL,''))}</p>` + (rest.length ? (items ? `<ol>${rest.map(t => `<li>${esc(fix(t))}</li>`).join('')}</ol>` : rest.map(t => `<p>${esc(fix(t))}</p>`).join('')) : '');
+  };
+  const cards = D.map(([k, topic], i) => {
+    let paras = (P[k]||[]).map(p => p[1].replace(/\s+/g,' ').trim());
+    if (k === 'm323cho' && /สมาชิกสภา$/.test(paras[0])) { paras[0] += paras[1]; paras.splice(1,1); }
+    let lab = label(paras[0]), body;
+    if (k === 'm335'){
+      lab = 'มาตรา 335';
+      const subs = []; let cur = null;
+      paras.slice(1).forEach(t => { if (LBL.test(t)) { cur = [t]; subs.push(cur); } else if (cur) cur.push(t); });
+      body = `<p class="dr-note">${esc(paras[0])}</p>` + subs.map(sb => `<div class="dr-sub"><span class="lb">ร่าง${label(sb[0])}</span>${block(sb)}</div>`).join('');
+    } else body = block(paras);
+    const fin = final[k] || [];
+    const meets = [...new Set(fin.flatMap(n => (LAW[n].refs||[]).map(r => r.m)).filter(id => BYID[id]))];
+    return `<article class="dr-c" id="dr-${k}"><div class="dr-h"><span class="no">ร่าง${lab}</span><span class="tp">${topic}</span><span class="st">ไม่ปรากฏในฉบับประกาศใช้</span></div>
+      <div class="dr-b">${body}</div>
+      <div class="dr-f">${fin.length ? `<span class="lb">เนื้อหาที่เกี่ยวข้องในฉบับประกาศใช้:</span>${fin.map(n => `<a class="fin" href="#law-${n}">มาตรา ${toTh(n)} →</a>`).join('')}` : '<span class="none">ไม่พบมาตราที่สืบเนื่องในดัชนีของต้นฉบับ</span>'}
+      ${meets.length ? `<span class="lb" style="margin-left:8px">การพิจารณา:</span>${meets.map(id => { const m = BYID[id]; return `<a class="chip b-${m.body}" href="#m-${m.id}"><span class="dot" style="background:var(--${m.body})"></span>${bodyShort(m.body)} ${m.thaiDate}</a>`; }).join('')}` : ''}</div></article>`;
+  });
+  return `<div class="cm">
+  <header class="cm-head"><span class="cr-eyebrow">บทเฉพาะกาล</span><h2>ร่างบทเฉพาะกาลที่ไม่ปรากฏในฉบับประกาศใช้</h2><p class="sub">${D.length} ร่างมาตราที่ปรากฏในดัชนีการพิจารณาของซีดีรอมต้นฉบับ</p></header>
+  <p class="dr-intro">ร่างมาตราเหล่านี้อยู่ในร่างรัฐธรรมนูญระหว่างการพิจารณาของคณะกรรมาธิการพิจารณาร่างรัฐธรรมนูญ แต่ถ้อยคำและเลขมาตราไม่ปรากฏในฉบับที่ประกาศใช้ บางร่างถูกปรับถ้อยคำและย้ายไปเป็นมาตราอื่น ซึ่งแสดงไว้ท้ายแต่ละร่าง</p>
+  <nav class="dr-toc" aria-label="รายการร่างมาตรา">${D.map(([k, topic]) => { const t = (P[k]||[[,'']])[k === 'm335' ? 0 : 0][1]; return `<button data-go="dr-${k}"><b>${k === 'm335' ? 'มาตรา 335' : label(t)}</b><span>${topic}</span></button>`; }).join('')}</nav>
+  ${cards.join('')}
+  </div>`;
+}
+function steamHTML(){
+  const H = (DB.pages.steam || []).map(p => p[1].replace(/\s+/g,' ').trim());
+  const TT = /^(ผู้ช่วยศาสตราจารย์|รองศาสตราจารย์|ศาสตราจารย์|พลตำรวจเอก|พลเอก|พันเอก|พันตรี|ร้อยตรี|นาวาอากาศตรี|นางสาว|นาย|นาง|ดร\.)\s*/;
+  const strip = n => { n = n.replace(/นามสกุล\s*/,'').replace(/ดร\.\s*/g,'').trim(); let p; do { p = n; n = n.replace(TT,''); } while (n !== p); return n; };
+  const split = n => { const t = strip(n).split(' '); return [t[0], t.slice(1).join('')]; };
+  const MM = DB.members.map(m => ({m, k: strip(m.name).replace(/\s/g,''), fl: split(m.name)}));
+  const find = n => { const k = strip(n).replace(/\s/g,''); let c = MM.filter(x => x.k === k); if (c.length) return c[0].m;
+    const [f, l] = split(n); c = MM.filter(x => x.fl[0] === f && x.fl[1].slice(0,3) === l.slice(0,3)); if (c.length === 1) return c[0].m;
+    c = MM.filter(x => x.fl[0] === f); return c.length === 1 ? c[0].m : null; };
+  const groups = []; let g = null, sub = null;
+  for (const t of H.slice(1)){
+    let m;
+    if (/^[12]\. สมาชิกสภาร่าง/.test(t)){ g = {title: t.replace(/^[12]\.\s*/,'').replace('ประสบการ์','ประสบการณ์').replace(/\s*(ประกอบด้วย|คือ)$/,''), subs: []}; groups.push(g); sub = {title:'', items:[]}; g.subs.push(sub); continue; }
+    if ((m = t.match(/^\(([กขค])\)\s*(.+)$/))){ if (sub && !sub.items.length) g.subs.pop(); sub = {k: m[1], title: m[2], items: []}; g.subs.push(sub); continue; }
+    if ((m = t.match(/^(\d+)\.\s*(.+)$/)) && sub) sub.items.push({no: +m[1], name: m[2].replace(/^(นาง|พันเอก|พลตำรวจเอก) /,'$1')});
+  }
+  const card = it => { const m = find(it.name), tag = m ? 'a' : 'div';
+    const pv = m && /จังหวัด|กรุงเทพ/.test(m.role) ? m.role.replace(/^ส\.ส\.ร\.\s*/,'').replace(/จังหวัด\s+/,'จังหวัด') : '';
+    const key = (it.name + ' ' + pv).replace(/\s/g,'');
+    return `<${tag} class="st-c" data-k="${esc(key)}"${m?` href="#member-${m.id}"`:''}><span class="no">${it.no}</span>${m && m.img ? `<img src="${m.img}" alt="" loading="lazy">` : '<div class="ph" aria-hidden="true"></div>'}<span><b>${esc(it.name)}</b>${pv ? `<small class="pv">${esc(pv)}</small>` : ''}</span></${tag}>`; };
+  const total = groups.reduce((a,g) => a + g.subs.reduce((b,s) => b + s.items.length, 0), 0);
+  const CC = {'ก':'var(--kpi-teal)','ข':'var(--kpi-teal-deep)','ค':'var(--p)'};
+  return `<div class="cm">
+  <header class="cm-head"><span class="cr-eyebrow">รายนามสมาชิก</span><h2>สมาชิกสภาร่างรัฐธรรมนูญ</h2><p class="sub">รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2540</p>
+    <div class="cm-switch"><a class="btn" href="#about-yteam">กมธ.ยกร่าง</a><a class="btn" href="#about-pteam">กมธ.พิจารณาร่าง</a><a class="btn pri" href="#about-steam">สมาชิก สสร.</a></div></header>
+  <div class="pr-comp" role="img" aria-label="องค์ประกอบสภาร่างรัฐธรรมนูญ ${total} คน" style="margin-top:22px">
+    <div class="total"><b>${total}</b><span>คน</span></div>
+    <div class="bar"><span style="flex:76;background:var(--kpi-green)">76</span><span style="flex:8;background:var(--kpi-teal)">8</span><span style="flex:8;background:var(--kpi-teal-deep)">8</span><span style="flex:7;background:var(--p)">7</span></div>
+    <div class="leg"><div style="--c:var(--kpi-green)"><b>76 คน</b>ประเภทจังหวัด</div><div style="--c:var(--kpi-teal)"><b>8 คน</b>ผู้เชี่ยวชาญสาขากฎหมายมหาชน</div><div style="--c:var(--kpi-teal-deep)"><b>8 คน</b>ผู้เชี่ยวชาญสาขารัฐศาสตร์หรือรัฐประศาสนศาสตร์</div><div style="--c:var(--p)"><b>7 คน</b>ผู้มีประสบการณ์ด้านการเมือง การบริหารราชการแผ่นดิน หรือการร่างรัฐธรรมนูญ</div></div>
+  </div>
+  <div class="st-tools"><input class="input" id="stq" type="search" placeholder="ค้นหาชื่อ หรือจังหวัด" aria-label="ค้นหาชื่อสมาชิกหรือจังหวัด"><span class="cnt" id="stc" role="status" aria-live="polite">${total} คน</span></div>
+  ${groups.map((g, gi) => `<section class="cm-sec st-g"><h3>${esc(g.title)}</h3>${g.subs.map(s => `<div class="st-s">${s.title ? `<div class="st-sub"><span class="k" style="background:${CC[s.k]};color:#fff">${s.k}</span>${esc(s.title)}<span class="n">${s.items.length} คน</span></div>` : ''}<div class="st-grid">${s.items.map(card).join('')}</div></div>`).join('')}</section>`).join('')}
+  <div class="st-empty" id="ste">ไม่พบรายชื่อที่ตรงกับคำค้น ลองพิมพ์เพียงชื่อต้น นามสกุล หรือชื่อจังหวัด</div>
+  <p class="cm-hint">คลิกที่ชื่อเพื่อดูประวัติ · ลำดับและรายชื่อตามซีดีรอมต้นฉบับ</p>
+  </div>`;
+}
+function bindSteam(app){
+  const q = $('#stq'); if (!q) return;
+  q.oninput = () => { const v = q.value.replace(/\s/g,''); let n = 0;
+    app.querySelectorAll('.st-c').forEach(c => { const ok = !v || c.dataset.k.includes(v); c.hidden = !ok; if (ok) n++; });
+    app.querySelectorAll('.st-s').forEach(s => s.hidden = !s.querySelector('.st-c:not([hidden])'));
+    app.querySelectorAll('.st-g').forEach(s => s.hidden = !s.querySelector('.st-c:not([hidden])'));
+    $('#stc').textContent = `${n} คน`; $('#ste').style.display = n ? 'none' : 'block'; };
+}
+function processHTML(){
+  const H = (DB.pages.process || []).map(p => p[1]);
+  const fix = t => t.replace('มีสิทธิเข้าชี้แจงประกอบร่างรัฐธรรมนูญมีสิทธิเข้าชี้แจงประกอบร่างรัฐธรรมนูญ','มีสิทธิเข้าชี้แจงประกอบร่างรัฐธรรมนูญ')
+    .replace('แก้ไขเพิ่มเติมโดยรัฐธรรมนูญแห่งราชอาณาจักรไทย แก้ไขเพิ่มเติมโดยรัฐธรรมนูญแห่งราชอาณาจักรไทย','แก้ไขเพิ่มเติมโดยรัฐธรรมนูญแห่งราชอาณาจักรไทย')
+    .replace('นับจากการพิจารณาในวาระที่สามไว้ 15 วัน นับจาก','นับจาก').replace('รัฐธรรมนุญ','รัฐธรรมนูญ').replace(/……+$/,'');
+  const P = i => esc(fix(H[i]));
+  const memberBy = sn => { const c = DB.members.filter(m => m.name.replace(/\s/g,'').endsWith(sn)); return c[0] || null; };
+  const off = (i, sn, role) => { const m = memberBy(sn); const name = H[i].split(' เป็น')[0]; const tag = m ? 'a' : 'div';
+    return `<${tag} class="cm-o"${m?` href="#member-${m.id}"`:''}>${m && m.img ? `<img src="${m.img}" alt="">` : '<div class="ph"></div>'}<b>${esc(name)}</b><span class="role">${role}</span></${tag}>`; };
+  const ms = [[12,'14 ต.ค. 2535','สภาผู้แทนราษฎร'],[13,'31 มี.ค. 2537','ที่ประชุมร่วมกันของรัฐสภา'],[14,'14 ก.ย. 2539','ที่ประชุมร่วมกันของรัฐสภา']];
+  const quote = fix(H[15]).match(/“[^”]+”/);
+  return `<div class="pr">
+  <section class="pr-royal" aria-label="พระราชดำรัส">
+    <div class="orn"><i></i></div><h2>${esc(H[0])}</h2>
+    <p class="meta">${esc(H[1])}<br><b>${esc(H[2])}</b> · ${esc(H[3])}</p>
+    <div class="txt">${[6,7,8,9].map(i => `<p>${P(i)}</p>`).join('')}</div>
+  </section>
+  <p class="pr-src">${esc(H[4])} · ${esc(H[5])}</p>
+
+  <section class="pr-part"><span class="kick">ส่วนที่ 1</span><h2>${esc(H[10])}</h2><div class="rule"></div>
+  <div class="pr-body"><p>${P(11)}</p>
+    <h3>จุดเริ่มต้นสู่การแก้ไขเพิ่มเติม (ฉบับที่ 6)</h3>
+    <div class="pr-ms">${ms.map(([i,d,w]) => `<div class="pr-m"><span class="d">${d}</span><span class="w">${w}</span>${P(i).replace(/^(สภาผู้แทนราษฎร|ที่ประชุมร่วมกันของรัฐสภา)\s*/,'')}</div>`).join('')}</div>
+    ${quote ? `<p class="pr-quote"><b>เหตุผลในการแก้ไขเพิ่มเติม</b>${esc(quote[0])}</p>` : `<p>${P(15)}</p>`}
+    <p>${P(16)}</p>
+    <h3>${P(17)}</h3>
+    <div class="pr-comp" role="img" aria-label="องค์ประกอบสภาร่างรัฐธรรมนูญ 99 คน">
+      <div class="total"><b>99</b><span>คน · ${P(18).replace(/^สภาร่างรัฐธรรมนูญมีสมาชิก จำนวน 99 คน\s*/,'')}</span></div>
+      <div class="bar"><span style="flex:76;background:var(--kpi-green)">76</span><span style="flex:8;background:var(--kpi-teal)">8</span><span style="flex:8;background:var(--kpi-teal-deep)">8</span><span style="flex:7;background:var(--p)">7</span></div>
+      <div class="leg"><div style="--c:var(--kpi-green)"><b>76 คน</b>ผู้แทนจังหวัด จังหวัดละ 1 คน</div><div style="--c:var(--kpi-teal)"><b>8 คน</b>ผู้เชี่ยวชาญสาขากฎหมายมหาชน</div><div style="--c:var(--kpi-teal-deep)"><b>8 คน</b>ผู้เชี่ยวชาญสาขารัฐศาสตร์หรือรัฐประศาสนศาสตร์</div><div style="--c:var(--p)"><b>7 คน</b>ผู้มีประสบการณ์ด้านการเมือง การบริหารราชการแผ่นดิน หรือการร่างรัฐธรรมนูญ</div></div>
+    </div>
+    <h3>อำนาจหน้าที่</h3>
+    <div class="pr-duty"><div class="n"><b>240</b><span>วัน</span></div><p>${P(24).replace(/^อำนาจหน้าที่\s*/,'')}</p></div>
+    <h3>${P(25)}</h3>
+    <ol class="pr-steps">
+      <li><span class="t">เสนอร่างต่อรัฐสภา</span><div class="x">${P(26)}</div></li>
+      <li><span class="t">รัฐสภาพิจารณาในที่ประชุมร่วมกัน</span><div class="x">${P(27)}</div></li>
+      <li><span class="t">ลงมติ</span><div class="x">${P(28)}</div><div class="pr-fork"><div class="ok"><b>เห็นชอบเกินกึ่งหนึ่ง</b>${P(29).replace(/^3\.1\s*/,'')}</div><div class="no"><b>ไม่ถึงกึ่งหนึ่ง / ไม่เห็นชอบ</b>${P(30).replace(/^3\.2\s*/,'')}</div></div></li>
+      <li><span class="t">ทูลเกล้าฯ ถวายและประกาศใช้</span><div class="x">${P(31)}</div></li>
+    </ol>
+  </div></section>
+
+  <section class="pr-part"><span class="kick">ส่วนที่ 2</span><h2>${esc(H[32])}</h2><div class="rule"></div>
+  <div class="pr-body"><h3>${P(33)}</h3><p>${P(34)}</p>
+    <div class="pr-ms" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="pr-m"><span class="d">ประเภทที่ 1 · 76 คน</span>${P(35)}</div><div class="pr-m"><span class="d">ประเภทที่ 2 · 23 คน</span>${P(36)}<br>${[37,38,39].map(i => P(i)).join('<br>')}</div></div>
+    <p>${P(40)}</p></div></section>
+
+  <section class="pr-part"><span class="kick">ส่วนที่ 3</span><h2>${esc(H[41])}</h2><div class="rule"></div>
+  <div class="pr-body"><p>${P(42)}</p>
+    <h3>ประธานและรองประธานสภาร่างรัฐธรรมนูญ</h3>
+    <div class="pr-off">${off(44,'พิมพ์ใจชน','ประธาน')}${off(45,'ทองธรรมชาติ','รองประธานคนที่หนึ่ง')}${off(46,'อุดมศักดิ์','รองประธานคนที่สอง')}</div>
+    <h3>${P(47)}</h3><p>${P(48)}</p>
+    <h3>${P(49)}</h3><p>${P(50)}</p>
+    <div class="pr-phase">
+      <div class="pr-ph"><div class="when"><b>ม.ค. – เม.ย.</b><span>2540</span></div><div class="what"><p>${P(52)}</p></div></div>
+      <div class="pr-ph"><div class="when"><b>ก.พ. – เม.ย.</b><span>2540</span></div><div class="what"><p>${P(54)}</p></div></div>
+      <div class="pr-ph"><div class="when"><b>พ.ค. – มิ.ย.</b><span>2540</span></div><div class="what"><p>${P(56)}</p><ul>${[57,58,59].map(i => `<li>${P(i)}</li>`).join('')}</ul></div></div>
+      <div class="pr-ph"><div class="when"><b>ก.ค. – ส.ค.</b><span>2540</span></div><div class="what">${[61,62].map(i => `<p class="sub">${P(i).replace(/^(เดือน\S+ 2540)/,'<b>$1</b>')}</p>`).join('')}</div></div>
+    </div>
+    <p>${P(63)}</p><p>${P(64)}</p>
+  </div></section>
+  </div>`;
+}
+function historyHTML(){
+  const H = (DB.pages.history || []).map(p => [p[0], p[1]]);
+  const star = H.findIndex(p => /^\*{5,}/.test(p[1]));
+  const body = H.slice(2, star), fnLines = H.slice(star + 1);
+  // join paragraphs split mid-sentence in the source
+  for (let i = body.length - 2; i >= 0; i--){
+    const a = body[i][1], b = body[i+1][1];
+    if ((/ทางการ$/.test(a) && /^เมือง/.test(b)) || (/\[7\]$/.test(a) && /^เพื่อทำหน้าที่/.test(b))) { body[i][1] = a + (/ทางการ$/.test(a) ? '' : ' ') + b; body.splice(i+1, 1); }
+  }
+  // footnotes
+  const FN = {}; let cur = null;
+  for (const [, t] of fnLines){ const m = t.match(/^\[(\d+)\]\s*(.*)$/); if (m){ cur = +m[1]; FN[cur] = [m[2]]; } else if (cur) FN[cur].push(t); }
+  const refs = t => t.replace(/\s?\[(\d+)\]/g, (x, n) => `<sup class="fnr"><button data-fn="${n}" aria-label="เชิงอรรถที่ ${n}" title="${esc((FN[n]||[''])[0]).slice(0,180)}">${n}</button></sup>`);
+  const tx = t => refs(esc(t.replace(/“\s+/g,'“').replace(/\s+”/g,'”')));
+  const MON = 'มกราคม|กุมภาพันธ์|มีนาคม|เมษายน|พฤษภาคม|มิถุนายน|กรกฎาคม|สิงหาคม|กันยายน|ตุลาคม';
+  const WHEN = new RegExp(`^((?:[๐-๙]+\\s*[-–]\\s*)?[๐-๙]*\\s*(?:${MON})(?:\\s*[-–]\\s*(?:${MON}))?\\s*๒๕๔๐)\\s+(.*)$`);
+  const G = (title, units, labels, rows, src) => `<div class="gantt" role="img" aria-label="${title}"><div class="gt">${title}</div><div class="gh" style="grid-template-columns:repeat(${labels.length},1fr)">${labels.map(l=>`<span>${l}</span>`).join('')}</div>${rows.map(r => `<div class="gr"><div class="gl">${r[0]}</div><div class="gb" style="--u:${100/labels.length}%">${r.slice(1).map(([a,b,c]) => `<i class="${c||''}" style="left:${a/units*100}%;width:${Math.max(0,(b-a)/units*100)}%"></i>`).join('')}</div></div>`).join('')}<div class="gs">${src}</div></div>`;
+  const ganttCDA = G('ขั้นตอนและเวลาการทำงานของสภาร่างรัฐธรรมนูญ พ.ศ. 2540', 8, ['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.'], [
+    ['รับฟังความคิดเห็นเบื้องต้น', [0.2,3]], ['ยกร่างกรอบ / ยกร่าง รธน.', [1,4.05,'alt']], ['วาระที่หนึ่ง', [4.2,4.4,'pt']],
+    ['ประชาพิจารณ์', [4.45,5.35]], ['แปรญัตติ', [4.25,5.25,'alt']], ['กมธ.พิจารณาร่าง', [4.4,6.05]], ['วาระที่สอง', [6.2,7]], ['วาระที่สาม (15 ส.ค.)', [7.45,7.55,'pt']]],
+    'ปรับจากตารางในเชิงอรรถที่ 33 ของต้นฉบับ');
+  const ganttDraft = G('ขั้นตอนการยกร่างของคณะกรรมาธิการยกร่างรัฐธรรมนูญ เมษายน 2540', 30, ['1–5','6–10','11–15','16–20','21–25','26–30'], [
+    ['อนุกรรมาธิการยกร่าง 3 คณะ', [0,10]], ['ประมวลร่าง', [12,16,'alt']], ['คณะทำงาน', [15,20]], ['กมธ.ยกร่างรับร่างไปศึกษา', [20,21,'pt']], ['ประชุมเชิงปฏิบัติการ กมธ.ยกร่าง', [21,27]]],
+    'ปรับจากตารางในเชิงอรรถที่ 41 ของต้นฉบับ');
+  let out = '', toc = [], open = false, buf = null;
+  const flush = () => { if (buf){ out += buf.type === 'cards' ? `<div class="hs-cards">${buf.html}</div>` : `<div class="hs-when">${buf.html}</div>`; buf = null; } };
+  for (const [k, t] of body){
+    let m;
+    if ((m = t.match(/^([๑-๙][๐-๙]*)\.\s*(.+)$/)) && t.length < 70){
+      flush(); if (open) out += '</section>';
+      const n = toc.length + 1; toc.push([n, m[2]]);
+      out += `<section class="hs-sec" id="hs-${n}"><h3><span class="n">${n}</span>${esc(m[2])}</h3>`; open = true; continue;
+    }
+    if ((m = t.match(/^([๑-๙])\.\s*(คณะกรรมาธิการ[^\[]*?)\s*(\[\d+\])\s*(.*)$/))){
+      if (!buf || buf.type !== 'cards'){ flush(); buf = {type:'cards', html:''}; }
+      buf.html += `<div class="hs-card"><span class="no">${'๑๒๓๔๕๖๗๘๙'.indexOf(m[1]) + 1}</span><b>${esc(m[2].replace(/\s*…\s*\.?$/,'…'))}${refs(' '+m[3])}</b>${tx(m[4])}</div>`; continue;
+    }
+    if ((m = t.match(WHEN))){
+      if (!buf || buf.type !== 'when'){ flush(); buf = {type:'when', html:''}; }
+      buf.html += `<div><span class="d">${esc(m[1])}</span><span class="x">${tx(m[2])}</span></div>`;
+      if (/^๑๕ สิงหาคม/.test(t)){ flush(); out += ganttCDA; }
+      if (/^๒๒ – ๒๗ เมษายน/.test(t)){ flush(); out += ganttDraft; }
+      continue;
+    }
+    flush();
+    if (/^ตอนที่ /.test(t) && t.length < 80){ out += `<h4>${esc(t)}</h4>`; continue; }
+    if ((m = t.match(/^(กรอบที่ [๑-๙]\s+[^\[]+?)\s*(\[\d+\])\s*(.*)$/))){ out += `<div class="hs-frame"><span class="t">${esc(m[1])}${refs(' '+m[2])}</span><p>${tx(m[3])}</p></div>`; continue; }
+    if ((m = t.match(/^(\([๐-๙]+\))\s*(.*)$/))){ out += `<p class="it"><span class="k">${m[1]}</span>${tx(m[2])}</p>`; continue; }
+    if ((m = t.match(/^(\([ก-ฮ]\))\s*(.*)$/))){ out += `<p class="it2"><span class="k">${m[1]}</span>${tx(m[2])}</p>`; continue; }
+    if ((m = t.match(/^(ช่วงที่(?:หนึ่ง|สอง|สาม|สี่|ห้า)|ครั้งที่ [๑-๙])\s+(.*)$/))){ out += `<p class="it lead"><b>${m[1]}</b> ${tx(m[2])}</p>`.replace('class="it lead"><b>','class="it lead" style="padding-left:0"><b>'); continue; }
+    out += `<p>${tx(t)}</p>`;
+  }
+  flush(); if (open) out += '</section>';
+  // footnote list (table-art lines in 33 / 41 replaced by the charts above)
+  const fnItem = (n, lines) => {
+    if (n === 33 || n === 41) lines = [lines[0], 'แสดงเป็นแผนภาพในเนื้อหาส่วนที่ ' + (n === 33 ? '2' : '5')];
+    lines = lines.filter(l => !/^[.…\s]+$/.test(l));
+    const [first, ...rest] = lines;
+    return `<li id="fn-${n}"><span>${n}</span><div>${esc(first)}${rest.length ? rest.map(l => `<div class="hs-quote">${esc(l)}</div>`).join('') : ''}<button class="back" data-back="${n}">กลับไปที่เนื้อหา ↑</button></div></li>`;
+  };
+  const fnNums = Object.keys(FN).map(Number).sort((a,b)=>a-b);
+  const H0 = H[0][1].replace(/\s+/g,' '), src = H[1][1].replace(/^ที่มา\s*/,'');
+  return `<div class="hs">
+  <header class="hs-head"><span class="cr-eyebrow">ความเป็นมาของรัฐธรรมนูญ 2540</span><h2>${esc(H0)}</h2><p class="sub">ที่มา: ${esc(src)}</p></header>
+  <div class="fw-facts">
+    <div class="fw-f"><b>233</b><span>วันที่ใช้จัดทำร่าง<br>(กำหนดไว้ 240 วัน)</span></div>
+    <div class="fw-f"><b>99</b><span>สมาชิกสภาร่าง<br>รัฐธรรมนูญ</span></div>
+    <div class="fw-f"><b>76</b><span>คณะกรรมาธิการวิสามัญ<br>รับฟังความคิดเห็นรายจังหวัด</span></div>
+    <div class="fw-f"><b>470</b><span>หน้า คำแปรญัตติ<br>จากสมาชิก 57 คน</span></div>
+  </div>
+  <nav class="hs-toc" aria-label="สารบัญ"><b>สารบัญ</b><ol>${toc.map(([n,t]) => `<li><button data-go="hs-${n}"><span>${n}</span>${esc(t)}</button></li>`).join('')}<li><button data-go="hs-fn"><span>•</span>เชิงอรรถ (${fnNums.length} รายการ)</button></li></ol></nav>
+  <div class="hs-body">${out}</div>
+  <details class="hs-fn" id="hs-fn"><summary>เชิงอรรถ (${fnNums.length} รายการ)</summary><ol>${fnNums.map(n => fnItem(n, FN[n])).join('')}</ol></details>
+  </div>`;
+}
+function bindHistory(app){
+  let lastRef = null;
+  const go = (el, far) => el && el.scrollIntoView({behavior: far || matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+  app.querySelectorAll('.hs-toc button').forEach(b => b.onclick = () => go(document.getElementById(b.dataset.go)));
+  app.querySelectorAll('sup.fnr button').forEach(b => b.onclick = () => {
+    lastRef = b; const d = $('#hs-fn'); d.open = true; const li = document.getElementById('fn-' + b.dataset.fn); if (!li) return;
+    go(li, true); li.classList.remove('flash'); void li.offsetWidth; li.classList.add('flash'); li.querySelector('.back').focus({preventScroll:true});
+  });
+  app.querySelectorAll('.hs-fn .back').forEach(b => b.onclick = () => { const t = lastRef && lastRef.dataset.fn === b.dataset.back ? lastRef : app.querySelector(`sup.fnr button[data-fn="${b.dataset.back}"]`); if (t){ go(t.closest('p,div'), true); t.focus({preventScroll:true}); } });
+}
+function forewordHTML(){
+  const P = DB.pages.about || [];
+  const i = P.findIndex(p => p[1] === 'Foreword');
+  const fix = t => t.replace('วิพากวิจารณ์','วิพากษ์วิจารณ์').replace('บังคับใช ','บังคับใช้ ').replace('คณะกรรมธิการ','คณะกรรมาธิการ').replace('มูลนิธิอาเซีย','มูลนิธิเอเชีย').replace('ซีดี-รอม','ซีดีรอม');
+  const th = P.slice(1, i).filter(p => p[0] !== 'c').map(p => fix(p[1]));
+  const en = P.slice(i + 1).filter(p => p[0] !== 'c').map(p => p[1]);
+  const body = (arr, quoteAt, q) => arr.map((t, k) => `<p>${esc(t)}</p>` + (k === quoteAt ? `<p class="fw-quote">${q}</p>` : '')).join('');
+  return `<div class="fw">
+  <header class="fw-head"><span class="cr-eyebrow">เกี่ยวกับฐานข้อมูล</span><h2>คำนำ</h2><p class="sub">Foreword · สถาบันพระปกเกล้า</p></header>
+  <div class="fw-facts">
+    <div class="fw-f"><b>99</b><span>สมาชิกสภาร่าง<br>รัฐธรรมนูญ</span></div>
+    <div class="fw-f"><b>76</b><span>ผู้แทน<br>จากจังหวัด</span></div>
+    <div class="fw-f"><b>23</b><span>ผู้เชี่ยวชาญและ<br>ผู้มีประสบการณ์</span></div>
+    <div class="fw-f"><b>578</b><span>เสียงเห็นชอบในรัฐสภา<br>(ไม่เห็นชอบ 16 งดออกเสียง 17)</span></div>
+  </div>
+  <div class="fw-tl" aria-label="ลำดับเหตุการณ์">
+    <div class="fw-t"><b>พ.ศ. 2537</b><span>เริ่มต้นการปฏิรูปการเมือง</span></div>
+    <div class="fw-t"><b>เม.ย. 2538</b><span>รายงาน คพป. เสนอแก้มาตรา 211</span></div>
+    <div class="fw-t"><b>27 ก.ย. 2539</b><span>รัฐสภาผ่านการแก้ไขมาตรา 211</span></div>
+    <div class="fw-t"><b>26 ธ.ค. 2539</b><span>รัฐสภาเลือกสมาชิก สสร.</span></div>
+    <div class="fw-t"><b>27 ก.ย. 2540</b><span>รัฐสภาเห็นชอบร่างรัฐธรรมนูญ</span></div>
+    <div class="fw-t key"><b>11 ต.ค. 2540</b><span>ประกาศใช้ในราชกิจจานุเบกษา</span></div>
+  </div>
+  <div class="fw-tabs" role="tablist"><button role="tab" aria-selected="true" data-l="th">ภาษาไทย</button><button role="tab" aria-selected="false" data-l="en">English</button></div>
+  <div class="fw-body" lang="th" id="fw-th">${body(th, 1, 'รัฐธรรมนูญฉบับนี้เป็นผลลัพธ์ที่สำคัญของสิ่งที่เรียกว่า “การปฏิรูปการเมือง”')}<p class="fw-sign">สถาบันพระปกเกล้า</p></div>
+  <div class="fw-body" lang="en" id="fw-en" hidden>${body(en, 1, 'The present constitution is perhaps the most important outcome of what is called ‘political reform’.')}<p class="fw-sign">King Prajadhipok’s Institute</p></div>
+  </div>`;
+}
+function committeeHTML(key){
+  const ps = (DB.pages[key]||[]).map(p => p[1]).slice(1);
+  const rows = []; let note = '';
+  for (let i = 0; i < ps.length; i++){
+    if (/^\d+\.$/.test(ps[i])){
+      const r = {no: parseInt(ps[i]), first: ps[i+1], last: ps[i+2], role: ''}; i += 2;
+      if (ps[i+1] && !/^\d+\.$/.test(ps[i+1]) && !ps[i+1].startsWith('(')) { r.role = ps[++i].replace(/\s+/g,' ').replace('เลขานุการ คณะ','เลขานุการคณะ'); }
+      if (ps[i+1] && ps[i+1].startsWith('(')) { r.note = ps[++i].replace(/\s+/g,' ').replace(/\)?$/, ')'); }
+      rows.push(r);
+    }
+  }
+  const TT = /^(ศาสตราจารย์|รองศาสตราจารย์|ผู้ช่วยศาสตราจารย์|พลตำรวจเอก|พลเอก|พันเอก\(พิเศษ\)|พันเอก|นาวาอากาศตรี|นาย|นางสาว|นาง)\s*/;
+  const nm = r => { const f = r.first.replace(/\s+/g,' ').trim(); const m = f.match(TT); return {ttl: m ? m[1] : '', name: (m ? f.slice(m[0].length) : f) + ' ' + r.last}; };
+  const find = r => { const full = (r.first + r.last).replace(/\s/g,''), sn = r.last.replace(/\s/g,''); const c = DB.members.filter(m => m.name.replace(/\s/g,'').endsWith(sn)); return c.length === 1 ? c[0] : c.find(m => m.name.replace(/\s/g,'').endsWith(full)) || null; };
+  const pic = m => m && m.img ? `<img src="${m.img}" alt="" loading="lazy">` : '<div class="ph" aria-hidden="true"></div>';
+  const officer = (r, chair) => { const m = find(r), n = nm(r), tag = m ? 'a' : 'div';
+    return `<${tag} class="cm-o${chair?' chair':''}"${m?` href="#member-${m.id}"`:''}><span class="no">${r.no}</span>${pic(m)}${n.ttl?`<span class="ttl">${n.ttl}</span>`:''}<b>${esc(n.name)}</b><span class="role">${esc(r.role.replace('คณะกรรมาธิการ','').replace('กรรมาธิการที่ปรึกษา','ที่ปรึกษา') || r.role)}</span></${tag}>`; };
+  const member = r => { const m = find(r), n = nm(r), tag = m ? 'a' : 'div';
+    return `<${tag} class="cm-m${m?'':' na'}"${m?` href="#member-${m.id}"`:''}><span class="no">${r.no}</span>${pic(m)}<span><b>${esc(n.name)}</b><small>${n.ttl || 'กรรมาธิการ'}${r.note?' *':''}</small></span></${tag}>`; };
+  const off = rows.filter(r => r.role), mem = rows.filter(r => !r.role);
+  const [chair, ...rest] = off;
+  const isY = key === 'yteam';
+  const full = isY ? 'คณะกรรมาธิการยกร่างรัฐธรรมนูญ' : 'คณะกรรมาธิการพิจารณาร่างรัฐธรรมนูญ';
+  const notes = rows.filter(r => r.note);
+  return `<div class="cm">
+  <header class="cm-head"><span class="cr-eyebrow">รายนามคณะกรรมาธิการ</span><h2>${full}</h2><p class="sub">รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2540</p>
+    <div class="cm-stats"><span><b>${rows.length}</b>คน</span><span><b>${off.length}</b>ตำแหน่งในคณะกรรมาธิการ</span>${mem.length?`<span><b>${mem.length}</b>กรรมาธิการ</span>`:''}</div>
+    <div class="cm-switch"><a class="btn${isY?' pri':''}" href="#about-yteam">กมธ.ยกร่าง</a><a class="btn${!isY?' pri':''}" href="#about-pteam">กมธ.พิจารณาร่าง</a><a class="btn" href="#about-steam">สมาชิก สสร.</a></div></header>
+  <section class="cm-sec"><h3>ตำแหน่งในคณะกรรมาธิการ</h3><div class="cm-chair">${officer(chair, true)}</div><div class="cm-off">${rest.map(r => officer(r)).join('')}</div></section>
+  ${mem.length ? `<section class="cm-sec"><h3>กรรมาธิการ</h3><div class="cm-mem">${mem.map(member).join('')}</div></section>` : ''}
+  ${notes.map(r => `<p class="cm-note">* ลำดับที่ ${r.no} ${esc(r.first+' '+r.last)} ${esc(r.note)}</p>`).join('')}
+  <p class="cm-hint">คลิกที่ชื่อเพื่อดูประวัติสมาชิก สสร. · เรียงลำดับตามซีดีรอมต้นฉบับ</p>
+  </div>`;
+}
+function teamHTML(){
+  const P = (th, en, role, cls='') => `<div class="cr-p ${cls}"><b>${th}</b>${en?`<span>${en}</span>`:''}${role?`<em class="role">${role}</em>`:''}</div>`;
+  const sec = (t, body) => `<section class="cr-sec"><h3>${t}</h3>${body}</section>`;
+  const g = (n, items) => `<div class="cr-grid cr-g${n}">${items.join('')}</div>`;
+  const org = (th, en, a, b) => `<div class="cr-org"><div class="oh"><b>${th}</b><span>${en}</span></div><div class="ob"><div>${a}</div><div>${b}</div></div></div>`;
+  return `<div class="cr">
+  <header class="cr-head"><span class="cr-eyebrow">คณะผู้จัดทำซีดีรอมต้นฉบับ</span>
+    <h2>ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ (สสร.)</h2>
+    <p class="sub">รัฐธรรมนูญแห่งราชอาณาจักรไทย พ.ศ. 2540</p>
+    <p class="en">Database for Thailand's Constitution Drafting Assembly Records<br>Constitution of the Kingdom of Thailand B.E. 2540 (1997)</p></header>
+  ${sec('อำนวยการผลิตโดย', g(2, [
+    org('มูลนิธิเอเชีย','The Asia Foundation','อาคารคิวเฮาส์ คอนแวนต์ 6D<br>38 ถนนคอนแวนต์ กรุงเทพฯ 10500<br>โทรศัพท์ (66 2) 233 1644-7, 235 5660-1<br>โทรสาร (66 2) 237 7011','Q House Convent Bldg., 6D<br>38 Convent Road, Bangkok 10500<br>Tel. (66 2) 233 1644-7, 235 5660-1<br>Fax. (66 2) 237 7011'),
+    org('สถาบันพระปกเกล้า','King Prajadhipok’s Institute','47/101 หมู่ 4 อาคารศูนย์สัมมนา ชั้น 5<br>สถาบันพัฒนาข้าราชการพลเรือน (ก.พ.)<br>ถนนติวานนท์ ตำบลตลาดขวัญ<br>อำเภอเมือง นนทบุรี 11000','Seminar Center, 47/101 Moo 4,<br>Tiwanond Road, Talad Kwan<br>Muang District, Nonthaburi 11000<br>www.kpi.ac.th')]))}
+  ${sec('ที่ปรึกษาโครงการ', g(3, [
+    P('ศาสตราจารย์ ดร.บวรศักดิ์ อุวรรณโณ','Prof. Dr. Borwornsak Uwanno'),
+    P('ดร.ไมเคิล เอช. เนลสัน','Dr. Michael H. Nelson'),
+    P('นางสาวสายสุนี ศรีสุวรรณรัตน์','Ms. Saisunee Srisuwannarattana')]))}
+  ${sec('คณะกรรมการกำกับโครงการ', g(1, [P('รองศาสตราจารย์ ดร.ทศพร ศิริสัมพันธ์','Assoc. Prof. Thosaporn Sirisumphand, Ph.D.','ประธานกรรมการ','lead')]).replace('cr-g1','cr-g1" style="grid-template-columns:minmax(0,340px);margin-bottom:12px') + g(2, [
+    P('นายเดโช สวนานนท์','Mr. Dajo Savanananda','กรรมการที่ปรึกษา'),
+    P('ศาสตราจารย์ ดร.บวรศักดิ์ อุวรรณโณ','Prof. Dr. Borwornsak Uwanno','กรรมการที่ปรึกษา')]) + '<div style="height:12px"></div>' + g(3, [
+    P('ดร.ไมเคิล เอช. เนลสัน','Dr. Michael H. Nelson','กรรมการ'),
+    P('ดร.ถวิลวดี บุรีกุล','Thawilwadee Bureekul, Ph.D.','กรรมการ'),
+    P('นางสาวศรัณยุ หมั้นทรัพย์','Ms. Saranyu Mansup','เลขานุการ')]) + '<div style="height:12px"></div>' + g(2, [
+    P('นางสาวทวิติยา สินธุพงศ์','Ms. Tawitiya Sintupong','ผู้ช่วยเลขานุการ'),
+    P('นางสาวปัทมา สูบกำปัง','Ms. Pattama Subkhampang','ผู้ช่วยเลขานุการ')]))}
+  ${sec('คณะผู้จัดทำ', g(4, [
+    P('ดร.ถวิลวดี บุรีกุล','Thawilwadee Bureekul, Ph.D.'),
+    P('ดร.ไมเคิล เอช. เนลสัน','Dr. Michael H. Nelson'),
+    P('นางสาวณัฐชานันท์ วิวัฒนขจรสุข','Ms. Natcharnant Wiwattanakarjohnsuk'),
+    P('นางสาวทวิติยา สินธุพงศ์','Ms. Tawitiya Sintupong')]))}
+  ${sec('นักวิชาการ', g(4, [
+    P('นางสาวณัฐชานันท์ วิวัฒนขจรสุข','นักวิชาการสารสนเทศ'),
+    P('นายภูมิ มูลศิลป','นักวิชาการจัดทำดัชนี'),
+    P('นางสาวปัทมา สูบกำปัง','นักวิชาการจัดทำดัชนี'),
+    P('นายจามร โสมานันท์','นักวิชาการจัดทำดัชนี')]))}
+  ${sec('ผู้ช่วยนักวิชาการ', `<div class="cr-names">${['นางสาวจันทรา มณีสุดากร','นางสาวอฐิตยา จิตตโรภาส','นางสาวเพชรไพลิน ไกรวิทย์วัฒนา','นายเอกราช ม่วงสิริ','นายระวีโรจน์ เขียนนิลศิร'].map(n=>`<span>${n}</span>`).join('')}</div>`)}
+  ${sec('ธุรการ การเงิน บัญชี', g(3, [
+    P('นายพิสิษฐ์ ศิริสุวรรณ','ประสานงานกับรัฐสภาและบริหารงานทั่วไป'),
+    P('นางสาวทวิติยา สินธุพงศ์','ธุรการผู้ช่วยนักวิชาการ'),
+    P('นายสมบัติ หวังเกษม','จัดซื้อจัดจ้าง')]) + '<div style="height:12px"></div>' + g(2, [
+    P('นางสาวสุพรรณี งามวุฒิกุล','การเงิน'),
+    P('นางสาวกาญจนา เอกพงศ์ไพสิฐ','บัญชี')]))}
+  ${sec('ผู้ร่วมดำเนินงาน', g(3, [
+    P('Mr. Wendell Katerenchuk','','วิเทศสัมพันธ์'),
+    P('นายจักรกฤช ฤกษ์อินทรอารีย์','Mr. Chakkrish Rerkindra-Aree','ออกแบบปก'),
+    P('นางสาวณัฐชานันท์ วิวัฒนขจรสุข','และ Freelance Team','ผลิตและดูแลการผลิต')]))}
+  ${sec('ผู้สนับสนุน', g(1, [P('มูลนิธิเอเชีย','The Asia Foundation','','lead')]).replace('cr-g1','cr-g1" style="grid-template-columns:minmax(0,340px)'))}
+  <p class="cr-note">ข้อมูลตามซีดีรอมต้นฉบับ ที่อยู่และหมายเลขติดต่อเป็นข้อมูล ณ ช่วงเวลาที่จัดทำ</p>
+  </div>`;
+}
 function viewAbout(app, key){
   const P = DB.pages;
   let content = '';
   if (key === 'web'){
-    const ms = DB.meetings;
-    content = `<h2>เกี่ยวกับฉบับออนไลน์นี้</h2>
-    <p>ฐานข้อมูลนี้แปลงมาจากซีดีรอม “ฐานข้อมูลรายงานการประชุมสภาร่างรัฐธรรมนูญ (สสร.) รัฐธรรมนูญแห่งราชอาณาจักรไทย พ.ศ. 2540” ซึ่งเดิมต้องติดตั้งโปรแกรมและเปิดด้วย Internet Explorer บน Windows รุ่นเก่า ปัจจุบันไม่สามารถใช้งานได้แล้ว</p>
-    <p>ในการแปลง ข้อความทั้งหมดถูกแปลงรหัสอักษรจาก TIS-620/Windows-874 เป็น Unicode (UTF-8) จัดโครงสร้างใหม่เป็นย่อหน้า รักษาเลขหน้าของต้นฉบับไว้ และสร้างระบบค้นหาข้อความเต็มที่ทำงานในเว็บเบราว์เซอร์โดยไม่ต้องติดตั้งโปรแกรม</p>
-    <ul><li>รายงานการประชุม ${ms.length} ครั้ง (สสร. ${ms.filter(m=>m.body==='s').length}, กมธ.ยกร่าง ${ms.filter(m=>m.body==='y').length}, กมธ.พิจารณาร่าง ${ms.filter(m=>m.body==='p').length}) พร้อมสารบัญรายครั้ง</li>
-    <li>ภาพสแกนต้นฉบับ ${ms.reduce((a,m)=>a+m.scanPages,0).toLocaleString()} หน้า แปลงจาก TIFF เป็น PDF ${SCAN_BASE ? '(เปิดได้จากปุ่ม “ภาพสแกนต้นฉบับ” ในหน้ารายงาน)' : '(อยู่ในชุดเว็บไซต์ฉบับเต็ม โฟลเดอร์ scans)'}</li>
-    <li>ตัวบทรัฐธรรมนูญ 336 มาตรา เชื่อมโยงกับการประชุมที่พิจารณาแต่ละมาตราตามดัชนีของต้นฉบับ</li>
-    <li>ประวัติสมาชิก สสร. 99 คน (ตัดที่อยู่และหมายเลขโทรศัพท์ส่วนบุคคลออก)</li></ul>
-    <p class="muted small">ข้อความบางส่วนอาจมีการตัดคำหรือเว้นวรรคต่างจากต้นฉบับเล็กน้อยจากการแปลงรูปแบบ หากต้องการอ้างอิงอย่างเป็นทางการ โปรดตรวจสอบกับภาพสแกนต้นฉบับ</p>`;
+    content = webHTML();
   } else if (key === 'drafts'){
-    content = `<h2>ร่างบทเฉพาะกาลที่ไม่ปรากฏในฉบับประกาศใช้</h2><p class="muted">ร่างมาตราที่ปรากฏในดัชนีการพิจารณาของซีดีรอมต้นฉบับ</p>` + ['m323autta','m323benja','m323cho','m323toch','m335','m338','m338twi','m339'].map(k => (P[k]||[]).map(p => `<p class="${p[0]}">${esc(p[1])}</p>`).join('') + '<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">').join('');
+    content = draftsHTML();
   } else {
     const t = ABOUT.find(a => a[0] === key) || ABOUT[0];
-    content = `<h2>${t[1]}</h2>` + (P[t[0]]||[]).map(p => `<p class="${p[0]}">${esc(p[1])}</p>`).join('');
+    content = key === 'about' ? forewordHTML() : key === 'history' ? historyHTML() : key === 'process' ? processHTML() : key === 'steam' ? steamHTML() : key === 'appendix' ? bibHTML() : key === 'team' ? teamHTML() : (key === 'yteam' || key === 'pteam') ? committeeHTML(key) : `<h2>${t[1]}</h2>` + (P[t[0]]||[]).map(p => `<p class="${p[0]}">${esc(p[1])}</p>`).join('');
   }
-  app.innerHTML = `<div class="about"><aside class="card side" style="position:sticky;top:120px">${ABOUT.map(a => `<a href="#about-${a[0]}" class="${a[0]===key?'on':''}">${a[1]}</a>`).join('')}</aside><article class="card doc">${content}</article></div>`;
+  app.innerHTML = `<div class="about"><aside class="card side" style="position:sticky;top:120px">${ABOUT.map(a => `<a href="#about-${a[0]}" class="${a[0]===key?'on':''}">${a[1]}</a>`).join('')}</aside><article class="card doc${['team','yteam','pteam','about','history','process','steam','drafts','appendix','web'].includes(key)?' credits':''}">${content}</article></div>`;
+  if (key === 'history') bindHistory(app);
+  if (key === 'steam') bindSteam(app);
+  if (key === 'web') $('#wbcp').onclick = async () => { try { await navigator.clipboard.writeText($('#wbc').textContent); toast('คัดลอกการอ้างอิงแล้ว'); } catch(e) { toast('คัดลอกไม่สำเร็จ โปรดเลือกข้อความด้วยตนเอง'); } };
+  if (key === 'appendix') app.querySelectorAll('.bib .cp').forEach(b => b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.c); toast('คัดลอกรายการอ้างอิงแล้ว'); } catch(e) { toast(b.dataset.c); } });
+  if (key === 'drafts') app.querySelectorAll('.dr-toc button').forEach(b => b.onclick = () => document.getElementById(b.dataset.go).scrollIntoView({block:'start'}));
+  app.querySelectorAll('.fw-tabs button').forEach(b => b.onclick = () => { app.querySelectorAll('.fw-tabs button').forEach(x => x.setAttribute('aria-selected', x === b)); $('#fw-th').hidden = b.dataset.l !== 'th'; $('#fw-en').hidden = b.dataset.l !== 'en'; });
 }
+
+/* ------------------------------------------------------------- text size (KPI TextSizeControl) */
+function setZoom(z){ document.querySelector('main').style.zoom = z; document.querySelectorAll('.kpi-textsize button').forEach(b => { b.classList.toggle('is-active', +b.dataset.z === z); b.setAttribute('aria-pressed', +b.dataset.z === z); }); try{localStorage.setItem('zoom', z)}catch(e){} }
+document.querySelectorAll('.kpi-textsize button').forEach(b => b.onclick = () => setZoom(+b.dataset.z));
+try { const z = +localStorage.getItem('zoom'); if (z) setZoom(z); } catch(e) {}
 
 /* ------------------------------------------------------------- boot */
 (async () => {
   try { await loadCore(); } catch(e) { $('#app').innerHTML = `<div class="empty">ไม่สามารถโหลดฐานข้อมูลได้ (${esc(e.message)}).<br>หากเปิดไฟล์จากเครื่องโดยตรง โปรดเปิดผ่านเว็บเซิร์ฟเวอร์</div>`; return; }
   if (typeof DecompressionStream === 'undefined') toast('เบราว์เซอร์นี้เก่าเกินไป โปรดใช้ Chrome, Edge, Firefox หรือ Safari รุ่นปัจจุบัน');
-  $('#fver').textContent = 'ต้นฉบับจัดทำโดยสถาบันพระปกเกล้า ร่วมกับมูลนิธิเอเชีย';
+  $('#fver').textContent = '© King Prajadhipok’s Institute';
   route();
 })();
 </script>
